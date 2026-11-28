@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261128T115248Z",
-  "started_at": "2026-11-28T11:52:35.190856+00:00",
-  "completed_at": "2026-11-28T11:52:48.743993+00:00",
+  "run_id": "20261128T201012Z",
+  "started_at": "2026-11-28T20:09:55.630176+00:00",
+  "completed_at": "2026-11-28T20:10:12.021704+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-28T11:52:35.190856+00:00",
+      "retrieved_at": "2026-11-28T20:09:55.630176+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289854116,
-      "2022": 253776890,
-      "2021": 241794107,
-      "2020": 214754883,
-      "2019": 186909582,
-      "2018": 160934743,
-      "2017": 154060059,
-      "2016": 141122095,
-      "2015": 114130116,
-      "2014": 106908227,
-      "2013": 91776533,
-      "2012": 83524954,
-      "2011": 71266332,
-      "2010": 65452283,
-      "2009": 56673021,
-      "2008": 49311676,
-      "2007": 45497349,
-      "2006": 40568397,
-      "2005": 38059820,
-      "2004": 34060685,
-      "2003": 30650368,
-      "2002": 28799699,
-      "2001": 26179298,
-      "2000": 25586011
+      "2023": 289858257,
+      "2022": 253781235,
+      "2021": 241798509,
+      "2020": 214758077,
+      "2019": 186913623,
+      "2018": 160939215,
+      "2017": 154063909,
+      "2016": 141126342,
+      "2015": 114134598,
+      "2014": 106913898,
+      "2013": 91781675,
+      "2012": 83528301,
+      "2011": 71269191,
+      "2010": 65455026,
+      "2009": 56676491,
+      "2008": 49314193,
+      "2007": 45499981,
+      "2006": 40570546,
+      "2005": 38061375,
+      "2004": 34061579,
+      "2003": 30650994,
+      "2002": 28800285,
+      "2001": 26179949,
+      "2000": 25586461
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3180,10 +3180,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 47,
+        "status": "some_indexed_matches",
+        "results": [
+          {
+            "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
+            "year": 2006,
+            "type": "article",
+            "doi": "https://doi.org/10.3390/ijerph2006030026",
+            "openalex_id": "https://openalex.org/W2151580544",
+            "cited_by_count": 31
+          },
+          {
+            "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
+            "year": 2003,
+            "type": "book",
+            "doi": "https://doi.org/10.1596/0-8213-5669-0",
+            "openalex_id": "https://openalex.org/W2504057722",
+            "cited_by_count": 34
+          },
+          {
+            "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
+            "year": 2023,
+            "type": "conference-paper",
+            "doi": "https://doi.org/10.1051/e3sconf/202345101016",
+            "openalex_id": "https://openalex.org/W4388936344",
+            "cited_by_count": 1
+          },
+          {
+            "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
+            "year": 2017,
+            "type": "article",
+            "doi": "https://doi.org/10.1080/13696998.2016.1277228",
+            "openalex_id": "https://openalex.org/W2562498195",
+            "cited_by_count": 43
+          },
+          {
+            "title": "Searching for psychosis: INTREPID (1): systems for detecting untreated and first-episode cases of psychosis in diverse settings",
+            "year": 2015,
+            "type": "article",
+            "doi": "https://doi.org/10.1007/s00127-015-1013-6",
+            "openalex_id": "https://openalex.org/W2159553928",
+            "cited_by_count": 52
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3421,12 +3462,12 @@
             "cited_by_count": 170
           },
           {
-            "title": "Development Targets and Efficiency in Improving Education and Health Outcomes in Mexico’s Southern States",
-            "year": 2003,
-            "type": "preprint",
-            "doi": null,
-            "openalex_id": "https://openalex.org/W1542349353",
-            "cited_by_count": 3
+            "title": "Cambodia: An IEG Country Assistance Evaluation, 1999-2006",
+            "year": 2010,
+            "type": "book",
+            "doi": "https://doi.org/10.1596/978-1-60244-134-7",
+            "openalex_id": "https://openalex.org/W4409419255",
+            "cited_by_count": 2
           }
         ],
         "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -3467,10 +3508,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 427,
+        "status": "substantial_indexed_literature",
+        "results": [
+          {
+            "title": "Guinea: Background Appendices",
+            "year": 1995,
+            "type": "article",
+            "doi": "https://doi.org/10.5089/9781451815887.002",
+            "openalex_id": "https://openalex.org/W4251447449",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
+            "year": 2014,
+            "type": "preprint",
+            "doi": null,
+            "openalex_id": "https://openalex.org/W1495062917",
+            "cited_by_count": 5
+          },
+          {
+            "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+            "year": 2025,
+            "type": "article",
+            "doi": "https://doi.org/10.47895/amp.vi0.6790",
+            "openalex_id": "https://openalex.org/W4410047673",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
+            "year": 2024,
+            "type": "article",
+            "doi": "https://doi.org/10.56279/ter.v14i1.175",
+            "openalex_id": "https://openalex.org/W4401018809",
+            "cited_by_count": 8
+          },
+          {
+            "title": "Human development index in a context of human development: Review on the western Balkans countries",
+            "year": 2020,
+            "type": "article",
+            "doi": "https://doi.org/10.1002/brb3.1755",
+            "openalex_id": "https://openalex.org/W3047671339",
+            "cited_by_count": 115
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3508,10 +3590,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 97,
+        "status": "substantial_indexed_literature",
+        "results": [
+          {
+            "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
+            "year": 2023,
+            "type": "article",
+            "doi": "https://doi.org/10.3390/jcdd10020057",
+            "openalex_id": "https://openalex.org/W4318612675",
+            "cited_by_count": 18
+          },
+          {
+            "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+            "year": 2025,
+            "type": "article",
+            "doi": "https://doi.org/10.47895/amp.vi0.6790",
+            "openalex_id": "https://openalex.org/W4410047673",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
+            "year": 2022,
+            "type": "article",
+            "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
+            "openalex_id": "https://openalex.org/W4214774388",
+            "cited_by_count": 1
+          },
+          {
+            "title": "Trends of Urbanization in West Bengal: A District Level Study",
+            "year": 2023,
+            "type": "article",
+            "doi": "https://doi.org/10.48175/ijarsct-10419m",
+            "openalex_id": "https://openalex.org/W4393111855",
+            "cited_by_count": 0
+          },
+          {
+            "title": "The Little Data Book on Information and Communication Technology 2014",
+            "year": 2014,
+            "type": "book",
+            "doi": "https://doi.org/10.1596/978-1-4648-0177-8",
+            "openalex_id": "https://openalex.org/W4235301359",
+            "cited_by_count": 18
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3825,112 +3948,112 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 73,
+    "new_topics_in_sample": 72,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10537",
-        "name": "Attention Deficit Hyperactivity Disorder",
-        "description": "This cluster of papers focuses on the worldwide prevalence, neurobiology, treatment, executive function, and comorbidity of Attention-Deficit/Hyperactivity Disorder (ADHD). It includes meta-analyses, genetic studies, brain imaging research, and discussions on the impact of ADHD on individuals across the lifespan.",
-        "works_count": 106449,
+        "id": "https://openalex.org/T10060",
+        "name": "Smoking Behavior and Cessation",
+        "description": "This cluster of papers focuses on smoking cessation, the health effects of tobacco use, nicotine addiction, and the impact of public health campaigns. It covers topics such as the efficacy of smoking cessation therapies, the association between smoking and various health conditions, the use of e-cigarettes as a smoking cessation aid, and the effects of secondhand smoke on public health.",
+        "works_count": 243476,
         "field": "Medicine",
-        "subfield": "Psychiatry and Mental health",
+        "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11796",
-        "name": "Horticultural and Viticultural Research",
-        "description": "This cluster of papers explores the genetic and environmental factors influencing grapevine cultivation, including the impact of climate change on wine quality, the role of anthocyanins and water deficit in grape development, transcriptome analysis of grape berries, and the concept of terroir in viticulture.",
-        "works_count": 98265,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "id": "https://openalex.org/T10120",
+        "name": "Bacterial Genetics and Biotechnology",
+        "description": "This cluster of papers covers a wide range of topics related to bacterial physiology, genetics, and molecular mechanisms. It includes studies on gene regulation, antibiotic resistance, cellular homeostasis, signal transduction, membrane proteins, RNA regulation, iron metabolism, and microbial persistence.",
+        "works_count": 239764,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Genetics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T13681",
-        "name": "Engineering and Information Technology",
-        "description": "This cluster of papers covers a wide range of topics related to software development, engineering processes, and information systems. It includes discussions on modeling, automation, database systems, web-based applications, simulation, energy systems, quality assurance, and internet courses.",
-        "works_count": 238390,
-        "field": "Computer Science",
-        "subfield": "Software",
+        "id": "https://openalex.org/T10930",
+        "name": "Flood Risk Assessment and Management",
+        "description": "This cluster of papers focuses on the assessment, mapping, and management of global flood risk, incorporating aspects such as remote sensing, climate change impacts, surface water mapping, flood inundation modeling, urban flooding, risk perception, hydrological modeling, satellite imagery, and disaster management.",
+        "works_count": 155077,
+        "field": "Environmental Science",
+        "subfield": "Global and Planetary Change",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10258",
-        "name": "Philosophy and Theoretical Science",
-        "description": "This cluster of papers encompasses a wide range of topics related to consciousness, phenomenal experience, grounding, cognitive science, neuroscience, perception, truth, philosophy of mind, modal logic, and self-awareness. The papers explore various aspects of consciousness and aim to understand the nature of subjective experience from philosophical and scientific perspectives.",
-        "works_count": 191620,
+        "id": "https://openalex.org/T11893",
+        "name": "German Literature and Culture Studies",
+        "description": "This cluster of papers encompasses a wide range of topics in literary studies and criticism, including authorship, bildungsroman, literature critique, gender, aesthetics, cultural memory, poetics, romanticism, and identity.",
+        "works_count": 883661,
         "field": "Arts and Humanities",
-        "subfield": "Philosophy",
+        "subfield": "Literature and Literary Theory",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11071",
-        "name": "Treatment of Major Depression",
-        "description": "This cluster of papers focuses on the molecular mechanisms and treatment strategies for depression, with a particular emphasis on antidepressant medications, ketamine, NMDA receptor antagonists, and neurobiological pathways. It covers topics such as treatment-resistant depression, glutamate signaling, cognitive impairment, and synaptic plasticity. The papers also discuss clinical guidelines and the evaluation of outcomes for various treatment approaches.",
-        "works_count": 98064,
+        "id": "https://openalex.org/T10073",
+        "name": "Hepatocellular Carcinoma Treatment and Prognosis",
+        "description": "This cluster of papers focuses on the management, diagnosis, and treatment of hepatocellular carcinoma (HCC), also known as liver cancer. It covers various aspects including clinical practice guidelines, radiofrequency ablation, use of sorafenib, liver resection, and survival rates.",
+        "works_count": 187831,
         "field": "Medicine",
-        "subfield": "Pharmacology (medical)",
+        "subfield": "Hepatology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10469",
-        "name": "Psoriasis: Treatment and Pathogenesis",
-        "description": "This cluster of papers focuses on the reciprocal developmental pathways for the generation of pathogenic effector TH17 cells and regulatory T cells, particularly in the context of autoimmune inflammation, interleukin-23, psoriasis, and the role of cytokines such as TGF-ß. It also explores the differentiation, cytokine profile, and function of human interleukin 17–producing helper T cells.",
-        "works_count": 85638,
-        "field": "Immunology and Microbiology",
-        "subfield": "Immunology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10219",
-        "name": "Mechanical Behavior of Composites",
-        "description": "This cluster of papers focuses on advances in composite materials and structures, with a particular emphasis on topics such as delamination, cohesive zone models, fiber-reinforced composites, finite element analysis, adhesive joints, ballistic impact, damage modeling, fracture mechanics, and textile composites. The papers cover a wide range of research areas including simulation, experimental analysis, and mechanical behavior of composite materials.",
-        "works_count": 156787,
-        "field": "Engineering",
-        "subfield": "Mechanics of Materials",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10574",
-        "name": "Crime Patterns and Interventions",
-        "description": "This cluster of papers explores the impact of social structure on crime and delinquency, including the influence of neighborhood effects, general strain theory, youth violence, fear of crime, and developmental trajectories. It investigates the relationship between social disorganization, criminal behavior, and the role of various theories in understanding the dynamics of crime within different social contexts.",
-        "works_count": 155151,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11962",
-        "name": "Cardiac Fibrosis and Remodeling",
-        "description": "This cluster of papers explores the molecular mechanisms underlying cardiac remodeling and repair, focusing on the inflammatory response, myocardial infarction, fibrosis, hypertrophy, macrophage involvement, extracellular matrix dynamics, and the role of cytokines in heart failure.",
-        "works_count": 49646,
-        "field": "Medicine",
-        "subfield": "Cardiology and Cardiovascular Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13591",
-        "name": "Pasture and Agricultural Systems",
-        "description": "This cluster of papers focuses on the management of perennial pasture systems in Australia, with an emphasis on topics such as grazing management, water use efficiency, drought survival strategies, soil water balance, and the impact of climate change. The research explores the characteristics and performance of temperate grasses, sustainable grazing systems, and the potential contribution of perennial legumes to agricultural sustainability in dryland cropping systems.",
-        "works_count": 77002,
+        "id": "https://openalex.org/T11404",
+        "name": "Irrigation Practices and Water Management",
+        "description": "This cluster of papers focuses on the use of deficit irrigation and innovative water management techniques to improve water use efficiency and crop productivity in arid and semiarid regions. Topics include the effects of mulching, drip irrigation, soil moisture management, and the physiological responses of various crops to deficit irrigation strategies.",
+        "works_count": 141215,
         "field": "Agricultural and Biological Sciences",
-        "subfield": "Agronomy and Crop Science",
+        "subfield": "Soil Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10944",
-        "name": "Turbomachinery Performance and Optimization",
-        "description": "This cluster of papers focuses on the aerodynamics and heat transfer phenomena in turbomachinery, with specific emphasis on topics such as turbine performance, film cooling techniques, boundary layer transition modeling, stall and surge control, and separation control. It also includes research on blade tip heat transfer, axial compressor behavior, and the application of large-eddy simulations in understanding complex flow phenomena.",
-        "works_count": 130240,
+        "id": "https://openalex.org/T10205",
+        "name": "Advanced Fiber Optic Sensors",
+        "description": "This cluster of papers covers advances in fiber optic sensor technology, including topics such as Brillouin scattering, surface plasmon resonance, structural health monitoring, long-period gratings, photonic crystal fiber, refractive index sensors, and distributed sensing.",
+        "works_count": 121308,
         "field": "Engineering",
-        "subfield": "Aerospace Engineering",
+        "subfield": "Electrical and Electronic Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12070",
-        "name": "Writing and Handwriting Education",
-        "description": "This cluster of papers focuses on effective strategies for writing instruction in education, including handwriting development, self-regulated strategy development, meta-analyses of writing interventions, and the impact of writing on learning and academic achievement. It covers a wide range of topics related to writing skills, motivation, cognitive development, and interventions for students with learning disabilities.",
-        "works_count": 120502,
+        "id": "https://openalex.org/T12179",
+        "name": "Art Education and Development",
+        "description": "This cluster of papers explores the intersection of arts education, visual culture, and academic achievement. It delves into topics such as the impact of arts study on academic performance, the role of creativity in education, and the integration of arts into the curriculum to promote cultural understanding and critical thinking.",
+        "works_count": 206605,
+        "field": "Arts and Humanities",
+        "subfield": "Visual Arts and Performing Arts",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12647",
+        "name": "Traditional Chinese Medicine Studies",
+        "description": "This cluster of papers explores the integration of traditional medicine, such as Traditional Chinese Medicine and Ayurveda, with modern scientific approaches. It covers topics such as syndrome differentiation, herbal formulae, tongue diagnosis, constitutional typology, genomic analysis, and precision medicine. The focus is on understanding the principles and applications of traditional medicine in the context of contemporary healthcare.",
+        "works_count": 172505,
+        "field": "Medicine",
+        "subfield": "Complementary and alternative medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13269",
+        "name": "Orthoptera Research and Taxonomy",
+        "description": "This cluster of papers explores the evolution, diversification, and biogeography of Orthopteran insects, with a focus on grasshoppers and crickets. It covers topics such as phylogeny, acoustic communication, speciation, taxonomy, and the impact of climatic changes on the evolutionary history of these insects.",
+        "works_count": 78029,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Ecology, Evolution, Behavior and Systematics",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10592",
+        "name": "Fusion materials and technologies",
+        "description": "This cluster of papers focuses on the materials challenges in fusion energy research, including radiation damage, plasma-facing components, irradiation-resistant steels, tungsten alloys, neutron irradiation effects, oxide dispersion-strengthened steels, and the development of interatomic potentials and molecular dynamics simulations for studying material behavior under fusion-relevant conditions.",
+        "works_count": 106476,
+        "field": "Materials Science",
+        "subfield": "Materials Chemistry",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13061",
+        "name": "Literacy and Educational Practices",
+        "description": "This cluster of papers explores reading habits, literacy education, and the impact of digital learning on student achievement. It delves into topics such as booktubers, informal learning trends, metacognitive strategies for reading comprehension, and the promotion of literature. The papers also discuss the influence of educational technology on youth reading trends and the development of digital literacy skills.",
+        "works_count": 139435,
         "field": "Social Sciences",
         "subfield": "Education",
         "domain": "Social Sciences"
@@ -3946,299 +4069,244 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2106131177",
-          "https://openalex.org/W2144579914",
-          "https://openalex.org/W2094371263"
-        ],
-        "research_question": "How are Attention Deficit Hyperactivity Disorder and Neural and Behavioral Psychology Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Attention Deficit Hyperactivity Disorder and Neural and Behavioral Psychology Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14104",
-            "name": "Developmental and Educational Neuropsychology",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2106131177",
-          "https://openalex.org/W2144579914",
-          "https://openalex.org/W2094371263"
-        ],
-        "research_question": "How are Attention Deficit Hyperactivity Disorder and Developmental and Educational Neuropsychology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Attention Deficit Hyperactivity Disorder and Developmental and Educational Neuropsychology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13681",
-            "name": "Engineering and Information Technology",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11734",
-            "name": "Decision Support System Applications",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10647",
+            "name": "Coastal and Marine Dynamics",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2756384353",
-          "https://openalex.org/W2884502808",
-          "https://openalex.org/W4402154155"
+          "https://openalex.org/W2170589321",
+          "https://openalex.org/W3190581971",
+          "https://openalex.org/W2124614231"
         ],
-        "research_question": "How are Engineering and Information Technology and Decision Support System Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Engineering and Information Technology and Decision Support System Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Flood Risk Assessment and Management and Coastal and Marine Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Flood Risk Assessment and Management and Coastal and Marine Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11796",
-            "name": "Horticultural and Viticultural Research",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12399",
-            "name": "Wine Industry and Tourism",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10577",
+            "name": "Hydrology and Sediment Transport Processes",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1979241560",
-          "https://openalex.org/W2340461078",
-          "https://openalex.org/W1988678077"
+          "https://openalex.org/W2101044141",
+          "https://openalex.org/W2593388048"
         ],
-        "research_question": "How are Horticultural and Viticultural Research and Wine Industry and Tourism connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Horticultural and Viticultural Research and Wine Industry and Tourism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Flood Risk Assessment and Management and Hydrology and Sediment Transport Processes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Flood Risk Assessment and Management and Hydrology and Sediment Transport Processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
+            "id": "https://openalex.org/T10060",
+            "name": "Smoking Behavior and Cessation",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10182",
-            "name": "Child and Adolescent Psychosocial and Emotional Development",
+            "id": "https://openalex.org/T11542",
+            "name": "Behavioral Health and Interventions",
             "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2171074660",
-          "https://openalex.org/W2601578636"
+          "https://openalex.org/W2021604300",
+          "https://openalex.org/W2034181307"
         ],
-        "research_question": "How are Attention Deficit Hyperactivity Disorder and Child and Adolescent Psychosocial and Emotional Development connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Attention Deficit Hyperactivity Disorder and Child and Adolescent Psychosocial and Emotional Development will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Smoking Behavior and Cessation and Behavioral Health and Interventions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Smoking Behavior and Cessation and Behavioral Health and Interventions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11796",
-            "name": "Horticultural and Viticultural Research",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10434",
-            "name": "Chromosomal and Genetic Variations",
+            "id": "https://openalex.org/T10120",
+            "name": "Bacterial Genetics and Biotechnology",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2068697952",
-          "https://openalex.org/W2115483901"
-        ],
-        "research_question": "How are Horticultural and Viticultural Research and Chromosomal and Genetic Variations connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Horticultural and Viticultural Research and Chromosomal and Genetic Variations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
+          },
           {
-            "id": "https://openalex.org/T10258",
-            "name": "Philosophy and Theoretical Science",
+            "id": "https://openalex.org/T10778",
+            "name": "Philosophy of Biology and Scientific Explanation",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14394",
-            "name": "Cognitive Science and Education Research",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2164558494",
-          "https://openalex.org/W2888882506"
+          "https://openalex.org/W1546783991"
         ],
-        "research_question": "How are Philosophy and Theoretical Science and Cognitive Science and Education Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Philosophy and Theoretical Science and Cognitive Science and Education Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Bacterial Genetics and Biotechnology and Philosophy of Biology and Scientific Explanation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Bacterial Genetics and Biotechnology and Philosophy of Biology and Scientific Explanation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10120",
+            "name": "Bacterial Genetics and Biotechnology",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10106",
-            "name": "Autism Spectrum Disorder Research",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T11048",
+            "name": "Bacteriophages and microbial interactions",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2171074660"
+          "https://openalex.org/W2028622989"
         ],
-        "research_question": "How are Attention Deficit Hyperactivity Disorder and Autism Spectrum Disorder Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Attention Deficit Hyperactivity Disorder and Autism Spectrum Disorder Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Bacterial Genetics and Biotechnology and Bacteriophages and microbial interactions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Bacterial Genetics and Biotechnology and Bacteriophages and microbial interactions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13283",
-            "name": "Mental Health Research Topics",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2099917845"
-        ],
-        "research_question": "How are Attention Deficit Hyperactivity Disorder and Mental Health Research Topics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Attention Deficit Hyperactivity Disorder and Mental Health Research Topics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11539",
-            "name": "Survey Methodology and Nonresponse",
+            "id": "https://openalex.org/T10747",
+            "name": "Disaster Management and Resilience",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2099917845"
+          "https://openalex.org/W2170589321"
         ],
-        "research_question": "How are Attention Deficit Hyperactivity Disorder and Survey Methodology and Nonresponse connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Attention Deficit Hyperactivity Disorder and Survey Methodology and Nonresponse will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Flood Risk Assessment and Management and Disaster Management and Resilience connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Flood Risk Assessment and Management and Disaster Management and Resilience will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13681",
-            "name": "Engineering and Information Technology",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11986",
-            "name": "Scientific Computing and Data Management",
+            "id": "https://openalex.org/T12022",
+            "name": "Hydraulic flow and structures",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2032137277"
+        ],
+        "research_question": "How are Flood Risk Assessment and Management and Hydraulic flow and structures connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Flood Risk Assessment and Management and Hydraulic flow and structures will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12656",
+            "name": "Climate Change, Adaptation, Migration",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2124614231"
+        ],
+        "research_question": "How are Flood Risk Assessment and Management and Climate Change, Adaptation, Migration connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Flood Risk Assessment and Management and Climate Change, Adaptation, Migration will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11893",
+            "name": "German Literature and Culture Studies",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13788",
+            "name": "Cultural Identity and Representation",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W3193566453"
+        ],
+        "research_question": "How are German Literature and Culture Studies and Cultural Identity and Representation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between German Literature and Culture Studies and Cultural Identity and Representation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10060",
+            "name": "Smoking Behavior and Cessation",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10467",
+            "name": "Psychometric Methodologies and Testing",
             "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2125194763"
+          "https://openalex.org/W2118061336"
         ],
-        "research_question": "How are Engineering and Information Technology and Scientific Computing and Data Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Engineering and Information Technology and Scientific Computing and Data Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13681",
-            "name": "Engineering and Information Technology",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10350",
-            "name": "Electronic Health Records Systems",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2756384353"
-        ],
-        "research_question": "How are Engineering and Information Technology and Electronic Health Records Systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Engineering and Information Technology and Electronic Health Records Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Smoking Behavior and Cessation and Psychometric Methodologies and Testing connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Smoking Behavior and Cessation and Psychometric Methodologies and Testing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4260,44 +4328,43 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 22,
-    "new_candidate_leads": 12,
+    "candidate_leads_generated": 20,
+    "new_candidate_leads": 10,
     "selected_next_investigation": {
-      "id": "lead-5684f90be7efabcd",
-      "key": "https://openalex.org/T10042|https://openalex.org/T10537",
+      "id": "lead-4272ac8b5dfb8577",
+      "key": "https://openalex.org/T10060|https://openalex.org/T11542",
       "topics": [
         {
-          "id": "https://openalex.org/T10537",
-          "name": "Attention Deficit Hyperactivity Disorder",
+          "id": "https://openalex.org/T10060",
+          "name": "Smoking Behavior and Cessation",
           "field": "Medicine",
           "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T10042",
-          "name": "Neural and Behavioral Psychology Studies",
-          "field": "Neuroscience",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T11542",
+          "name": "Behavioral Health and Interventions",
+          "field": "Psychology",
+          "domain": "Social Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Attention Deficit Hyperactivity Disorder and Neural and Behavioral Psychology Studies associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Attention Deficit Hyperactivity Disorder and Neural and Behavioral Psychology Studies; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Smoking Behavior and Cessation and Behavioral Health and Interventions associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Smoking Behavior and Cessation and Behavioral Health and Interventions; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2106131177",
-          "https://openalex.org/W2144579914",
-          "https://openalex.org/W2094371263"
+          "https://openalex.org/W2021604300",
+          "https://openalex.org/W2034181307"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7411,
+      "priority_score": 0.7222,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.361,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4336,318 +4403,30 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-5684f90be7efabcd",
-        "key": "https://openalex.org/T10042|https://openalex.org/T10537",
+        "id": "lead-4272ac8b5dfb8577",
+        "key": "https://openalex.org/T10060|https://openalex.org/T11542",
         "topics": [
           {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
+            "id": "https://openalex.org/T10060",
+            "name": "Smoking Behavior and Cessation",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Attention Deficit Hyperactivity Disorder and Neural and Behavioral Psychology Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Attention Deficit Hyperactivity Disorder and Neural and Behavioral Psychology Studies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2106131177",
-            "https://openalex.org/W2144579914",
-            "https://openalex.org/W2094371263"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-f0864b81429707ff",
-        "key": "https://openalex.org/T10537|https://openalex.org/T14104",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14104",
-            "name": "Developmental and Educational Neuropsychology",
+            "id": "https://openalex.org/T11542",
+            "name": "Behavioral Health and Interventions",
             "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Attention Deficit Hyperactivity Disorder and Developmental and Educational Neuropsychology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Attention Deficit Hyperactivity Disorder and Developmental and Educational Neuropsychology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2106131177",
-            "https://openalex.org/W2144579914",
-            "https://openalex.org/W2094371263"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-e7061aad660088af",
-        "key": "https://openalex.org/T11734|https://openalex.org/T13681",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13681",
-            "name": "Engineering and Information Technology",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11734",
-            "name": "Decision Support System Applications",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Engineering and Information Technology and Decision Support System Applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Engineering and Information Technology and Decision Support System Applications; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2756384353",
-            "https://openalex.org/W2884502808",
-            "https://openalex.org/W4402154155"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-9e094d7f97293433",
-        "key": "https://openalex.org/T11796|https://openalex.org/T12399",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11796",
-            "name": "Horticultural and Viticultural Research",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12399",
-            "name": "Wine Industry and Tourism",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Horticultural and Viticultural Research and Wine Industry and Tourism associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Horticultural and Viticultural Research and Wine Industry and Tourism; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W1979241560",
-            "https://openalex.org/W2340461078",
-            "https://openalex.org/W1988678077"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-b968201b7041e233",
-        "key": "https://openalex.org/T10182|https://openalex.org/T10537",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10182",
-            "name": "Child and Adolescent Psychosocial and Emotional Development",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Attention Deficit Hyperactivity Disorder and Child and Adolescent Psychosocial and Emotional Development associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Attention Deficit Hyperactivity Disorder and Child and Adolescent Psychosocial and Emotional Development; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Smoking Behavior and Cessation and Behavioral Health and Interventions associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Smoking Behavior and Cessation and Behavioral Health and Interventions; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2171074660",
-            "https://openalex.org/W2601578636"
+            "https://openalex.org/W2021604300",
+            "https://openalex.org/W2034181307"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4695,43 +4474,395 @@
         }
       },
       {
-        "id": "lead-8b7043e6107dc25e",
-        "key": "https://openalex.org/T10258|https://openalex.org/T14394",
+        "id": "lead-9700bc062775dfeb",
+        "key": "https://openalex.org/T10647|https://openalex.org/T10930",
         "topics": [
           {
-            "id": "https://openalex.org/T10258",
-            "name": "Philosophy and Theoretical Science",
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10647",
+            "name": "Coastal and Marine Dynamics",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Flood Risk Assessment and Management and Coastal and Marine Dynamics associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Flood Risk Assessment and Management and Coastal and Marine Dynamics; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2170589321",
+            "https://openalex.org/W3190581971",
+            "https://openalex.org/W2124614231"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-e353a32c4cdc2684",
+        "key": "https://openalex.org/T10060|https://openalex.org/T10467",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10060",
+            "name": "Smoking Behavior and Cessation",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10467",
+            "name": "Psychometric Methodologies and Testing",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Smoking Behavior and Cessation and Psychometric Methodologies and Testing associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Smoking Behavior and Cessation and Psychometric Methodologies and Testing; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2118061336"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-615de0a16f8f2fec",
+        "key": "https://openalex.org/T10120|https://openalex.org/T10778",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10120",
+            "name": "Bacterial Genetics and Biotechnology",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10778",
+            "name": "Philosophy of Biology and Scientific Explanation",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14394",
-            "name": "Cognitive Science and Education Research",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Philosophy and Theoretical Science and Cognitive Science and Education Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Philosophy and Theoretical Science and Cognitive Science and Education Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Bacterial Genetics and Biotechnology and Philosophy of Biology and Scientific Explanation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Bacterial Genetics and Biotechnology and Philosophy of Biology and Scientific Explanation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2164558494",
-            "https://openalex.org/W2888882506"
+            "https://openalex.org/W1546783991"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d89e03446b3cb2be",
+        "key": "https://openalex.org/T10747|https://openalex.org/T10930",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10747",
+            "name": "Disaster Management and Resilience",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Flood Risk Assessment and Management and Disaster Management and Resilience associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Flood Risk Assessment and Management and Disaster Management and Resilience; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2170589321"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-de51d46b674520ca",
+        "key": "https://openalex.org/T10930|https://openalex.org/T12656",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12656",
+            "name": "Climate Change, Adaptation, Migration",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Flood Risk Assessment and Management and Climate Change, Adaptation, Migration associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Flood Risk Assessment and Management and Climate Change, Adaptation, Migration; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2124614231"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-587b9d76243710c4",
+        "key": "https://openalex.org/T10577|https://openalex.org/T10930",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10930",
+            "name": "Flood Risk Assessment and Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10577",
+            "name": "Hydrology and Sediment Transport Processes",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Flood Risk Assessment and Management and Hydrology and Sediment Transport Processes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Flood Risk Assessment and Management and Hydrology and Sediment Transport Processes; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2101044141",
+            "https://openalex.org/W2593388048"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
+          "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4766,112 +4897,42 @@
         }
       },
       {
-        "id": "lead-213a6664d897c9f0",
-        "key": "https://openalex.org/T10106|https://openalex.org/T10537",
+        "id": "lead-406ece3e7b9acc12",
+        "key": "https://openalex.org/T10120|https://openalex.org/T11048",
         "topics": [
           {
-            "id": "https://openalex.org/T10537",
-            "name": "Attention Deficit Hyperactivity Disorder",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10120",
+            "name": "Bacterial Genetics and Biotechnology",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10106",
-            "name": "Autism Spectrum Disorder Research",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T11048",
+            "name": "Bacteriophages and microbial interactions",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Attention Deficit Hyperactivity Disorder and Autism Spectrum Disorder Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Attention Deficit Hyperactivity Disorder and Autism Spectrum Disorder Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Bacterial Genetics and Biotechnology and Bacteriophages and microbial interactions associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Bacterial Genetics and Biotechnology and Bacteriophages and microbial interactions; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2171074660"
+            "https://openalex.org/W2028622989"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": true,
+        "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-e7fdd66becbe7dc9",
-        "key": "https://openalex.org/T10350|https://openalex.org/T13681",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13681",
-            "name": "Engineering and Information Technology",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10350",
-            "name": "Electronic Health Records Systems",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Engineering and Information Technology and Electronic Health Records Systems associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Engineering and Information Technology and Electronic Health Records Systems; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2756384353"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
+          "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4907,8 +4968,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 16,
-      "distinct_hypothesis_keys_seen": 208,
+      "cycles_completed": 17,
+      "distinct_hypothesis_keys_seen": 218,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -4941,17 +5002,54 @@
   },
   "literature_screenings": [
     {
+      "indexed_work_count": 47,
+      "results": [
+        {
+          "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
+          "year": 2006,
+          "type": "article",
+          "doi": "https://doi.org/10.3390/ijerph2006030026",
+          "openalex_id": "https://openalex.org/W2151580544",
+          "cited_by_count": 31
+        },
+        {
+          "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
+          "year": 2003,
+          "type": "book",
+          "doi": "https://doi.org/10.1596/0-8213-5669-0",
+          "openalex_id": "https://openalex.org/W2504057722",
+          "cited_by_count": 34
+        },
+        {
+          "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
+          "year": 2023,
+          "type": "conference-paper",
+          "doi": "https://doi.org/10.1051/e3sconf/202345101016",
+          "openalex_id": "https://openalex.org/W4388936344",
+          "cited_by_count": 1
+        },
+        {
+          "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
+          "year": 2017,
+          "type": "article",
+          "doi": "https://doi.org/10.1080/13696998.2016.1277228",
+          "openalex_id": "https://openalex.org/W2562498195",
+          "cited_by_count": 43
+        },
+        {
+          "title": "Searching for psychosis: INTREPID (1): systems for detecting untreated and first-episode cases of psychosis in diverse settings",
+          "year": 2015,
+          "type": "article",
+          "doi": "https://doi.org/10.1007/s00127-015-1013-6",
+          "openalex_id": "https://openalex.org/W2159553928",
+          "cited_by_count": 52
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "infant_mortality",
         "life_expectancy"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     },
     {
       "indexed_work_count": 0,
@@ -4998,12 +5096,12 @@
           "cited_by_count": 170
         },
         {
-          "title": "Development Targets and Efficiency in Improving Education and Health Outcomes in Mexico’s Southern States",
-          "year": 2003,
-          "type": "preprint",
-          "doi": null,
-          "openalex_id": "https://openalex.org/W1542349353",
-          "cited_by_count": 3
+          "title": "Cambodia: An IEG Country Assistance Evaluation, 1999-2006",
+          "year": 2010,
+          "type": "book",
+          "doi": "https://doi.org/10.1596/978-1-60244-134-7",
+          "openalex_id": "https://openalex.org/W4409419255",
+          "cited_by_count": 2
         }
       ],
       "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -5013,30 +5111,104 @@
       ]
     },
     {
+      "indexed_work_count": 427,
+      "results": [
+        {
+          "title": "Guinea: Background Appendices",
+          "year": 1995,
+          "type": "article",
+          "doi": "https://doi.org/10.5089/9781451815887.002",
+          "openalex_id": "https://openalex.org/W4251447449",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
+          "year": 2014,
+          "type": "preprint",
+          "doi": null,
+          "openalex_id": "https://openalex.org/W1495062917",
+          "cited_by_count": 5
+        },
+        {
+          "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+          "year": 2025,
+          "type": "article",
+          "doi": "https://doi.org/10.47895/amp.vi0.6790",
+          "openalex_id": "https://openalex.org/W4410047673",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
+          "year": 2024,
+          "type": "article",
+          "doi": "https://doi.org/10.56279/ter.v14i1.175",
+          "openalex_id": "https://openalex.org/W4401018809",
+          "cited_by_count": 8
+        },
+        {
+          "title": "Human development index in a context of human development: Review on the western Balkans countries",
+          "year": 2020,
+          "type": "article",
+          "doi": "https://doi.org/10.1002/brb3.1755",
+          "openalex_id": "https://openalex.org/W3047671339",
+          "cited_by_count": 115
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "life_expectancy",
         "literacy"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     },
     {
+      "indexed_work_count": 97,
+      "results": [
+        {
+          "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
+          "year": 2023,
+          "type": "article",
+          "doi": "https://doi.org/10.3390/jcdd10020057",
+          "openalex_id": "https://openalex.org/W4318612675",
+          "cited_by_count": 18
+        },
+        {
+          "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+          "year": 2025,
+          "type": "article",
+          "doi": "https://doi.org/10.47895/amp.vi0.6790",
+          "openalex_id": "https://openalex.org/W4410047673",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
+          "year": 2022,
+          "type": "article",
+          "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
+          "openalex_id": "https://openalex.org/W4214774388",
+          "cited_by_count": 1
+        },
+        {
+          "title": "Trends of Urbanization in West Bengal: A District Level Study",
+          "year": 2023,
+          "type": "article",
+          "doi": "https://doi.org/10.48175/ijarsct-10419m",
+          "openalex_id": "https://openalex.org/W4393111855",
+          "cited_by_count": 0
+        },
+        {
+          "title": "The Little Data Book on Information and Communication Technology 2014",
+          "year": 2014,
+          "type": "book",
+          "doi": "https://doi.org/10.1596/978-1-4648-0177-8",
+          "openalex_id": "https://openalex.org/W4235301359",
+          "cited_by_count": 18
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "literacy",
         "urban_population"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     }
   ],
   "adversarial_sensitivity_checks": [
@@ -8186,16 +8358,39 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8222,82 +8417,6 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
-      {
-        "id": "pubmed",
-        "name": "PubMed / NCBI E-utilities",
-        "domains": [
-          "biology",
-          "medicine",
-          "public_health",
-          "neuroscience",
-          "psychology"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "clinical",
-          "disease",
-          "health",
-          "medical",
-          "brain",
-          "mental health"
-        ],
-        "access": "public_api",
-        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
       },
       {
         "id": "zenodo",
@@ -8340,17 +8459,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "health_spending",
+        "gdp_per_capita",
         "literacy"
       ],
-      "priority_score": 0.7337,
+      "priority_score": 0.718,
       "selected_labels": [
-        "Current health expenditure per capita (US$)",
+        "GDP per capita (constant 2015 US$)",
         "Adult literacy rate (%)"
       ],
-      "selection_score": 0.36685,
+      "selection_score": 0.359,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8359,8 +8478,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 40,
-    "next_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 41,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
