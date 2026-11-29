@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261129T102944Z",
-  "started_at": "2026-11-29T10:28:58.588842+00:00",
-  "completed_at": "2026-11-29T10:29:44.379624+00:00",
+  "run_id": "20261129T191825Z",
+  "started_at": "2026-11-29T19:18:07.865401+00:00",
+  "completed_at": "2026-11-29T19:18:25.142669+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-29T10:28:58.588842+00:00",
+      "retrieved_at": "2026-11-29T19:18:07.865401+00:00",
       "provider": "World Bank"
     }
   },
@@ -86,7 +86,7 @@
       "2020": 214758152,
       "2019": 186913677,
       "2018": 160939235,
-      "2017": 154063920,
+      "2017": 154063919,
       "2016": 141126394,
       "2015": 114134631,
       "2014": 106913898,
@@ -3508,7 +3508,7 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 427,
+        "indexed_work_count": 429,
         "status": "substantial_indexed_literature",
         "results": [
           {
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 74,
+    "new_topics_in_sample": 67,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10285",
-        "name": "Venous Thromboembolism Diagnosis and Management",
-        "description": "This cluster of papers focuses on the prevention, diagnosis, and treatment of venous thromboembolism (VTE), including pulmonary embolism and deep vein thrombosis. It covers various aspects such as antithrombotic therapy, risk factors, prophylaxis, and management in patients with cancer. The cluster also discusses the development of clinical practice guidelines for VTE.",
-        "works_count": 163585,
+        "id": "https://openalex.org/T10290",
+        "name": "Pregnancy and preeclampsia studies",
+        "description": "This cluster of papers focuses on the pathophysiology, risk factors, diagnosis, and management of preeclampsia, including its association with placental development, hypertensive disorders, endothelial dysfunction, maternal mortality, fetal growth restriction, angiogenic factors, oxidative stress, and long-term cardiovascular health implications for both mothers and offspring.",
+        "works_count": 183963,
         "field": "Medicine",
-        "subfield": "Internal Medicine",
+        "subfield": "Obstetrics and Gynecology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T13102",
-        "name": "Soil and Environmental Studies",
-        "description": "This cluster of papers focuses on the evolution of soils in anthropogenic landscapes, including the study of paleosols, microbial communities, and environmental reconstruction. It explores the impact of agriculture, climate dynamics, and desertification on soil evolution and Holocene climate changes.",
-        "works_count": 109647,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Soil Science",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10075",
-        "name": "Atmospheric chemistry and aerosols",
-        "description": "This cluster of papers focuses on the characteristics, sources, impacts, and modeling of atmospheric aerosols, including black carbon and organic aerosols. It explores their role in air quality, climate forcing, haze pollution, and tropospheric chemistry.",
-        "works_count": 342357,
-        "field": "Earth and Planetary Sciences",
-        "subfield": "Atmospheric Science",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14115",
-        "name": "Legal processes and jurisprudence",
-        "description": "This cluster of papers focuses on the assessment, standards, and management of legal evidence in judicial proceedings. It covers topics such as standards of proof, credibility assessment, trial procedures, court decisions, human rights litigation, legal translation, and criminal justice.",
-        "works_count": 350370,
-        "field": "Social Sciences",
-        "subfield": "Law",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10195",
-        "name": "Antimicrobial Resistance in Staphylococcus",
-        "description": "This cluster of papers focuses on the epidemiology, pathophysiology, clinical manifestations, management, and genetic analysis of Methicillin-Resistant Staphylococcus aureus (MRSA) infections. It covers topics such as antimicrobial resistance, virulence factors, vancomycin resistance, community-acquired and healthcare-associated infections.",
-        "works_count": 112840,
-        "field": "Medicine",
-        "subfield": "Infectious Diseases",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10540",
-        "name": "Advanced Fluorescence Microscopy Techniques",
-        "description": "This cluster of papers covers a wide range of advances in fluorescence microscopy techniques, including super-resolution imaging, single-molecule imaging, fluorescence correlation spectroscopy, nanoscopy, and the development of various fluorescent probes such as calcium indicators and photoactivatable probes. It also includes applications of these techniques in studying cellular structures, protein-protein interactions, and neuronal activity.",
-        "works_count": 85341,
+        "id": "https://openalex.org/T11617",
+        "name": "Enzyme Production and Characterization",
+        "description": "This cluster of papers focuses on the molecular approaches, industrial applications, and biotechnological perspectives of microbial enzymes, particularly proteases, amylases, keratinases, and other thermostable enzymes. It also explores the potential of halophilic microorganisms for biotechnology and the use of extremophiles as a source for novel enzymes.",
+        "works_count": 129402,
         "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Biophysics",
+        "subfield": "Biotechnology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10647",
-        "name": "Coastal and Marine Dynamics",
-        "description": "This cluster of papers encompasses a wide range of topics related to coastal dynamics, including sea-level rise, shoreline change, wave modeling, coastal vulnerability, beach erosion, sediment transport, climate change impacts, coastal management, and remote sensing techniques. The papers collectively aim to understand and address the complex interactions between natural processes and human activities in coastal environments.",
-        "works_count": 216104,
-        "field": "Earth and Planetary Sciences",
-        "subfield": "Earth-Surface Processes",
+        "id": "https://openalex.org/T10281",
+        "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+        "description": "This cluster of papers focuses on advances in lithium battery technologies, including topics such as lithium-sulfur batteries, solid-state electrolytes, nanostructured cathodes, high-energy storage, dendrite-free deposition of lithium metal, polymer electrolytes, sulfur hosts for cathodes, ionic conductivity, cathode materials, and electrochemical stability.",
+        "works_count": 115239,
+        "field": "Engineering",
+        "subfield": "Electrical and Electronic Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10328",
-        "name": "Supply Chain and Inventory Management",
-        "description": "This cluster of papers focuses on the coordination and information sharing in supply chains, including topics such as inventory management, revenue management, dynamic pricing, demand forecasting, contracting, and risk management. It explores the challenges and strategies for achieving coordination and efficiency in dual-channel supply chains through various contract types and information sharing mechanisms.",
-        "works_count": 161953,
-        "field": "Decision Sciences",
-        "subfield": "Management Science and Operations Research",
+        "id": "https://openalex.org/T12803",
+        "name": "Cinema History and Criticism",
+        "description": "This cluster of papers encompasses a wide range of topics related to cinema and media studies, including the impact of cinema on education, the representation of history and society in film, the cultural and artistic significance of cinema, and the influence of technology on visual narrative. It explores the intersection of cinema with various aspects of modern society and delves into the historical, cultural, and educational dimensions of film and media.",
+        "works_count": 697941,
+        "field": "Arts and Humanities",
+        "subfield": "Visual Arts and Performing Arts",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11055",
-        "name": "Cardiac and Coronary Surgery Techniques",
-        "description": "This cluster of papers focuses on various aspects of cardiac surgery, particularly coronary artery bypass surgery, comparing on-pump versus off-pump techniques, assessing neurocognitive function, examining inflammatory responses, and evaluating graft patency and postoperative outcomes. The papers also discuss the impact of different surgical approaches, such as minimally invasive surgery, on cardiac and neurologic outcomes.",
-        "works_count": 109288,
+        "id": "https://openalex.org/T10292",
+        "name": "Acute Myocardial Infarction Research",
+        "description": "This cluster of papers focuses on the management, diagnosis, and treatment of acute myocardial infarction (heart attacks), including topics such as ST-segment elevation, troponin assays, thrombolytic therapy, primary angioplasty, and risk assessment. It also includes guidelines and recommendations for the management of acute coronary syndromes and cardiovascular disease.",
+        "works_count": 158248,
         "field": "Medicine",
-        "subfield": "Surgery",
+        "subfield": "Cardiology and Cardiovascular Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11048",
-        "name": "Bacteriophages and microbial interactions",
-        "description": "This cluster of papers explores the ecology, evolution, and applications of viruses in various ecosystems, with a focus on bacteriophages, marine viruses, viromes, and their potential therapeutic and nanotechnological implications.",
-        "works_count": 78180,
-        "field": "Immunology and Microbiology",
-        "subfield": "Virology",
+        "id": "https://openalex.org/T10982",
+        "name": "Motor Control and Adaptation",
+        "description": "This cluster of papers explores the computational principles, neural basis, and learning mechanisms underlying motor control, sensorimotor learning, feedback control, and the role of structures such as the cerebellum in motor skill acquisition. It delves into topics like muscle synergies, visuomotor integration, implicit learning, and neuroplasticity in the context of motor control.",
+        "works_count": 95968,
+        "field": "Neuroscience",
+        "subfield": "Cognitive Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T12836",
-        "name": "History and Developments in Astronomy",
-        "description": "This cluster of papers covers the historical development and impact of astronomy, with a focus on radio astronomy, transits of Venus, high-resolution imaging, spectroscopy, solar observations, early astronomical instruments, scientific expeditions, astronomical discoveries, cultural impact, and historical figures in the field. It provides insights into the evolution of astronomical techniques and their influence on society and scientific progress.",
-        "works_count": 174490,
+        "id": "https://openalex.org/T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "description": "This cluster of papers represents a wide range of advancements in quantum computing and simulation, covering topics such as fault-tolerant quantum computation, quantum machine learning, adiabatic quantum computation, quantum error correction, and topological quantum memory. The research also delves into quantum algorithms, variational quantum algorithms, and quantum simulation of various systems.",
+        "works_count": 87129,
         "field": "Physics and Astronomy",
-        "subfield": "Astronomy and Astrophysics",
+        "subfield": "Atomic and Molecular Physics, and Optics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10856",
-        "name": "Intellectual Property and Patents",
-        "description": "This cluster of papers focuses on the analysis of intellectual property rights, particularly patents, and their impact on innovation, market value, technology roadmapping, knowledge spillovers, licensing, and R&D incentives. It explores topics such as patent citations, global patent protection, and the relationship between a firm's patent quality and its market value.",
-        "works_count": 117085,
-        "field": "Business, Management and Accounting",
-        "subfield": "Management of Technology and Innovation",
+        "id": "https://openalex.org/T10632",
+        "name": "Housing Market and Economics",
+        "description": "This cluster of papers explores the consequences of mortgage credit expansion, housing supply dynamics, property values, and the impact of factors such as foreclosure, urban development, and homeownership on the housing market. It delves into the complexities of the real estate market and its interplay with economic variables.",
+        "works_count": 240511,
+        "field": "Economics, Econometrics and Finance",
+        "subfield": "Economics and Econometrics",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10844",
+        "name": "Radiation Dose and Imaging",
+        "description": "This cluster of papers focuses on the health risks associated with radiation exposure from medical imaging, particularly computed tomography (CT) scans. It explores the potential cancer risks, dose optimization techniques, and radiological protection measures related to ionizing radiation. The cluster also addresses the impact of pediatric CT scans and occupational exposure to radiation.",
+        "works_count": 117201,
+        "field": "Medicine",
+        "subfield": "Radiology, Nuclear Medicine and Imaging",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10489",
+        "name": "Regulation of Appetite and Obesity",
+        "description": "This cluster of papers explores the neuroendocrine regulation of appetite and body weight, focusing on the roles of leptin, ghrelin, and insulin in modulating food intake and energy balance. It delves into the intricate neural circuits within the hypothalamus and their interactions with various hormonal signals to regulate feeding behavior and metabolic homeostasis.",
+        "works_count": 80117,
+        "field": "Neuroscience",
+        "subfield": "Endocrine and Autonomic Systems",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10444",
+        "name": "Context-Aware Activity Recognition Systems",
+        "description": "This cluster of papers focuses on activity recognition in pervasive computing environments, utilizing wearable sensors and accelerometer data. It explores the application of context-aware systems for health monitoring, smart homes, and ambient intelligence. The papers also delve into the use of deep learning algorithms for accurate activity recognition and fall detection.",
+        "works_count": 75385,
+        "field": "Computer Science",
+        "subfield": "Computer Vision and Pattern Recognition",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12765",
+        "name": "Race, History, and American Society",
+        "description": "This cluster of papers explores the intersection of the Civil Rights Movement, Black Studies, and African American history. It delves into topics such as social movements, racial equality, Black Power, Pan-Africanism, feminism, and community activism within the context of the Cold War era.",
+        "works_count": 217706,
+        "field": "Social Sciences",
+        "subfield": "Sociology and Political Science",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,300 +4069,270 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11617",
+            "name": "Enzyme Production and Characterization",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10347",
-            "name": "Atmospheric aerosols and clouds",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W1907369419",
-          "https://openalex.org/W2130042267",
-          "https://openalex.org/W2116507044",
-          "https://openalex.org/W2144923407"
-        ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Atmospheric aerosols and clouds connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Atmospheric aerosols and clouds will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11588",
-            "name": "Atmospheric and Environmental Gas Dynamics",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10171",
+            "name": "Biofuel production and bioconversion",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2002570697",
-          "https://openalex.org/W2067209936",
-          "https://openalex.org/W2955601895"
+          "https://openalex.org/W2112723141",
+          "https://openalex.org/W2123030953",
+          "https://openalex.org/W2152756549"
         ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Atmospheric and Environmental Gas Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Atmospheric and Environmental Gas Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Enzyme Production and Characterization and Biofuel production and bioconversion connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Enzyme Production and Characterization and Biofuel production and bioconversion will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12803",
+            "name": "Cinema History and Criticism",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11882",
-            "name": "Plant biochemistry and biosynthesis",
+            "id": "https://openalex.org/T11540",
+            "name": "Gender, Feminism, and Media",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2494576621",
+          "https://openalex.org/W2005440828"
+        ],
+        "research_question": "How are Cinema History and Criticism and Gender, Feminism, and Media connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Cinema History and Criticism and Gender, Feminism, and Media will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12803",
+            "name": "Cinema History and Criticism",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12275",
+            "name": "Gender and Feminist Studies",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2494576621",
+          "https://openalex.org/W2005440828"
+        ],
+        "research_question": "How are Cinema History and Criticism and Gender and Feminist Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Cinema History and Criticism and Gender and Feminist Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10290",
+            "name": "Pregnancy and preeclampsia studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10422",
+            "name": "Angiogenesis and VEGF in Cancer",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2002570697",
-          "https://openalex.org/W2067209936",
-          "https://openalex.org/W2955601895"
+          "https://openalex.org/W2143180984",
+          "https://openalex.org/W2081255404"
         ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Plant biochemistry and biosynthesis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Plant biochemistry and biosynthesis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Pregnancy and preeclampsia studies and Angiogenesis and VEGF in Cancer connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Pregnancy and preeclampsia studies and Angiogenesis and VEGF in Cancer will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T14115",
-            "name": "Legal processes and jurisprudence",
+            "id": "https://openalex.org/T10281",
+            "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12875",
+            "name": "Thermal Expansion and Ionic Conductivity",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2153511586",
+          "https://openalex.org/W2587767928"
+        ],
+        "research_question": "How are Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries and Thermal Expansion and Ionic Conductivity connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries and Thermal Expansion and Ionic Conductivity will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12803",
+            "name": "Cinema History and Criticism",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12765",
+            "name": "Race, History, and American Society",
             "field": "Social Sciences",
             "domain": "Social Sciences"
-          },
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W4246529512"
+        ],
+        "research_question": "How are Cinema History and Criticism and Race, History, and American Society connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Cinema History and Criticism and Race, History, and American Society will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
           {
-            "id": "https://openalex.org/T11762",
-            "name": "Law, Economics, and Judicial Systems",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T12803",
+            "name": "Cinema History and Criticism",
+            "field": "Arts and Humanities",
             "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2797213284",
-          "https://openalex.org/W4250200506",
-          "https://openalex.org/W4232124602"
-        ],
-        "research_question": "How are Legal processes and jurisprudence and Law, Economics, and Judicial Systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Legal processes and jurisprudence and Law, Economics, and Judicial Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10117",
-            "name": "Advanced Combustion Engine Technologies",
-            "field": "Chemical Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2116507044",
-          "https://openalex.org/W2144923407"
-        ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Advanced Combustion Engine Technologies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Advanced Combustion Engine Technologies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13102",
-            "name": "Soil and Environmental Studies",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11740",
-            "name": "Geochemistry and Elemental Analysis",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2036057044",
-          "https://openalex.org/W1980600502"
-        ],
-        "research_question": "How are Soil and Environmental Studies and Geochemistry and Elemental Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil and Environmental Studies and Geochemistry and Elemental Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13102",
-            "name": "Soil and Environmental Studies",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10001",
-            "name": "Geological and Geochemical Analysis",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2036057044",
-          "https://openalex.org/W1980600502"
-        ],
-        "research_question": "How are Soil and Environmental Studies and Geological and Geochemical Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil and Environmental Studies and Geological and Geochemical Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10029",
-            "name": "Climate variability and models",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1907369419"
-        ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Climate variability and models connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Climate variability and models will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11371",
-            "name": "Wind and Air Flow Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1485504984"
-        ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Wind and Air Flow Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Wind and Air Flow Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10190",
-            "name": "Air Quality and Health Impacts",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2130042267"
-        ],
-        "research_question": "How are Atmospheric chemistry and aerosols and Air Quality and Health Impacts connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Atmospheric chemistry and aerosols and Air Quality and Health Impacts will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T14115",
-            "name": "Legal processes and jurisprudence",
+            "id": "https://openalex.org/T13788",
+            "name": "Cultural Identity and Representation",
             "field": "Social Sciences",
             "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14185",
-            "name": "Research, Science, and Academia",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W4248170299"
+          "https://openalex.org/W4246529512"
         ],
-        "research_question": "How are Legal processes and jurisprudence and Research, Science, and Academia connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Legal processes and jurisprudence and Research, Science, and Academia will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Cinema History and Criticism and Cultural Identity and Representation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Cinema History and Criticism and Cultural Identity and Representation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13102",
-            "name": "Soil and Environmental Studies",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T11617",
+            "name": "Enzyme Production and Characterization",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13058",
-            "name": "Soil and Land Suitability Analysis",
-            "field": "Environmental Science",
+            "id": "https://openalex.org/T10661",
+            "name": "biodegradable polymer synthesis and properties",
+            "field": "Materials Science",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W119626103"
+          "https://openalex.org/W3015207233"
         ],
-        "research_question": "How are Soil and Environmental Studies and Soil and Land Suitability Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil and Environmental Studies and Soil and Land Suitability Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Enzyme Production and Characterization and biodegradable polymer synthesis and properties connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Enzyme Production and Characterization and biodegradable polymer synthesis and properties will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11617",
+            "name": "Enzyme Production and Characterization",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10098",
+            "name": "Ruminant Nutrition and Digestive Physiology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2123030953"
+        ],
+        "research_question": "How are Enzyme Production and Characterization and Ruminant Nutrition and Digestive Physiology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Enzyme Production and Characterization and Ruminant Nutrition and Digestive Physiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10290",
+            "name": "Pregnancy and preeclampsia studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11510",
+            "name": "Reproductive System and Pregnancy",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1984970610"
+        ],
+        "research_question": "How are Pregnancy and preeclampsia studies and Reproductive System and Pregnancy connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Pregnancy and preeclampsia studies and Reproductive System and Pregnancy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10281",
+            "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13159",
+            "name": "Structural mechanics and materials",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1987722945"
+        ],
+        "research_question": "How are Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries and Structural mechanics and materials connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries and Structural mechanics and materials will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4384,44 +4354,43 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 22,
-    "new_candidate_leads": 12,
+    "candidate_leads_generated": 21,
+    "new_candidate_leads": 11,
     "selected_next_investigation": {
-      "id": "lead-a385acdb488ea744",
-      "key": "https://openalex.org/T10075|https://openalex.org/T11882",
+      "id": "lead-cf9334471e1acbdb",
+      "key": "https://openalex.org/T10290|https://openalex.org/T10422",
       "topics": [
         {
-          "id": "https://openalex.org/T10075",
-          "name": "Atmospheric chemistry and aerosols",
-          "field": "Earth and Planetary Sciences",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10290",
+          "name": "Pregnancy and preeclampsia studies",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T11882",
-          "name": "Plant biochemistry and biosynthesis",
+          "id": "https://openalex.org/T10422",
+          "name": "Angiogenesis and VEGF in Cancer",
           "field": "Biochemistry, Genetics and Molecular Biology",
           "domain": "Life Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Atmospheric chemistry and aerosols and Plant biochemistry and biosynthesis associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Atmospheric chemistry and aerosols and Plant biochemistry and biosynthesis; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Pregnancy and preeclampsia studies and Angiogenesis and VEGF in Cancer associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Pregnancy and preeclampsia studies and Angiogenesis and VEGF in Cancer; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2002570697",
-          "https://openalex.org/W2067209936",
-          "https://openalex.org/W2955601895"
+          "https://openalex.org/W2143180984",
+          "https://openalex.org/W2081255404"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7411,
+      "priority_score": 0.7222,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.361,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4460,102 +4429,30 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-a385acdb488ea744",
-        "key": "https://openalex.org/T10075|https://openalex.org/T11882",
+        "id": "lead-cf9334471e1acbdb",
+        "key": "https://openalex.org/T10290|https://openalex.org/T10422",
         "topics": [
           {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10290",
+            "name": "Pregnancy and preeclampsia studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11882",
-            "name": "Plant biochemistry and biosynthesis",
+            "id": "https://openalex.org/T10422",
+            "name": "Angiogenesis and VEGF in Cancer",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Atmospheric chemistry and aerosols and Plant biochemistry and biosynthesis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Atmospheric chemistry and aerosols and Plant biochemistry and biosynthesis; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2002570697",
-            "https://openalex.org/W2067209936",
-            "https://openalex.org/W2955601895"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-86d4ba0626710751",
-        "key": "https://openalex.org/T10001|https://openalex.org/T13102",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13102",
-            "name": "Soil and Environmental Studies",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10001",
-            "name": "Geological and Geochemical Analysis",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Soil and Environmental Studies and Geological and Geochemical Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil and Environmental Studies and Geological and Geochemical Analysis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Pregnancy and preeclampsia studies and Angiogenesis and VEGF in Cancer associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Pregnancy and preeclampsia studies and Angiogenesis and VEGF in Cancer; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2036057044",
-            "https://openalex.org/W1980600502"
+            "https://openalex.org/W2143180984",
+            "https://openalex.org/W2081255404"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4603,175 +4500,31 @@
         }
       },
       {
-        "id": "lead-a4d361ba621d7d4d",
-        "key": "https://openalex.org/T11740|https://openalex.org/T13102",
+        "id": "lead-050ab8b50e9d3f91",
+        "key": "https://openalex.org/T10171|https://openalex.org/T11617",
         "topics": [
           {
-            "id": "https://openalex.org/T13102",
-            "name": "Soil and Environmental Studies",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T11617",
+            "name": "Enzyme Production and Characterization",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11740",
-            "name": "Geochemistry and Elemental Analysis",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10171",
+            "name": "Biofuel production and bioconversion",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Soil and Environmental Studies and Geochemistry and Elemental Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil and Environmental Studies and Geochemistry and Elemental Analysis; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2036057044",
-            "https://openalex.org/W1980600502"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-2f63807e4b9f4c52",
-        "key": "https://openalex.org/T10075|https://openalex.org/T10347",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10347",
-            "name": "Atmospheric aerosols and clouds",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Atmospheric chemistry and aerosols and Atmospheric aerosols and clouds associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Atmospheric chemistry and aerosols and Atmospheric aerosols and clouds; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W1907369419",
-            "https://openalex.org/W2130042267",
-            "https://openalex.org/W2116507044",
-            "https://openalex.org/W2144923407"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-82fc7bd758250391",
-        "key": "https://openalex.org/T10075|https://openalex.org/T11588",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11588",
-            "name": "Atmospheric and Environmental Gas Dynamics",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Atmospheric chemistry and aerosols and Atmospheric and Environmental Gas Dynamics associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Atmospheric chemistry and aerosols and Atmospheric and Environmental Gas Dynamics; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Enzyme Production and Characterization and Biofuel production and bioconversion associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Enzyme Production and Characterization and Biofuel production and bioconversion; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2002570697",
-            "https://openalex.org/W2067209936",
-            "https://openalex.org/W2955601895"
+            "https://openalex.org/W2112723141",
+            "https://openalex.org/W2123030953",
+            "https://openalex.org/W2152756549"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4819,101 +4572,29 @@
         }
       },
       {
-        "id": "lead-44528a3684057567",
-        "key": "https://openalex.org/T11762|https://openalex.org/T14115",
+        "id": "lead-839b5bebc3cb5425",
+        "key": "https://openalex.org/T10290|https://openalex.org/T11510",
         "topics": [
           {
-            "id": "https://openalex.org/T14115",
-            "name": "Legal processes and jurisprudence",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10290",
+            "name": "Pregnancy and preeclampsia studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11762",
-            "name": "Law, Economics, and Judicial Systems",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Legal processes and jurisprudence and Law, Economics, and Judicial Systems associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Legal processes and jurisprudence and Law, Economics, and Judicial Systems; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2797213284",
-            "https://openalex.org/W4250200506",
-            "https://openalex.org/W4232124602"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-fdd3266662378ac4",
-        "key": "https://openalex.org/T13058|https://openalex.org/T13102",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13102",
-            "name": "Soil and Environmental Studies",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T11510",
+            "name": "Reproductive System and Pregnancy",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13058",
-            "name": "Soil and Land Suitability Analysis",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Soil and Environmental Studies and Soil and Land Suitability Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil and Environmental Studies and Soil and Land Suitability Analysis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Pregnancy and preeclampsia studies and Reproductive System and Pregnancy associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Pregnancy and preeclampsia studies and Reproductive System and Pregnancy; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W119626103"
+            "https://openalex.org/W1984970610"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4961,30 +4642,100 @@
         }
       },
       {
-        "id": "lead-b56226041aff5444",
-        "key": "https://openalex.org/T10075|https://openalex.org/T10117",
+        "id": "lead-20676149c4648c44",
+        "key": "https://openalex.org/T10661|https://openalex.org/T11617",
         "topics": [
           {
-            "id": "https://openalex.org/T10075",
-            "name": "Atmospheric chemistry and aerosols",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11617",
+            "name": "Enzyme Production and Characterization",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10117",
-            "name": "Advanced Combustion Engine Technologies",
-            "field": "Chemical Engineering",
+            "id": "https://openalex.org/T10661",
+            "name": "biodegradable polymer synthesis and properties",
+            "field": "Materials Science",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Atmospheric chemistry and aerosols and Advanced Combustion Engine Technologies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Atmospheric chemistry and aerosols and Advanced Combustion Engine Technologies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Enzyme Production and Characterization and biodegradable polymer synthesis and properties associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Enzyme Production and Characterization and biodegradable polymer synthesis and properties; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W3015207233"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-12c6cd54e8bd0857",
+        "key": "https://openalex.org/T10281|https://openalex.org/T12875",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10281",
+            "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12875",
+            "name": "Thermal Expansion and Ionic Conductivity",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries and Thermal Expansion and Ionic Conductivity associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries and Thermal Expansion and Ionic Conductivity; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2116507044",
-            "https://openalex.org/W2144923407"
+            "https://openalex.org/W2153511586",
+            "https://openalex.org/W2587767928"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5030,11 +4781,223 @@
             "Human domain review and independent replication are required before strong claims."
           ]
         }
+      },
+      {
+        "id": "lead-bb9cd375e7f0cab6",
+        "key": "https://openalex.org/T11540|https://openalex.org/T12803",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12803",
+            "name": "Cinema History and Criticism",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11540",
+            "name": "Gender, Feminism, and Media",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Cinema History and Criticism and Gender, Feminism, and Media associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Cinema History and Criticism and Gender, Feminism, and Media; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2494576621",
+            "https://openalex.org/W2005440828"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-e3567fcd1e1009b8",
+        "key": "https://openalex.org/T12275|https://openalex.org/T12803",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12803",
+            "name": "Cinema History and Criticism",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12275",
+            "name": "Gender and Feminist Studies",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Cinema History and Criticism and Gender and Feminist Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Cinema History and Criticism and Gender and Feminist Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2494576621",
+            "https://openalex.org/W2005440828"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-1758aa88516ce710",
+        "key": "https://openalex.org/T10098|https://openalex.org/T11617",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11617",
+            "name": "Enzyme Production and Characterization",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10098",
+            "name": "Ruminant Nutrition and Digestive Physiology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Enzyme Production and Characterization and Ruminant Nutrition and Digestive Physiology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Enzyme Production and Characterization and Ruminant Nutrition and Digestive Physiology; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2123030953"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6505,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
       }
     ],
     "memory": {
-      "cycles_completed": 19,
-      "distinct_hypothesis_keys_seen": 239,
+      "cycles_completed": 20,
+      "distinct_hypothesis_keys_seen": 250,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -5176,7 +5139,7 @@
       ]
     },
     {
-      "indexed_work_count": 427,
+      "indexed_work_count": 429,
       "results": [
         {
           "title": "Guinea: Background Appendices",
@@ -8423,14 +8386,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8459,6 +8422,57 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "gbif",
+        "name": "Global Biodiversity Information Facility",
+        "domains": [
+          "biology",
+          "ecology",
+          "biodiversity",
+          "environment"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "species",
+          "occurrence",
+          "wildlife",
+          "plants",
+          "animals"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.gbif.org/v1/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
       },
       {
         "id": "openalex",
@@ -8515,8 +8529,49 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": null,
-    "results": [],
+    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "results": [
+      {
+        "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
+        "year": 2006,
+        "type": "article",
+        "doi": "https://doi.org/10.3390/ijerph2006030026",
+        "openalex_id": "https://openalex.org/W2151580544",
+        "cited_by_count": 31
+      },
+      {
+        "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
+        "year": 2003,
+        "type": "book",
+        "doi": "https://doi.org/10.1596/0-8213-5669-0",
+        "openalex_id": "https://openalex.org/W2504057722",
+        "cited_by_count": 34
+      },
+      {
+        "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
+        "year": 2023,
+        "type": "conference-paper",
+        "doi": "https://doi.org/10.1051/e3sconf/202345101016",
+        "openalex_id": "https://openalex.org/W4388936344",
+        "cited_by_count": 1
+      },
+      {
+        "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
+        "year": 2017,
+        "type": "article",
+        "doi": "https://doi.org/10.1080/13696998.2016.1277228",
+        "openalex_id": "https://openalex.org/W2562498195",
+        "cited_by_count": 43
+      },
+      {
+        "title": "Searching for psychosis: INTREPID (1): systems for detecting untreated and first-episode cases of psychosis in diverse settings",
+        "year": 2015,
+        "type": "article",
+        "doi": "https://doi.org/10.1007/s00127-015-1013-6",
+        "openalex_id": "https://openalex.org/W2159553928",
+        "cited_by_count": 52
+      }
+    ],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8525,16 +8580,16 @@
     "research_plan": {
       "selected_pair": [
         "infant_mortality",
-        "unemployment"
+        "life_expectancy"
       ],
-      "priority_score": 0.6874,
+      "priority_score": 0.9969,
       "selected_labels": [
         "Infant mortality (per 1,000 live births)",
-        "Unemployment (% of labor force)"
+        "Life expectancy at birth (years)"
       ],
-      "selection_score": 0.3437,
+      "selection_score": 0.3323,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8543,8 +8598,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 43,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 44,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
