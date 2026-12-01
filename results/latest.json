@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261130T114147Z",
-  "started_at": "2026-11-30T11:41:29.136294+00:00",
-  "completed_at": "2026-11-30T11:41:47.797148+00:00",
+  "run_id": "20261201T021610Z",
+  "started_at": "2026-12-01T02:15:27.311195+00:00",
+  "completed_at": "2026-12-01T02:16:10.311865+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-11-30T11:41:29.136294+00:00",
+      "retrieved_at": "2026-12-01T02:15:27.311195+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289858855,
-      "2022": 253785396,
-      "2021": 241798755,
-      "2020": 214758355,
-      "2019": 186913915,
-      "2018": 160939589,
-      "2017": 154064115,
-      "2016": 141126635,
-      "2015": 114134666,
-      "2014": 106914082,
-      "2013": 91781888,
-      "2012": 83528242,
-      "2011": 71268999,
-      "2010": 65454584,
-      "2009": 56676397,
-      "2008": 49313146,
-      "2007": 45499285,
-      "2006": 40568820,
-      "2005": 38060618,
-      "2004": 34060900,
-      "2003": 30650750,
-      "2002": 28799868,
-      "2001": 26179335,
-      "2000": 25585290
+      "2023": 289859871,
+      "2022": 253787892,
+      "2021": 241799123,
+      "2020": 214759251,
+      "2019": 186914054,
+      "2018": 160940034,
+      "2017": 154064445,
+      "2016": 141127682,
+      "2015": 114135532,
+      "2014": 106914889,
+      "2013": 91782439,
+      "2012": 83528757,
+      "2011": 71313305,
+      "2010": 65455253,
+      "2009": 56677049,
+      "2008": 49313984,
+      "2007": 45500095,
+      "2006": 40569647,
+      "2005": 38061165,
+      "2004": 34061384,
+      "2003": 30651289,
+      "2002": 28802057,
+      "2001": 26180043,
+      "2000": 25586423
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3180,51 +3180,10 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 47,
-        "status": "some_indexed_matches",
-        "results": [
-          {
-            "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
-            "year": 2006,
-            "type": "article",
-            "doi": "https://doi.org/10.3390/ijerph2006030026",
-            "openalex_id": "https://openalex.org/W2151580544",
-            "cited_by_count": 31
-          },
-          {
-            "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
-            "year": 2003,
-            "type": "book",
-            "doi": "https://doi.org/10.1596/0-8213-5669-0",
-            "openalex_id": "https://openalex.org/W2504057722",
-            "cited_by_count": 34
-          },
-          {
-            "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
-            "year": 2023,
-            "type": "conference-paper",
-            "doi": "https://doi.org/10.1051/e3sconf/202345101016",
-            "openalex_id": "https://openalex.org/W4388936344",
-            "cited_by_count": 1
-          },
-          {
-            "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
-            "year": 2017,
-            "type": "article",
-            "doi": "https://doi.org/10.1080/13696998.2016.1277228",
-            "openalex_id": "https://openalex.org/W2562498195",
-            "cited_by_count": 43
-          },
-          {
-            "title": "Searching for psychosis: INTREPID (1): systems for detecting untreated and first-episode cases of psychosis in diverse settings",
-            "year": 2015,
-            "type": "article",
-            "doi": "https://doi.org/10.1007/s00127-015-1013-6",
-            "openalex_id": "https://openalex.org/W2159553928",
-            "cited_by_count": 52
-          }
-        ],
-        "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+        "indexed_work_count": null,
+        "status": "not_assessed",
+        "results": [],
+        "search_url": null,
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3344,10 +3303,10 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 0,
-        "status": "few_indexed_matches_in_bounded_search",
+        "indexed_work_count": null,
+        "status": "not_assessed",
         "results": [],
-        "search_url": "https://api.openalex.org/works?search=%22GDP+per+capita+%28constant+2015+US%24%29%22+AND+%22Current+health+expenditure+per+capita+%28US%24%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+        "search_url": null,
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3467,51 +3426,10 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 429,
-        "status": "substantial_indexed_literature",
-        "results": [
-          {
-            "title": "Guinea: Background Appendices",
-            "year": 1995,
-            "type": "article",
-            "doi": "https://doi.org/10.5089/9781451815887.002",
-            "openalex_id": "https://openalex.org/W4251447449",
-            "cited_by_count": 0
-          },
-          {
-            "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
-            "year": 2014,
-            "type": "preprint",
-            "doi": null,
-            "openalex_id": "https://openalex.org/W1495062917",
-            "cited_by_count": 5
-          },
-          {
-            "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
-            "year": 2025,
-            "type": "article",
-            "doi": "https://doi.org/10.47895/amp.vi0.6790",
-            "openalex_id": "https://openalex.org/W4410047673",
-            "cited_by_count": 0
-          },
-          {
-            "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
-            "year": 2024,
-            "type": "article",
-            "doi": "https://doi.org/10.56279/ter.v14i1.175",
-            "openalex_id": "https://openalex.org/W4401018809",
-            "cited_by_count": 8
-          },
-          {
-            "title": "Human development index in a context of human development: Review on the western Balkans countries",
-            "year": 2020,
-            "type": "article",
-            "doi": "https://doi.org/10.1002/brb3.1755",
-            "openalex_id": "https://openalex.org/W3047671339",
-            "cited_by_count": 115
-          }
-        ],
-        "search_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+        "indexed_work_count": null,
+        "status": "not_assessed",
+        "results": [],
+        "search_url": null,
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3549,51 +3467,10 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 97,
-        "status": "substantial_indexed_literature",
-        "results": [
-          {
-            "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
-            "year": 2023,
-            "type": "article",
-            "doi": "https://doi.org/10.3390/jcdd10020057",
-            "openalex_id": "https://openalex.org/W4318612675",
-            "cited_by_count": 18
-          },
-          {
-            "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
-            "year": 2025,
-            "type": "article",
-            "doi": "https://doi.org/10.47895/amp.vi0.6790",
-            "openalex_id": "https://openalex.org/W4410047673",
-            "cited_by_count": 0
-          },
-          {
-            "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
-            "year": 2022,
-            "type": "article",
-            "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
-            "openalex_id": "https://openalex.org/W4214774388",
-            "cited_by_count": 1
-          },
-          {
-            "title": "Trends of Urbanization in West Bengal: A District Level Study",
-            "year": 2023,
-            "type": "article",
-            "doi": "https://doi.org/10.48175/ijarsct-10419m",
-            "openalex_id": "https://openalex.org/W4393111855",
-            "cited_by_count": 0
-          },
-          {
-            "title": "The Little Data Book on Information and Communication Technology 2014",
-            "year": 2014,
-            "type": "book",
-            "doi": "https://doi.org/10.1596/978-1-4648-0177-8",
-            "openalex_id": "https://openalex.org/W4235301359",
-            "cited_by_count": 18
-          }
-        ],
-        "search_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+        "indexed_work_count": null,
+        "status": "not_assessed",
+        "results": [],
+        "search_url": null,
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3907,114 +3784,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 72,
+    "new_topics_in_sample": 75,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10217",
-        "name": "Cardiac electrophysiology and arrhythmias",
-        "description": "This cluster of papers focuses on the molecular mechanisms, genetic testing, and clinical aspects of cardiac arrhythmias, including Long-QT Syndrome, Brugada Syndrome, and Sudden Cardiac Death. It explores the role of ion channels, calcium signaling, and arrhythmogenic ion-channel remodeling in the heart.",
-        "works_count": 211903,
-        "field": "Medicine",
-        "subfield": "Cardiology and Cardiovascular Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11684",
-        "name": "Vibrio bacteria research studies",
-        "description": "This cluster of papers explores the dynamics, pathogenesis, and epidemiology of cholera bacteria, primarily focusing on Vibrio cholerae. It covers topics such as the Type VI Secretion System, viable but non-culturable state, climate influence on disease spread, bacterial transmission, environmental reservoirs, and the global impact of cholera.",
-        "works_count": 53451,
-        "field": "Immunology and Microbiology",
-        "subfield": "Microbiology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10110",
-        "name": "earthquake and tectonic studies",
-        "description": "This cluster of papers focuses on the study of seismic activity, tectonic plate interactions, and the geodetic measurements used to understand earthquake mechanisms, fault zones, subduction processes, and seismic hazard assessment. It covers topics such as slow slip events, fault frictional properties, seismic deformation, and the impact of geodetic measurements on understanding tectonic motion.",
-        "works_count": 300304,
-        "field": "Earth and Planetary Sciences",
-        "subfield": "Geophysics",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14003",
-        "name": "Labor Law and Work Dynamics",
-        "description": "This cluster of papers focuses on labor relations, social security systems, and the intersection of domestic work, telework, and gender equality. It explores topics such as labor rights, workplace safety, immigrant workers, and the impact of digital transformation on the labor market. Additionally, it delves into the reform of pension systems and the challenges related to ensuring fair treatment and protection for workers in various employment arrangements.",
-        "works_count": 370744,
-        "field": "Social Sciences",
-        "subfield": "Law",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10177",
-        "name": "Palliative Care and End-of-Life Issues",
-        "description": "This cluster of papers focuses on the integration of palliative care into end-of-life treatment, including advance care planning, family perspectives, communication strategies, prognostic disclosure, ICU care, ethical considerations, and health care costs. It explores the impact of early palliative care, patient and caregiver outcomes, and the quality of dying and death.",
-        "works_count": 210339,
+        "id": "https://openalex.org/T12196",
+        "name": "Community Health and Development",
+        "description": "This cluster of papers focuses on the empowerment of communities through collaborative partnerships, capacity building, and health promotion. It explores concepts such as sense of community, psychological empowerment, and social justice, with a particular emphasis on youth empowerment and interorganizational collaboration. The papers also delve into the effectiveness of community coalitions and the role of empowerment in addressing health disparities.",
+        "works_count": 51215,
         "field": "Medicine",
         "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11237",
-        "name": "Plant Gene Expression Analysis",
-        "description": "This cluster of papers explores the molecular mechanisms and regulation of flavonoid biosynthesis in plants, focusing on the roles of transcription factors such as MYB and WRKY in controlling the phenylpropanoid pathway and the production of anthocyanins. It delves into the intricate network of genes and signaling pathways involved in plant pigment biosynthesis, as well as the impact of flavonoids on plant development, stress responses, and interactions with the environment.",
-        "works_count": 31919,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
+        "id": "https://openalex.org/T10056",
+        "name": "Neurotransmitter Receptor Influence on Behavior",
+        "description": "This cluster of papers explores the neurobiological mechanisms underlying drug addiction and depression, focusing on the role of dopamine and serotonin, genetic variations, stress, neural plasticity, and the involvement of prefrontal cortex. It also delves into behavioral models and neurotransmitter systems related to compulsive behaviors.",
+        "works_count": 151637,
+        "field": "Neuroscience",
+        "subfield": "Cellular and Molecular Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10018",
-        "name": "Lithium- and Sodium-Ion Battery Electrodes",
-        "description": "This cluster of papers focuses on advancements in lithium-ion battery technology, including research on battery materials, nanostructured anodes, cathode materials, and electrode materials. It also covers topics related to energy storage, electrochemical performance, and rechargeable batteries.",
-        "works_count": 217662,
-        "field": "Engineering",
-        "subfield": "Electrical and Electronic Engineering",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14208",
-        "name": "Death, Funerary Practices, and Mourning",
-        "description": "This cluster of papers explores death, dying, and cultural practices surrounding mortality across various societies. It delves into topics such as palliative care, mourning rituals, funerary traditions, ethical considerations, historical perspectives, psychological impact, social attitudes, and religious beliefs.",
-        "works_count": 285198,
-        "field": "Social Sciences",
-        "subfield": "Anthropology",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10556",
-        "name": "Global Cancer Incidence and Screening",
-        "description": "This cluster of papers focuses on the global patterns of cancer incidence, mortality, and survival, with an emphasis on epidemiological research, health disparities, and the impact of various screening and preventive services. It covers a wide range of topics including breast cancer screening, risk factors for cancer, and the effectiveness of different healthcare interventions.",
-        "works_count": 103057,
-        "field": "Medicine",
-        "subfield": "Oncology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13246",
-        "name": "Agriculture, Plant Science, Crop Management",
-        "description": "This cluster of papers explores the effects of using effective microorganisms (EM) in agriculture, focusing on topics such as organic fertilizers, nutrient sources, seed yield, microbial inoculants, soil properties, plant growth, waste management, antioxidant properties, and sustainable agriculture.",
-        "works_count": 26069,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10095",
-        "name": "Cosmology and Gravitation Theories",
-        "description": "This cluster of papers focuses on the study of cosmological parameters, dark energy, cosmic microwave background, inflation, modified gravity, supernovae, baryon acoustic oscillations, general relativity, the Hubble constant, and scalar-tensor theories to understand the fundamental properties and evolution of the universe.",
-        "works_count": 204655,
+        "id": "https://openalex.org/T10039",
+        "name": "Stellar, planetary, and galactic studies",
+        "description": "This cluster of papers covers a wide range of topics in stellar astrophysics, including the study of exoplanets, galactic evolution, stellar and planetary system formation, and the exploration of the Milky Way. It encompasses research on massive stars, planetary systems around different types of stars, and the utilization of data from missions like Gaia and Kepler for understanding the properties and dynamics of celestial objects.",
+        "works_count": 521961,
         "field": "Physics and Astronomy",
         "subfield": "Astronomy and Astrophysics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11718",
-        "name": "Physical Education and Pedagogy",
-        "description": "This cluster of papers explores the benefits, practices, and challenges of physical education in schools, emphasizing topics such as sport education, teaching games for understanding, lifelong participation, pedagogical practices, teacher development, socialization theory, health promotion, gender dynamics, and youth engagement.",
-        "works_count": 201953,
+        "id": "https://openalex.org/T12307",
+        "name": "Ancient Near East History",
+        "description": "This cluster of papers covers a wide range of topics related to the ancient Near East, including Mesopotamian, Babylonian, Assyrian, Sumerian, and Hittite civilizations. It encompasses studies on ancient law, scribal traditions, cuneiform writing, economic activities, religious practices, royal libraries, diplomatic relations, and cultural interactions in the region.",
+        "works_count": 294939,
+        "field": "Arts and Humanities",
+        "subfield": "Archeology (arts and humanities)",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11290",
+        "name": "Preterm Birth and Chorioamnionitis",
+        "description": "This cluster of papers focuses on the epidemiology, causes, and management of preterm birth. It covers topics such as the role of inflammation, progesterone, chorioamnionitis, and intrauterine infection in preterm delivery. Additionally, it explores the impact of preterm birth on neurodevelopmental outcomes and maternal mortality.",
+        "works_count": 51083,
+        "field": "Medicine",
+        "subfield": "Obstetrics and Gynecology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T14405",
+        "name": "Fisheries and Aquaculture Studies",
+        "description": "This cluster of papers covers a wide range of topics related to sustainable agricultural development, resource management, and rural livelihoods. It includes discussions on water management, food security, fisheries, watershed management, smallholder farming, technology adoption, and environmental impact in the context of developing countries. The papers emphasize the challenges and opportunities for improving agricultural productivity, ensuring water sustainability, and enhancing the livelihoods of rural communities.",
+        "works_count": 96289,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "General Agricultural and Biological Sciences",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13344",
+        "name": "Industrial Automation and Control Systems",
+        "description": "This cluster of papers focuses on the diverse applications of Programmable Logic Controllers (PLCs) in industrial automation, including SCADA systems, wireless communication, machine vision for waste recycling, and remote monitoring and control. It also explores the use of OPC technology for real-time data exchange and the implementation of automation in various manufacturing processes.",
+        "works_count": 166661,
+        "field": "Engineering",
+        "subfield": "Control and Systems Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10794",
+        "name": "Islamic Studies and History",
+        "description": "This cluster of papers explores the politics of Islamic reform, including topics such as secularism, hermeneutics, empire, feminism, and gender equality in the context of the Middle East, with a focus on the Ottoman Empire and Iran. It delves into the complex interplay between religious traditions, modernity, and political dynamics in the region.",
+        "works_count": 179582,
         "field": "Social Sciences",
-        "subfield": "Education",
+        "subfield": "Political Science and International Relations",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12552",
+        "name": "Fetal and Pediatric Neurological Disorders",
+        "description": "This cluster of papers focuses on the development, disorders, and imaging techniques related to the fetal brain. It covers topics such as fetal MRI, cerebral and cerebellar development, corpus callosum agenesis, prenatal diagnosis of brain abnormalities, neuroimaging methods, genetic classification of malformations, and conditions like ventriculomegaly and pontocerebellar hypoplasia.",
+        "works_count": 34579,
+        "field": "Medicine",
+        "subfield": "Pediatrics, Perinatology and Child Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11650",
+        "name": "Skin and Cellular Biology Research",
+        "description": "This cluster of papers explores the biology, pathology, and molecular mechanisms related to keratins, intermediate filaments, and associated disorders such as epidermolysis bullosa, Netherton syndrome, and ichthyoses. It covers topics including keratin expression in human tissues, mutations in genes encoding serine protease inhibitors, the role of vimentin in cell adhesion and migration, and the structure and functions of keratin proteins in various epithelia.",
+        "works_count": 38980,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Cell Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10643",
+        "name": "Marine and coastal plant biology",
+        "description": "This cluster of papers focuses on the ecological dynamics of marine environments, with a particular emphasis on seagrasses, kelp forests, and macroalgae. It explores the impacts of climate change, ocean acidification, and human activities on marine biodiversity and ecosystem resilience. Additionally, it addresses the role of marine vegetation in coastal protection and the global distribution patterns of seaweed.",
+        "works_count": 140676,
+        "field": "Earth and Planetary Sciences",
+        "subfield": "Oceanography",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11003",
+        "name": "Disability Rights and Representation",
+        "description": "This cluster of papers represents an interdisciplinary study of disability and society, encompassing topics such as the social model of disability, epidemiological studies, intersectionality, human rights, poverty, feminist theory, identity, inclusion, ableism, and the global South. The papers critically examine the experiences, challenges, and rights of individuals with disabilities from various perspectives and advocate for a more inclusive and equitable society.",
+        "works_count": 164468,
+        "field": "Social Sciences",
+        "subfield": "Sociology and Political Science",
         "domain": "Social Sciences"
       }
     ],
@@ -4028,305 +3905,297 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T14003",
-            "name": "Labor Law and Work Dynamics",
+            "id": "https://openalex.org/T12307",
+            "name": "Ancient Near East History",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10087",
+            "name": "Archaeology and ancient environmental studies",
             "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13911",
-            "name": "Employment, Labor, and Gender Studies",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 5,
-        "example_work_ids": [
-          "https://openalex.org/W3083225435",
-          "https://openalex.org/W612878002",
-          "https://openalex.org/W2894829818",
-          "https://openalex.org/W2800706018",
-          "https://openalex.org/W159229756"
-        ],
-        "research_question": "How are Labor Law and Work Dynamics and Employment, Labor, and Gender Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Labor Law and Work Dynamics and Employment, Labor, and Gender Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11684",
-            "name": "Vibrio bacteria research studies",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10120",
-            "name": "Bacterial Genetics and Biotechnology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W1787690277",
-          "https://openalex.org/W1977151336",
-          "https://openalex.org/W2107109782",
-          "https://openalex.org/W1972038449"
-        ],
-        "research_question": "How are Vibrio bacteria research studies and Bacterial Genetics and Biotechnology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Vibrio bacteria research studies and Bacterial Genetics and Biotechnology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T14003",
-            "name": "Labor Law and Work Dynamics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13088",
-            "name": "Legal and Labor Studies",
-            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W612878002",
-          "https://openalex.org/W1501546894",
-          "https://openalex.org/W159229756"
+          "https://openalex.org/W4232900878",
+          "https://openalex.org/W2042032554",
+          "https://openalex.org/W32859390"
         ],
-        "research_question": "How are Labor Law and Work Dynamics and Legal and Labor Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Labor Law and Work Dynamics and Legal and Labor Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Ancient Near East History and Archaeology and ancient environmental studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Ancient Near East History and Archaeology and ancient environmental studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10110",
-            "name": "earthquake and tectonic studies",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10160",
-            "name": "Seismic Performance and Analysis",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W1994553199",
-          "https://openalex.org/W1904429860",
-          "https://openalex.org/W2105658614"
-        ],
-        "research_question": "How are earthquake and tectonic studies and Seismic Performance and Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between earthquake and tectonic studies and Seismic Performance and Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10493",
-            "name": "Ion channel regulation and function",
+            "id": "https://openalex.org/T11806",
+            "name": "Service-Learning and Community Engagement",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2137460360",
+          "https://openalex.org/W1984152675",
+          "https://openalex.org/W2105982574"
+        ],
+        "research_question": "How are Community Health and Development and Service-Learning and Community Engagement connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Service-Learning and Community Engagement will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10056",
+            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10043",
+            "name": "Substance Abuse Treatment and Outcomes",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2106862702",
+          "https://openalex.org/W1985645068",
+          "https://openalex.org/W2066848874"
+        ],
+        "research_question": "How are Neurotransmitter Receptor Influence on Behavior and Substance Abuse Treatment and Outcomes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurotransmitter Receptor Influence on Behavior and Substance Abuse Treatment and Outcomes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11944",
+            "name": "Participatory Visual Research Methods",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2140960626",
+          "https://openalex.org/W2164908162"
+        ],
+        "research_question": "How are Community Health and Development and Participatory Visual Research Methods connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Participatory Visual Research Methods will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10056",
+            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10261",
+            "name": "Genetic Associations and Epidemiology",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2050824263",
-          "https://openalex.org/W1968098810"
+          "https://openalex.org/W2162196924",
+          "https://openalex.org/W2106095564"
         ],
-        "research_question": "How are Cardiac electrophysiology and arrhythmias and Ion channel regulation and function connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cardiac electrophysiology and arrhythmias and Ion channel regulation and function will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Neurotransmitter Receptor Influence on Behavior and Genetic Associations and Epidemiology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurotransmitter Receptor Influence on Behavior and Genetic Associations and Epidemiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T14003",
-            "name": "Labor Law and Work Dynamics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10208",
-            "name": "Labor market dynamics and wage inequality",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W3121301164",
-          "https://openalex.org/W2894829818"
-        ],
-        "research_question": "How are Labor Law and Work Dynamics and Labor market dynamics and wage inequality connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Labor Law and Work Dynamics and Labor market dynamics and wage inequality will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T14003",
-            "name": "Labor Law and Work Dynamics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11421",
-            "name": "Labor Movements and Unions",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W3083225435",
-          "https://openalex.org/W2800706018"
-        ],
-        "research_question": "How are Labor Law and Work Dynamics and Labor Movements and Unions connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Labor Law and Work Dynamics and Labor Movements and Unions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11684",
-            "name": "Vibrio bacteria research studies",
-            "field": "Immunology and Microbiology",
+            "id": "https://openalex.org/T10056",
+            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10486",
-            "name": "Salmonella and Campylobacter epidemiology",
+            "id": "https://openalex.org/T10853",
+            "name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2041561931",
+          "https://openalex.org/W2106095564"
+        ],
+        "research_question": "How are Neurotransmitter Receptor Influence on Behavior and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurotransmitter Receptor Influence on Behavior and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12307",
+            "name": "Ancient Near East History",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13102",
+            "name": "Soil and Environmental Studies",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W4211185542",
-          "https://openalex.org/W578603601"
+          "https://openalex.org/W2042032554"
         ],
-        "research_question": "How are Vibrio bacteria research studies and Salmonella and Campylobacter epidemiology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Vibrio bacteria research studies and Salmonella and Campylobacter epidemiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Ancient Near East History and Soil and Environmental Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Ancient Near East History and Soil and Environmental Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10110",
-            "name": "earthquake and tectonic studies",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13800",
-            "name": "Earthquake and Disaster Impact Studies",
+            "id": "https://openalex.org/T12143",
+            "name": "Place Attachment and Urban Studies",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1960471763",
-          "https://openalex.org/W1904429860"
+          "https://openalex.org/W2154273558"
         ],
-        "research_question": "How are earthquake and tectonic studies and Earthquake and Disaster Impact Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between earthquake and tectonic studies and Earthquake and Disaster Impact Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Community Health and Development and Place Attachment and Urban Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Place Attachment and Urban Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10110",
-            "name": "earthquake and tectonic studies",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13018",
-            "name": "Seismology and Earthquake Studies",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2105658614",
-          "https://openalex.org/W2099857446"
-        ],
-        "research_question": "How are earthquake and tectonic studies and Seismology and Earthquake Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between earthquake and tectonic studies and Seismology and Earthquake Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11204",
-            "name": "Ion Channels and Receptors",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11239",
+            "name": "Social Capital and Networks",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2050824263"
+          "https://openalex.org/W2154273558"
         ],
-        "research_question": "How are Cardiac electrophysiology and arrhythmias and Ion Channels and Receptors connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cardiac electrophysiology and arrhythmias and Ion Channels and Receptors will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Community Health and Development and Social Capital and Networks connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Social Capital and Networks will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10724",
-            "name": "Ion Transport and Channel Regulation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T13502",
+            "name": "Community and Sustainable Development",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1968098810"
+          "https://openalex.org/W2064092984"
         ],
-        "research_question": "How are Cardiac electrophysiology and arrhythmias and Ion Transport and Channel Regulation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cardiac electrophysiology and arrhythmias and Ion Transport and Channel Regulation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Community Health and Development and Community and Sustainable Development connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Community and Sustainable Development will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12947",
+            "name": "Health, psychology, and well-being",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2064092984"
+        ],
+        "research_question": "How are Community Health and Development and Health, psychology, and well-being connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Health, psychology, and well-being will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11981",
+            "name": "Qualitative Research Methods and Ethics",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2140960626"
+        ],
+        "research_question": "How are Community Health and Development and Qualitative Research Methods and Ethics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Community Health and Development and Qualitative Research Methods and Ethics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4351,46 +4220,44 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-81dc9e854252e761",
-      "key": "https://openalex.org/T13911|https://openalex.org/T14003",
+      "id": "lead-6787ec04185a1fdb",
+      "key": "https://openalex.org/T10043|https://openalex.org/T10056",
       "topics": [
         {
-          "id": "https://openalex.org/T14003",
-          "name": "Labor Law and Work Dynamics",
-          "field": "Social Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T10056",
+          "name": "Neurotransmitter Receptor Influence on Behavior",
+          "field": "Neuroscience",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T13911",
-          "name": "Employment, Labor, and Gender Studies",
-          "field": "Business, Management and Accounting",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T10043",
+          "name": "Substance Abuse Treatment and Outcomes",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Labor Law and Work Dynamics and Employment, Labor, and Gender Studies associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Labor Law and Work Dynamics and Employment, Labor, and Gender Studies; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Neurotransmitter Receptor Influence on Behavior and Substance Abuse Treatment and Outcomes associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Neurotransmitter Receptor Influence on Behavior and Substance Abuse Treatment and Outcomes; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W3083225435",
-          "https://openalex.org/W612878002",
-          "https://openalex.org/W2894829818",
-          "https://openalex.org/W2800706018",
-          "https://openalex.org/W159229756"
+          "https://openalex.org/W2106862702",
+          "https://openalex.org/W1985645068",
+          "https://openalex.org/W2066848874"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7227,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.455,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4426,46 +4293,44 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-81dc9e854252e761",
-        "key": "https://openalex.org/T13911|https://openalex.org/T14003",
+        "id": "lead-6787ec04185a1fdb",
+        "key": "https://openalex.org/T10043|https://openalex.org/T10056",
         "topics": [
           {
-            "id": "https://openalex.org/T14003",
-            "name": "Labor Law and Work Dynamics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10056",
+            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13911",
-            "name": "Employment, Labor, and Gender Studies",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10043",
+            "name": "Substance Abuse Treatment and Outcomes",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Labor Law and Work Dynamics and Employment, Labor, and Gender Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Labor Law and Work Dynamics and Employment, Labor, and Gender Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Neurotransmitter Receptor Influence on Behavior and Substance Abuse Treatment and Outcomes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Neurotransmitter Receptor Influence on Behavior and Substance Abuse Treatment and Outcomes; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 5,
+          "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W3083225435",
-            "https://openalex.org/W612878002",
-            "https://openalex.org/W2894829818",
-            "https://openalex.org/W2800706018",
-            "https://openalex.org/W159229756"
+            "https://openalex.org/W2106862702",
+            "https://openalex.org/W1985645068",
+            "https://openalex.org/W2066848874"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7227,
+        "priority_score": 0.7411,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.589,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4500,30 +4365,102 @@
         }
       },
       {
-        "id": "lead-588b018675cac52f",
-        "key": "https://openalex.org/T10110|https://openalex.org/T13800",
+        "id": "lead-1316b9e9c9d6d909",
+        "key": "https://openalex.org/T11806|https://openalex.org/T12196",
         "topics": [
           {
-            "id": "https://openalex.org/T10110",
-            "name": "earthquake and tectonic studies",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13800",
-            "name": "Earthquake and Disaster Impact Studies",
+            "id": "https://openalex.org/T11806",
+            "name": "Service-Learning and Community Engagement",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are earthquake and tectonic studies and Earthquake and Disaster Impact Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between earthquake and tectonic studies and Earthquake and Disaster Impact Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Community Health and Development and Service-Learning and Community Engagement associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Community Health and Development and Service-Learning and Community Engagement; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2137460360",
+            "https://openalex.org/W1984152675",
+            "https://openalex.org/W2105982574"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-9c9cfe4de76236ef",
+        "key": "https://openalex.org/T10056|https://openalex.org/T10853",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10056",
+            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10853",
+            "name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Neurotransmitter Receptor Influence on Behavior and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Neurotransmitter Receptor Influence on Behavior and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1960471763",
-            "https://openalex.org/W1904429860"
+            "https://openalex.org/W2041561931",
+            "https://openalex.org/W2106095564"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4571,30 +4508,30 @@
         }
       },
       {
-        "id": "lead-ea325f9a82b9dd92",
-        "key": "https://openalex.org/T10217|https://openalex.org/T10493",
+        "id": "lead-bc1e70097cb2fc48",
+        "key": "https://openalex.org/T11944|https://openalex.org/T12196",
         "topics": [
           {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10493",
-            "name": "Ion channel regulation and function",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11944",
+            "name": "Participatory Visual Research Methods",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Cardiac electrophysiology and arrhythmias and Ion channel regulation and function associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cardiac electrophysiology and arrhythmias and Ion channel regulation and function; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Community Health and Development and Participatory Visual Research Methods associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Community Health and Development and Participatory Visual Research Methods; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2050824263",
-            "https://openalex.org/W1968098810"
+            "https://openalex.org/W2140960626",
+            "https://openalex.org/W2164908162"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4642,176 +4579,31 @@
         }
       },
       {
-        "id": "lead-e55176542400634e",
-        "key": "https://openalex.org/T10120|https://openalex.org/T11684",
+        "id": "lead-e39e1e09eca4be23",
+        "key": "https://openalex.org/T10087|https://openalex.org/T12307",
         "topics": [
           {
-            "id": "https://openalex.org/T11684",
-            "name": "Vibrio bacteria research studies",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T12307",
+            "name": "Ancient Near East History",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10120",
-            "name": "Bacterial Genetics and Biotechnology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Vibrio bacteria research studies and Bacterial Genetics and Biotechnology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Vibrio bacteria research studies and Bacterial Genetics and Biotechnology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W1787690277",
-            "https://openalex.org/W1977151336",
-            "https://openalex.org/W2107109782",
-            "https://openalex.org/W1972038449"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-9736e632eff67f8b",
-        "key": "https://openalex.org/T10110|https://openalex.org/T10160",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10110",
-            "name": "earthquake and tectonic studies",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10160",
-            "name": "Seismic Performance and Analysis",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are earthquake and tectonic studies and Seismic Performance and Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between earthquake and tectonic studies and Seismic Performance and Analysis; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W1994553199",
-            "https://openalex.org/W1904429860",
-            "https://openalex.org/W2105658614"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-367073f3a30c03c9",
-        "key": "https://openalex.org/T13088|https://openalex.org/T14003",
-        "topics": [
-          {
-            "id": "https://openalex.org/T14003",
-            "name": "Labor Law and Work Dynamics",
+            "id": "https://openalex.org/T10087",
+            "name": "Archaeology and ancient environmental studies",
             "field": "Social Sciences",
             "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13088",
-            "name": "Legal and Labor Studies",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Labor Law and Work Dynamics and Legal and Labor Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Labor Law and Work Dynamics and Legal and Labor Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Ancient Near East History and Archaeology and ancient environmental studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Ancient Near East History and Archaeology and ancient environmental studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W612878002",
-            "https://openalex.org/W1501546894",
-            "https://openalex.org/W159229756"
+            "https://openalex.org/W4232900878",
+            "https://openalex.org/W2042032554",
+            "https://openalex.org/W32859390"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4859,29 +4651,29 @@
         }
       },
       {
-        "id": "lead-51e24a8cbe2cc4f8",
-        "key": "https://openalex.org/T10217|https://openalex.org/T10724",
+        "id": "lead-b220ee994fc06df9",
+        "key": "https://openalex.org/T11239|https://openalex.org/T12196",
         "topics": [
           {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10724",
-            "name": "Ion Transport and Channel Regulation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11239",
+            "name": "Social Capital and Networks",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Cardiac electrophysiology and arrhythmias and Ion Transport and Channel Regulation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cardiac electrophysiology and arrhythmias and Ion Transport and Channel Regulation; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Community Health and Development and Social Capital and Networks associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Community Health and Development and Social Capital and Networks; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1968098810"
+            "https://openalex.org/W2154273558"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4929,29 +4721,99 @@
         }
       },
       {
-        "id": "lead-fda08573e7c3cb11",
-        "key": "https://openalex.org/T10217|https://openalex.org/T11204",
+        "id": "lead-5081031ff091bd46",
+        "key": "https://openalex.org/T11981|https://openalex.org/T12196",
         "topics": [
           {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11204",
-            "name": "Ion Channels and Receptors",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11981",
+            "name": "Qualitative Research Methods and Ethics",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Cardiac electrophysiology and arrhythmias and Ion Channels and Receptors associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cardiac electrophysiology and arrhythmias and Ion Channels and Receptors; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Community Health and Development and Qualitative Research Methods and Ethics associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Community Health and Development and Qualitative Research Methods and Ethics; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2050824263"
+            "https://openalex.org/W2140960626"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-97f5b24093ed6f45",
+        "key": "https://openalex.org/T12143|https://openalex.org/T12196",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12196",
+            "name": "Community Health and Development",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12143",
+            "name": "Place Attachment and Urban Studies",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Community Health and Development and Place Attachment and Urban Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Community Health and Development and Place Attachment and Urban Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2154273558"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5000,8 +4862,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 22,
-      "distinct_hypothesis_keys_seen": 273,
+      "cycles_completed": 23,
+      "distinct_hypothesis_keys_seen": 285,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -5034,63 +4896,30 @@
   },
   "literature_screenings": [
     {
-      "indexed_work_count": 47,
-      "results": [
-        {
-          "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
-          "year": 2006,
-          "type": "article",
-          "doi": "https://doi.org/10.3390/ijerph2006030026",
-          "openalex_id": "https://openalex.org/W2151580544",
-          "cited_by_count": 31
-        },
-        {
-          "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
-          "year": 2003,
-          "type": "book",
-          "doi": "https://doi.org/10.1596/0-8213-5669-0",
-          "openalex_id": "https://openalex.org/W2504057722",
-          "cited_by_count": 34
-        },
-        {
-          "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
-          "year": 2023,
-          "type": "conference-paper",
-          "doi": "https://doi.org/10.1051/e3sconf/202345101016",
-          "openalex_id": "https://openalex.org/W4388936344",
-          "cited_by_count": 1
-        },
-        {
-          "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
-          "year": 2017,
-          "type": "article",
-          "doi": "https://doi.org/10.1080/13696998.2016.1277228",
-          "openalex_id": "https://openalex.org/W2562498195",
-          "cited_by_count": 43
-        },
-        {
-          "title": "Searching for psychosis: INTREPID (1): systems for detecting untreated and first-episode cases of psychosis in diverse settings",
-          "year": 2015,
-          "type": "article",
-          "doi": "https://doi.org/10.1007/s00127-015-1013-6",
-          "openalex_id": "https://openalex.org/W2159553928",
-          "cited_by_count": 52
-        }
-      ],
-      "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "infant_mortality",
         "life_expectancy"
-      ]
+      ],
+      "indexed_work_count": null,
+      "results": [],
+      "search_url": null,
+      "failure": {
+        "error_type": "HTTPError",
+        "message": "HTTP Error 429: Too Many Requests"
+      }
     },
     {
-      "indexed_work_count": 0,
-      "results": [],
-      "search_url": "https://api.openalex.org/works?search=%22GDP+per+capita+%28constant+2015+US%24%29%22+AND+%22Current+health+expenditure+per+capita+%28US%24%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "gdp_per_capita",
         "health_spending"
-      ]
+      ],
+      "indexed_work_count": null,
+      "results": [],
+      "search_url": null,
+      "failure": {
+        "error_type": "HTTPError",
+        "message": "HTTP Error 429: Too Many Requests"
+      }
     },
     {
       "variables": [
@@ -5106,104 +4935,30 @@
       }
     },
     {
-      "indexed_work_count": 429,
-      "results": [
-        {
-          "title": "Guinea: Background Appendices",
-          "year": 1995,
-          "type": "article",
-          "doi": "https://doi.org/10.5089/9781451815887.002",
-          "openalex_id": "https://openalex.org/W4251447449",
-          "cited_by_count": 0
-        },
-        {
-          "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
-          "year": 2014,
-          "type": "preprint",
-          "doi": null,
-          "openalex_id": "https://openalex.org/W1495062917",
-          "cited_by_count": 5
-        },
-        {
-          "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
-          "year": 2025,
-          "type": "article",
-          "doi": "https://doi.org/10.47895/amp.vi0.6790",
-          "openalex_id": "https://openalex.org/W4410047673",
-          "cited_by_count": 0
-        },
-        {
-          "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
-          "year": 2024,
-          "type": "article",
-          "doi": "https://doi.org/10.56279/ter.v14i1.175",
-          "openalex_id": "https://openalex.org/W4401018809",
-          "cited_by_count": 8
-        },
-        {
-          "title": "Human development index in a context of human development: Review on the western Balkans countries",
-          "year": 2020,
-          "type": "article",
-          "doi": "https://doi.org/10.1002/brb3.1755",
-          "openalex_id": "https://openalex.org/W3047671339",
-          "cited_by_count": 115
-        }
-      ],
-      "search_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "life_expectancy",
         "literacy"
-      ]
+      ],
+      "indexed_work_count": null,
+      "results": [],
+      "search_url": null,
+      "failure": {
+        "error_type": "HTTPError",
+        "message": "HTTP Error 429: Too Many Requests"
+      }
     },
     {
-      "indexed_work_count": 97,
-      "results": [
-        {
-          "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
-          "year": 2023,
-          "type": "article",
-          "doi": "https://doi.org/10.3390/jcdd10020057",
-          "openalex_id": "https://openalex.org/W4318612675",
-          "cited_by_count": 18
-        },
-        {
-          "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
-          "year": 2025,
-          "type": "article",
-          "doi": "https://doi.org/10.47895/amp.vi0.6790",
-          "openalex_id": "https://openalex.org/W4410047673",
-          "cited_by_count": 0
-        },
-        {
-          "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
-          "year": 2022,
-          "type": "article",
-          "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
-          "openalex_id": "https://openalex.org/W4214774388",
-          "cited_by_count": 1
-        },
-        {
-          "title": "Trends of Urbanization in West Bengal: A District Level Study",
-          "year": 2023,
-          "type": "article",
-          "doi": "https://doi.org/10.48175/ijarsct-10419m",
-          "openalex_id": "https://openalex.org/W4393111855",
-          "cited_by_count": 0
-        },
-        {
-          "title": "The Little Data Book on Information and Communication Technology 2014",
-          "year": 2014,
-          "type": "book",
-          "doi": "https://doi.org/10.1596/978-1-4648-0177-8",
-          "openalex_id": "https://openalex.org/W4235301359",
-          "cited_by_count": 18
-        }
-      ],
-      "search_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "literacy",
         "urban_population"
-      ]
+      ],
+      "indexed_work_count": null,
+      "results": [],
+      "search_url": null,
+      "failure": {
+        "error_type": "HTTPError",
+        "message": "HTTP Error 429: Too Many Requests"
+      }
     }
   ],
   "adversarial_sensitivity_checks": [
@@ -8353,14 +8108,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8442,6 +8197,31 @@
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
+        "id": "pubmed",
+        "name": "PubMed / NCBI E-utilities",
+        "domains": [
+          "biology",
+          "medicine",
+          "public_health",
+          "neuroscience",
+          "psychology"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "clinical",
+          "disease",
+          "health",
+          "medical",
+          "brain",
+          "mental health"
+        ],
+        "access": "public_api",
+        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
+      },
+      {
         "id": "zenodo",
         "name": "Zenodo Open Research Data",
         "domains": [
@@ -8475,24 +8255,27 @@
     "provider": "OpenAlex",
     "query_url": null,
     "results": [],
-    "failure": null,
+    "failure": {
+      "error_type": "HTTPError",
+      "message": "HTTP Error 429: Too Many Requests"
+    },
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
   "autonomous_agent": {
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
-        "urban_population"
+        "gdp_per_capita",
+        "health_spending"
       ],
-      "priority_score": 0.9892,
+      "priority_score": 0.9843,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
-        "Urban population (% of total)"
+        "GDP per capita (constant 2015 US$)",
+        "Current health expenditure per capita (US$)"
       ],
-      "selection_score": 0.329733,
+      "selection_score": 0.3281,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8501,8 +8284,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 46,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 47,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
