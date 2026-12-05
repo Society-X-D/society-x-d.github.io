@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261205T015107Z",
-  "started_at": "2026-12-05T01:50:51.751441+00:00",
-  "completed_at": "2026-12-05T01:51:07.451733+00:00",
+  "run_id": "20261205T104744Z",
+  "started_at": "2026-12-05T10:47:28.758125+00:00",
+  "completed_at": "2026-12-05T10:47:44.107627+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
+      "retrieved_at": "2026-12-05T10:47:28.758125+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289901412,
-      "2022": 253821607,
-      "2021": 241828988,
-      "2020": 214788185,
-      "2019": 186934989,
-      "2018": 160960516,
-      "2017": 154081418,
-      "2016": 141141522,
-      "2015": 114153995,
-      "2014": 106932905,
-      "2013": 91798837,
-      "2012": 83540260,
-      "2011": 71322701,
-      "2010": 65462307,
-      "2009": 56683518,
-      "2008": 49315097,
-      "2007": 45500293,
-      "2006": 40570480,
-      "2005": 38062107,
-      "2004": 34062633,
-      "2003": 30653380,
-      "2002": 28803603,
-      "2001": 26182282,
-      "2000": 25588140
+      "2023": 289931606,
+      "2022": 253848827,
+      "2021": 241854659,
+      "2020": 214816342,
+      "2019": 186961348,
+      "2018": 160986131,
+      "2017": 154104096,
+      "2016": 141167079,
+      "2015": 114181922,
+      "2014": 106961901,
+      "2013": 91827696,
+      "2012": 83567509,
+      "2011": 71351416,
+      "2010": 65490869,
+      "2009": 56711313,
+      "2008": 49343401,
+      "2007": 45526829,
+      "2006": 40594645,
+      "2005": 38089229,
+      "2004": 34088690,
+      "2003": 30679432,
+      "2002": 28829900,
+      "2001": 26209607,
+      "2000": 25616548
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 72,
+    "new_topics_in_sample": 76,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10308",
-        "name": "Systemic Lupus Erythematosus Research",
-        "description": "This cluster of papers focuses on the systemic lupus erythematosus (SLE) and antiphospholipid syndrome (APS), covering topics such as classification criteria, autoantibody development, interferon-inducible genes, nephritis, B lymphocyte depletion therapy, thrombosis risk, immunopathogenesis, toll-like receptors, and the epidemiology of autoimmune diseases. The research aims to improve understanding, diagnosis, classification, and management of SLE and APS.",
-        "works_count": 165077,
-        "field": "Medicine",
-        "subfield": "Rheumatology",
+        "id": "https://openalex.org/T10084",
+        "name": "Musculoskeletal pain and rehabilitation",
+        "description": "This cluster of papers focuses on the global burden, measurement properties, and management of chronic pain, with a specific emphasis on low back pain. It includes studies on the prevalence, incidence, and impact of chronic pain, as well as the development and validation of measurement instruments and clinical guidelines for its assessment and treatment.",
+        "works_count": 158644,
+        "field": "Health Professions",
+        "subfield": "Physical Therapy, Sports Therapy and Rehabilitation",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10889",
-        "name": "Soil erosion and sediment transport",
-        "description": "This cluster of papers focuses on the impact of soil erosion on agricultural sustainability, land use change, sediment transport models, ecohydrological processes, soil degradation, runoff and erosion, the global carbon budget, suspended sediments, and gully erosion. It addresses the challenges and implications of soil erosion for environmental change and human security in various regions around the world.",
-        "works_count": 112632,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Soil Science",
+        "id": "https://openalex.org/T12668",
+        "name": "Yeasts and Rust Fungi Studies",
+        "description": "This cluster of papers focuses on the diversity, systematics, and ecological roles of yeasts, including their phylogenetic relationships, molecular mapping, biogeography, and epidemiology. It also covers the taxonomy and fungal pathogens associated with yeasts.",
+        "works_count": 94686,
+        "field": "Immunology and Microbiology",
+        "subfield": "Microbiology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10720",
-        "name": "Complexity and Algorithms in Graphs",
-        "description": "This cluster of papers focuses on combinatorial optimization, approximation algorithms, complexity theory, graph algorithms, submodular functions, network flows, matrix multiplication, communication complexity, linear programming, and algorithmic applications.",
-        "works_count": 112611,
-        "field": "Computer Science",
-        "subfield": "Computational Theory and Mathematics",
+        "id": "https://openalex.org/T11791",
+        "name": "Microbial Community Ecology and Physiology",
+        "description": "This cluster of papers explores the diversity, biogeography, and ecological interactions of marine microbial communities, including bacteria and archaea. It investigates the rare biosphere, community assembly processes, and the roles of phytoplankton in shaping microbial landscapes. The papers also delve into the functional implications of microbial community structures and the genomic basis of trophic strategies in marine bacteria.",
+        "works_count": 173759,
+        "field": "Environmental Science",
+        "subfield": "Ecology",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11779",
-        "name": "Higher Education and Employability",
-        "description": "This cluster of papers explores the multidimensional construct of employability in higher education, focusing on the development of soft skills, graduate attributes, and career management. It delves into the application of work-integrated learning, the evolution of protean and boundaryless careers, and the perspectives of both employers and students on employability. The research also addresses the challenges and opportunities in integrating employability skills into the higher education curriculum.",
-        "works_count": 161973,
+        "id": "https://openalex.org/T13516",
+        "name": "Publishing and Scholarly Communication",
+        "description": "This cluster of papers explores the evolution, challenges, and impact of scholarly publishing practices, including academic writing, university presses, open access, research dissemination, book publishing, editorial practices, digital monographs, publication ethics, and peer review.",
+        "works_count": 236095,
         "field": "Social Sciences",
-        "subfield": "Education",
+        "subfield": "Library and Information Sciences",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10178",
-        "name": "Cancer survivorship and care",
-        "description": "This cluster of papers focuses on the quality of life, survivorship, and psychosocial aspects of individuals who have undergone cancer treatment. It includes research on patient-reported outcomes, depression, anxiety, physical activity, symptom management, and the impact of cancer on various aspects of well-being.",
-        "works_count": 143602,
-        "field": "Medicine",
-        "subfield": "Oncology",
+        "id": "https://openalex.org/T10283",
+        "name": "Hearing Loss and Rehabilitation",
+        "description": "This cluster of papers explores the relationship between hearing loss and cognitive decline, with a focus on the impact of cochlear implants, speech perception, and age-related hearing loss. It also delves into the effects on quality of life, language development, and social isolation among older adults.",
+        "works_count": 127406,
+        "field": "Health Professions",
+        "subfield": "Speech and Hearing",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10593",
-        "name": "Bacterial biofilms and quorum sensing",
-        "description": "This cluster of papers explores the formation, properties, and implications of bacterial biofilms, with a focus on the role of quorum sensing in regulating biofilm development and antibiotic resistance. It covers various aspects such as microbial communities, virulence, extracellular matrix, and chronic infections associated with biofilms.",
-        "works_count": 80300,
+        "id": "https://openalex.org/T12104",
+        "name": "Protein Tyrosine Phosphatases",
+        "description": "This cluster of papers explores the role of protein tyrosine phosphatases, particularly PTPN11 and SHP2, in various human health and disease conditions such as Noonan syndrome, cancer, insulin sensitivity, and MAP kinase signaling. It also delves into the redox regulation of protein tyrosine phosphatases and their implications in cell signaling pathways.",
+        "works_count": 23438,
         "field": "Biochemistry, Genetics and Molecular Biology",
         "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10904",
-        "name": "Embedded Systems Design Techniques",
-        "description": "This cluster of papers focuses on advances in reconfigurable computing systems and design methods, including topics such as high-level synthesis, system-level design, FPGA architectures, multiprocessor SoCs, dynamic reconfiguration, hardware/software codesign, dataflow programming languages, and platform-based design.",
-        "works_count": 107007,
-        "field": "Computer Science",
-        "subfield": "Hardware and Architecture",
+        "id": "https://openalex.org/T10409",
+        "name": "Fuel Cells and Related Materials",
+        "description": "This cluster of papers focuses on the advances and challenges in fuel cell membrane technology, including polymer electrolyte membranes, proton exchange membranes, and anion exchange membranes. It covers topics such as fuel cell durability, high-temperature operation, membrane degradation, and applications in hydrogen and direct methanol fuel cells.",
+        "works_count": 116691,
+        "field": "Engineering",
+        "subfield": "Electrical and Electronic Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11676",
-        "name": "Parental Involvement in Education",
-        "description": "This cluster of papers explores the influence of parental involvement, socioeconomic factors, and family engagement on student achievement. It delves into topics such as the impact of homework, school-community partnerships, cultural capital, and urban education on academic performance. The research emphasizes the significance of parental engagement in shaping educational outcomes.",
-        "works_count": 119438,
-        "field": "Social Sciences",
-        "subfield": "Education",
+        "id": "https://openalex.org/T10115",
+        "name": "Corporate Social Responsibility Reporting",
+        "description": "This cluster of papers explores the relationship between corporate social responsibility (CSR) and financial performance, with a focus on stakeholder theory, sustainability reporting, environmental disclosure, shareholder value, business ethics, socially responsible investment, and strategic CSR. The papers analyze the impact of CSR on firm reputation, customer behavior, market value, risk management, and organizational commitment.",
+        "works_count": 200395,
+        "field": "Business, Management and Accounting",
+        "subfield": "Strategy and Management",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10839",
-        "name": "Pancreatic function and diabetes",
-        "description": "This cluster of papers focuses on the dysfunction and regeneration of pancreatic islets, particularly related to ß-cell deficit, insulin secretion, diabetes mellitus, islet transplantation, glucose homeostasis, stem cell differentiation, oxidative stress, and pancreas development. The research covers various aspects of pancreatic islet biology and potential therapeutic approaches for addressing islet dysfunction in diabetes.",
-        "works_count": 124599,
+        "id": "https://openalex.org/T11021",
+        "name": "ECG Monitoring and Analysis",
+        "description": "This cluster of papers focuses on the analysis, classification, and processing of electrocardiogram (ECG) signals for applications such as arrhythmia detection, cardiac health diagnosis, and physiological monitoring. The papers cover topics including deep learning, wavelet transform, signal quality assessment, noise reduction, and real-time ECG monitoring for telemedicine.",
+        "works_count": 91214,
         "field": "Medicine",
-        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "subfield": "Cardiology and Cardiovascular Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12033",
-        "name": "Common Agricultural Policy and Farm Support",
-        "description": "This cluster of papers focuses on the European Common Agricultural Policy (CAP) and its reform, addressing issues such as multifunctionality, sustainability, agricultural subsidies, land values, environmental policy, farm succession, and biodiversity. The papers analyze the impact of CAP on farm structure, income inequality, regional development, and environmental outcomes.",
-        "works_count": 74969,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "General Agricultural and Biological Sciences",
+        "id": "https://openalex.org/T12030",
+        "name": "S100 Proteins and Annexins",
+        "description": "This cluster of papers focuses on the structure, function, and pathology of S100 proteins, a multigenic family of calcium-modulated proteins with roles in inflammation, neurodegeneration, cancer biomarkers, traumatic brain injury, innate immunity, glial fibrillary acidic protein, metastasis, and phagocytes.",
+        "works_count": 14177,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T13141",
-        "name": "Statistical Methods and Applications",
-        "description": "This cluster of papers focuses on the application of multivariate analysis in statistical research, covering topics such as principal component analysis, regression analysis, machine learning, model selection, and overfitting. It explores various statistical modeling techniques and data reduction methods to analyze complex relationships within multidimensional datasets.",
-        "works_count": 101968,
-        "field": "Mathematics",
-        "subfield": "Statistics and Probability",
+        "id": "https://openalex.org/T11890",
+        "name": "Scientific Measurement and Uncertainty Evaluation",
+        "description": "This cluster of papers covers advancements in measurement techniques, uncertainty evaluation, and the redefinition of SI units. It includes topics such as the determination of fundamental constants like the Avogadro constant and Planck constant, the use of Monte Carlo methods for uncertainty estimation, and the development of new approaches for expressing measurement uncertainty. Additionally, it explores the quality assurance standards and the evaluation of reference materials in metrology.",
+        "works_count": 109796,
+        "field": "Physics and Astronomy",
+        "subfield": "Instrumentation",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12619",
-        "name": "Political Systems and Governance",
-        "description": "This cluster of papers explores the dynamics of intergovernmental relations, decentralization, and territorial politics within multinational federations. It delves into topics such as national identity, secessionism, collaborative federalism, constitutional change, and the political implications of devolution. The focus is on understanding the complexities and challenges of governance in diverse and multi-level political systems.",
-        "works_count": 101871,
+        "id": "https://openalex.org/T10457",
+        "name": "Education Pedagogy and Practices",
+        "description": "This cluster of papers covers a wide range of topics related to education in Brazil, including qualitative research methods, educational policies, teacher training, curriculum development, inclusive education, social inequality, distance learning, pedagogical practices, educational reform, and critical pedagogy.",
+        "works_count": 173619,
         "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
+        "subfield": "Education",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,300 +4069,308 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10726",
-            "name": "Career Development and Diversity",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2059656629",
-          "https://openalex.org/W1607876034",
-          "https://openalex.org/W2171216914",
-          "https://openalex.org/W2138434422"
-        ],
-        "research_question": "How are Higher Education and Employability and Career Development and Diversity connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Career Development and Diversity will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12383",
-            "name": "Aeolian processes and effects",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10825",
+            "name": "Plant Pathogens and Fungal Diseases",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 4,
+        "coassigned_work_count": 8,
         "example_work_ids": [
-          "https://openalex.org/W1728792544",
-          "https://openalex.org/W1596061762",
-          "https://openalex.org/W2050900592",
-          "https://openalex.org/W1978110877"
+          "https://openalex.org/W1868830645",
+          "https://openalex.org/W1987095367",
+          "https://openalex.org/W1583133340",
+          "https://openalex.org/W2157077695",
+          "https://openalex.org/W2099881697"
         ],
-        "research_question": "How are Soil erosion and sediment transport and Aeolian processes and effects connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Aeolian processes and effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Yeasts and Rust Fungi Studies and Plant Pathogens and Fungal Diseases connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Yeasts and Rust Fungi Studies and Plant Pathogens and Fungal Diseases will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12843",
-            "name": "Human Resource and Talent Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10497",
+            "name": "Fungal and yeast genetics research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 6,
+        "example_work_ids": [
+          "https://openalex.org/W1868830645",
+          "https://openalex.org/W1583133340",
+          "https://openalex.org/W2157077695",
+          "https://openalex.org/W2152475760",
+          "https://openalex.org/W1121950425"
+        ],
+        "research_question": "How are Yeasts and Rust Fungi Studies and Fungal and yeast genetics research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Yeasts and Rust Fungi Studies and Fungal and yeast genetics research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10015",
+            "name": "Genomics and Phylogenetic Studies",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W2111858111",
+          "https://openalex.org/W2080283023",
+          "https://openalex.org/W2131988453",
+          "https://openalex.org/W2115701239",
+          "https://openalex.org/W2170024099"
+        ],
+        "research_question": "How are Microbial Community Ecology and Physiology and Genomics and Phylogenetic Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Microbial Community Ecology and Physiology and Genomics and Phylogenetic Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10004",
+            "name": "Soil Carbon and Nitrogen Dynamics",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1607876034",
-          "https://openalex.org/W2138434422",
-          "https://openalex.org/W2064812156"
+          "https://openalex.org/W2154736508",
+          "https://openalex.org/W2118001436",
+          "https://openalex.org/W2123388186"
         ],
-        "research_question": "How are Higher Education and Employability and Human Resource and Talent Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Human Resource and Talent Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Microbial Community Ecology and Physiology and Soil Carbon and Nitrogen Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Microbial Community Ecology and Physiology and Soil Carbon and Nitrogen Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10084",
+            "name": "Musculoskeletal pain and rehabilitation",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10577",
-            "name": "Hydrology and Sediment Transport Processes",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2041158780",
-          "https://openalex.org/W2049468624",
-          "https://openalex.org/W1978110877"
-        ],
-        "research_question": "How are Soil erosion and sediment transport and Hydrology and Sediment Transport Processes connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Hydrology and Sediment Transport Processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10006",
-            "name": "Job Satisfaction and Organizational Behavior",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2171216914",
-          "https://openalex.org/W2064812156"
-        ],
-        "research_question": "How are Higher Education and Employability and Job Satisfaction and Organizational Behavior connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Job Satisfaction and Organizational Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10965",
-            "name": "Geological formations and processes",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2041158780",
-          "https://openalex.org/W2049468624"
-        ],
-        "research_question": "How are Soil erosion and sediment transport and Geological formations and processes connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Geological formations and processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10720",
-            "name": "Complexity and Algorithms in Graphs",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12709",
-            "name": "Optimization and Mathematical Programming",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2169528473"
-        ],
-        "research_question": "How are Complexity and Algorithms in Graphs and Optimization and Mathematical Programming connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Complexity and Algorithms in Graphs and Optimization and Mathematical Programming will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10720",
-            "name": "Complexity and Algorithms in Graphs",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10567",
-            "name": "Vehicle Routing Optimization Methods",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1965680834"
-        ],
-        "research_question": "How are Complexity and Algorithms in Graphs and Vehicle Routing Optimization Methods connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Complexity and Algorithms in Graphs and Vehicle Routing Optimization Methods will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11959",
-            "name": "Employment and Welfare Studies",
+            "id": "https://openalex.org/T10196",
+            "name": "Pain Mechanisms and Treatments",
             "field": "Medicine",
             "domain": "Health Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2059656629"
+          "https://openalex.org/W2167613032",
+          "https://openalex.org/W2790410554",
+          "https://openalex.org/W2099093791"
         ],
-        "research_question": "How are Higher Education and Employability and Employment and Welfare Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Employment and Welfare Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Musculoskeletal pain and rehabilitation and Pain Mechanisms and Treatments connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Musculoskeletal pain and rehabilitation and Pain Mechanisms and Treatments will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12415",
-            "name": "Employer Branding and e-HRM",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12167",
+            "name": "Bacterial Identification and Susceptibility Testing",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2143291310"
+          "https://openalex.org/W2111858111",
+          "https://openalex.org/W2131988453"
         ],
-        "research_question": "How are Higher Education and Employability and Employer Branding and e-HRM connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Employer Branding and e-HRM will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Microbial Community Ecology and Physiology and Bacterial Identification and Susceptibility Testing connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Microbial Community Ecology and Physiology and Bacterial Identification and Susceptibility Testing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10084",
+            "name": "Musculoskeletal pain and rehabilitation",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12584",
-            "name": "Hospitality and Tourism Education",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11199",
+            "name": "Pain Management and Opioid Use",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2090782000"
+          "https://openalex.org/W2167613032",
+          "https://openalex.org/W1957937187"
         ],
-        "research_question": "How are Higher Education and Employability and Hospitality and Tourism Education connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Hospitality and Tourism Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Musculoskeletal pain and rehabilitation and Pain Management and Opioid Use connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Musculoskeletal pain and rehabilitation and Pain Management and Opioid Use will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T10084",
+            "name": "Musculoskeletal pain and rehabilitation",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10238",
+            "name": "Spine and Intervertebral Disc Pathology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2030430403",
+          "https://openalex.org/W2790410554"
+        ],
+        "research_question": "How are Musculoskeletal pain and rehabilitation and Spine and Intervertebral Disc Pathology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Musculoskeletal pain and rehabilitation and Spine and Intervertebral Disc Pathology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13961",
-            "name": "Socioeconomics of Resources and Conservation",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T10150",
+            "name": "Antifungal resistance and susceptibility",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W1987095367",
+          "https://openalex.org/W2099881697"
+        ],
+        "research_question": "How are Yeasts and Rust Fungi Studies and Antifungal resistance and susceptibility connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Yeasts and Rust Fungi Studies and Antifungal resistance and susceptibility will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10032",
+            "name": "Marine Plankton and Biogeochemistry",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2118001436"
+        ],
+        "research_question": "How are Microbial Community Ecology and Physiology and Marine Plankton and Biogeochemistry connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Microbial Community Ecology and Physiology and Marine Plankton and Biogeochemistry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10451",
+            "name": "Mycorrhizal Fungi and Plant Interactions",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2123388186"
+        ],
+        "research_question": "How are Microbial Community Ecology and Physiology and Mycorrhizal Fungi and Plant Interactions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Microbial Community Ecology and Physiology and Mycorrhizal Fungi and Plant Interactions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10084",
+            "name": "Musculoskeletal pain and rehabilitation",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10853",
+            "name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2050154560"
+          "https://openalex.org/W2160662805"
         ],
-        "research_question": "How are Soil erosion and sediment transport and Socioeconomics of Resources and Conservation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Socioeconomics of Resources and Conservation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Musculoskeletal pain and rehabilitation and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Musculoskeletal pain and rehabilitation and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4387,42 +4395,43 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-c8f3d940703cfa93",
-      "key": "https://openalex.org/T10889|https://openalex.org/T12383",
+      "id": "lead-ebdc735429f4c10e",
+      "key": "https://openalex.org/T10015|https://openalex.org/T11791",
       "topics": [
         {
-          "id": "https://openalex.org/T10889",
-          "name": "Soil erosion and sediment transport",
-          "field": "Agricultural and Biological Sciences",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T11791",
+          "name": "Microbial Community Ecology and Physiology",
+          "field": "Environmental Science",
+          "domain": "Physical Sciences"
         },
         {
-          "id": "https://openalex.org/T12383",
-          "name": "Aeolian processes and effects",
-          "field": "Earth and Planetary Sciences",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10015",
+          "name": "Genomics and Phylogenetic Studies",
+          "field": "Biochemistry, Genetics and Molecular Biology",
+          "domain": "Life Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Aeolian processes and effects associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Aeolian processes and effects; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Microbial Community Ecology and Physiology and Genomics and Phylogenetic Studies associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Microbial Community Ecology and Physiology and Genomics and Phylogenetic Studies; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 4,
+        "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W1728792544",
-          "https://openalex.org/W1596061762",
-          "https://openalex.org/W2050900592",
-          "https://openalex.org/W1978110877"
+          "https://openalex.org/W2111858111",
+          "https://openalex.org/W2080283023",
+          "https://openalex.org/W2131988453",
+          "https://openalex.org/W2115701239",
+          "https://openalex.org/W2170024099"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7557,
+      "priority_score": 0.7677,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.529,
+        "literature_signal": 0.589,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4461,42 +4470,43 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-c8f3d940703cfa93",
-        "key": "https://openalex.org/T10889|https://openalex.org/T12383",
+        "id": "lead-ebdc735429f4c10e",
+        "key": "https://openalex.org/T10015|https://openalex.org/T11791",
         "topics": [
           {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12383",
-            "name": "Aeolian processes and effects",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10015",
+            "name": "Genomics and Phylogenetic Studies",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Aeolian processes and effects associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Aeolian processes and effects; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Microbial Community Ecology and Physiology and Genomics and Phylogenetic Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Microbial Community Ecology and Physiology and Genomics and Phylogenetic Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 4,
+          "coassigned_work_count": 5,
           "example_work_ids": [
-            "https://openalex.org/W1728792544",
-            "https://openalex.org/W1596061762",
-            "https://openalex.org/W2050900592",
-            "https://openalex.org/W1978110877"
+            "https://openalex.org/W2111858111",
+            "https://openalex.org/W2080283023",
+            "https://openalex.org/W2131988453",
+            "https://openalex.org/W2115701239",
+            "https://openalex.org/W2170024099"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
+        "priority_score": 0.7677,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
+          "literature_signal": 0.589,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4534,31 +4544,105 @@
         }
       },
       {
-        "id": "lead-249e2f13677743a4",
-        "key": "https://openalex.org/T10577|https://openalex.org/T10889",
+        "id": "lead-4657d9a4fb7d8def",
+        "key": "https://openalex.org/T10825|https://openalex.org/T12668",
         "topics": [
           {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10577",
-            "name": "Hydrology and Sediment Transport Processes",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10825",
+            "name": "Plant Pathogens and Fungal Diseases",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Hydrology and Sediment Transport Processes associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Hydrology and Sediment Transport Processes; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Yeasts and Rust Fungi Studies and Plant Pathogens and Fungal Diseases associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Yeasts and Rust Fungi Studies and Plant Pathogens and Fungal Diseases; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 8,
+          "example_work_ids": [
+            "https://openalex.org/W1868830645",
+            "https://openalex.org/W1987095367",
+            "https://openalex.org/W1583133340",
+            "https://openalex.org/W2157077695",
+            "https://openalex.org/W2099881697"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7493,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.722,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-4933b47fec3ae76f",
+        "key": "https://openalex.org/T10004|https://openalex.org/T11791",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10004",
+            "name": "Soil Carbon and Nitrogen Dynamics",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Microbial Community Ecology and Physiology and Soil Carbon and Nitrogen Dynamics associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Microbial Community Ecology and Physiology and Soil Carbon and Nitrogen Dynamics; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2041158780",
-            "https://openalex.org/W2049468624",
-            "https://openalex.org/W1978110877"
+            "https://openalex.org/W2154736508",
+            "https://openalex.org/W2118001436",
+            "https://openalex.org/W2123388186"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4606,30 +4690,104 @@
         }
       },
       {
-        "id": "lead-ab795f4bacbe640a",
-        "key": "https://openalex.org/T10889|https://openalex.org/T10965",
+        "id": "lead-ecb42a34962e7359",
+        "key": "https://openalex.org/T10497|https://openalex.org/T12668",
         "topics": [
           {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10965",
-            "name": "Geological formations and processes",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10497",
+            "name": "Fungal and yeast genetics research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Geological formations and processes associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Geological formations and processes; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Yeasts and Rust Fungi Studies and Fungal and yeast genetics research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Yeasts and Rust Fungi Studies and Fungal and yeast genetics research; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 6,
+          "example_work_ids": [
+            "https://openalex.org/W1868830645",
+            "https://openalex.org/W1583133340",
+            "https://openalex.org/W2157077695",
+            "https://openalex.org/W2152475760",
+            "https://openalex.org/W1121950425"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7328,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.639,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-4937eb2dc5f03875",
+        "key": "https://openalex.org/T10150|https://openalex.org/T12668",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10150",
+            "name": "Antifungal resistance and susceptibility",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Yeasts and Rust Fungi Studies and Antifungal resistance and susceptibility associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Yeasts and Rust Fungi Studies and Antifungal resistance and susceptibility; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2041158780",
-            "https://openalex.org/W2049468624"
+            "https://openalex.org/W1987095367",
+            "https://openalex.org/W2099881697"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4677,45 +4835,43 @@
         }
       },
       {
-        "id": "lead-42c34b3a6c07276d",
-        "key": "https://openalex.org/T10726|https://openalex.org/T11779",
+        "id": "lead-488d46e358fe23dc",
+        "key": "https://openalex.org/T11791|https://openalex.org/T12167",
         "topics": [
           {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11791",
+            "name": "Microbial Community Ecology and Physiology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10726",
-            "name": "Career Development and Diversity",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12167",
+            "name": "Bacterial Identification and Susceptibility Testing",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Higher Education and Employability and Career Development and Diversity associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Higher Education and Employability and Career Development and Diversity; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Microbial Community Ecology and Physiology and Bacterial Identification and Susceptibility Testing associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Microbial Community Ecology and Physiology and Bacterial Identification and Susceptibility Testing; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 4,
+          "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2059656629",
-            "https://openalex.org/W1607876034",
-            "https://openalex.org/W2171216914",
-            "https://openalex.org/W2138434422"
+            "https://openalex.org/W2111858111",
+            "https://openalex.org/W2131988453"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
+        "priority_score": 0.7222,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
+          "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4750,31 +4906,31 @@
         }
       },
       {
-        "id": "lead-d29c6388912db93b",
-        "key": "https://openalex.org/T11779|https://openalex.org/T12843",
+        "id": "lead-b6eaf86e0cdba80c",
+        "key": "https://openalex.org/T10084|https://openalex.org/T10196",
         "topics": [
           {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10084",
+            "name": "Musculoskeletal pain and rehabilitation",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12843",
-            "name": "Human Resource and Talent Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10196",
+            "name": "Pain Mechanisms and Treatments",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Higher Education and Employability and Human Resource and Talent Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Higher Education and Employability and Human Resource and Talent Management; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Musculoskeletal pain and rehabilitation and Pain Mechanisms and Treatments associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Musculoskeletal pain and rehabilitation and Pain Mechanisms and Treatments; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1607876034",
-            "https://openalex.org/W2138434422",
-            "https://openalex.org/W2064812156"
+            "https://openalex.org/W2167613032",
+            "https://openalex.org/W2790410554",
+            "https://openalex.org/W2099093791"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4822,169 +4978,29 @@
         }
       },
       {
-        "id": "lead-11df295c9df9b4ce",
-        "key": "https://openalex.org/T10720|https://openalex.org/T12709",
+        "id": "lead-c26479c0fa1b59d4",
+        "key": "https://openalex.org/T10084|https://openalex.org/T10853",
         "topics": [
           {
-            "id": "https://openalex.org/T10720",
-            "name": "Complexity and Algorithms in Graphs",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12709",
-            "name": "Optimization and Mathematical Programming",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Complexity and Algorithms in Graphs and Optimization and Mathematical Programming associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Complexity and Algorithms in Graphs and Optimization and Mathematical Programming; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2169528473"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-c78f53e9db063036",
-        "key": "https://openalex.org/T10889|https://openalex.org/T13961",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10889",
-            "name": "Soil erosion and sediment transport",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13961",
-            "name": "Socioeconomics of Resources and Conservation",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Socioeconomics of Resources and Conservation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Socioeconomics of Resources and Conservation; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2050154560"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-eeb7a11b12bfe9ac",
-        "key": "https://openalex.org/T11779|https://openalex.org/T11959",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11779",
-            "name": "Higher Education and Employability",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11959",
-            "name": "Employment and Welfare Studies",
-            "field": "Medicine",
+            "id": "https://openalex.org/T10084",
+            "name": "Musculoskeletal pain and rehabilitation",
+            "field": "Health Professions",
             "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10853",
+            "name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Higher Education and Employability and Employment and Welfare Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Higher Education and Employability and Employment and Welfare Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Musculoskeletal pain and rehabilitation and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Musculoskeletal pain and rehabilitation and Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2059656629"
+            "https://openalex.org/W2160662805"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5033,8 +5049,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 29,
-      "distinct_hypothesis_keys_seen": 359,
+      "cycles_completed": 30,
+      "distinct_hypothesis_keys_seen": 371,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8423,38 +8439,43 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between CO2 emissions per capita (OWID) and Life expectancy (OWID) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
-        "id": "openalex",
-        "name": "OpenAlex",
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
         "domains": [
-          "all_sciences",
-          "physics",
           "biology",
-          "psychology",
+          "public_health",
+          "climate",
+          "energy",
           "economics",
-          "computer_science"
+          "demography",
+          "agriculture"
         ],
-        "kind": "literature",
+        "kind": "quantitative_data",
         "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
         ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
         "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
         "id": "world_bank_wdi",
@@ -8482,6 +8503,52 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "gbif",
+        "name": "Global Biodiversity Information Facility",
+        "domains": [
+          "biology",
+          "ecology",
+          "biodiversity",
+          "environment"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "species",
+          "occurrence",
+          "wildlife",
+          "plants",
+          "animals"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.gbif.org/v1/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
+      },
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
         "id": "zenodo",
@@ -8524,17 +8591,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "gdp_per_capita",
-        "unemployment"
+        "owid_co2_per_capita",
+        "owid_life_expectancy"
       ],
       "priority_score": 0.775,
       "selected_labels": [
-        "GDP per capita (constant 2015 US$)",
-        "Unemployment (% of labor force)"
+        "CO2 emissions per capita (OWID)",
+        "Life expectancy (OWID)"
       ],
       "selection_score": 0.258333,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between CO2 emissions per capita (OWID) and Life expectancy (OWID) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8543,8 +8610,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 53,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 54,
+    "next_question": "Does the association between CO2 emissions per capita (OWID) and Life expectancy (OWID) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
