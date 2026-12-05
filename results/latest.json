@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261204T190933Z",
-  "started_at": "2026-12-04T19:09:12.175151+00:00",
-  "completed_at": "2026-12-04T19:09:33.532662+00:00",
+  "run_id": "20261205T015107Z",
+  "started_at": "2026-12-05T01:50:51.751441+00:00",
+  "completed_at": "2026-12-05T01:51:07.451733+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-04T19:09:12.175151+00:00",
+      "retrieved_at": "2026-12-05T01:50:51.751441+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289899931,
-      "2022": 253820877,
-      "2021": 241828307,
-      "2020": 214787711,
-      "2019": 186934980,
+      "2023": 289901412,
+      "2022": 253821607,
+      "2021": 241828988,
+      "2020": 214788185,
+      "2019": 186934989,
       "2018": 160960516,
-      "2017": 154081068,
-      "2016": 141141377,
-      "2015": 114153985,
-      "2014": 106932895,
-      "2013": 91798802,
-      "2012": 83540189,
-      "2011": 71322682,
-      "2010": 65462244,
-      "2009": 56683504,
-      "2008": 49315088,
-      "2007": 45500284,
-      "2006": 40570471,
-      "2005": 38062043,
-      "2004": 34062599,
-      "2003": 30653346,
-      "2002": 28803604,
-      "2001": 26182279,
-      "2000": 25588131
+      "2017": 154081418,
+      "2016": 141141522,
+      "2015": 114153995,
+      "2014": 106932905,
+      "2013": 91798837,
+      "2012": 83540260,
+      "2011": 71322701,
+      "2010": 65462307,
+      "2009": 56683518,
+      "2008": 49315097,
+      "2007": 45500293,
+      "2006": 40570480,
+      "2005": 38062107,
+      "2004": 34062633,
+      "2003": 30653380,
+      "2002": 28803603,
+      "2001": 26182282,
+      "2000": 25588140
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 73,
+    "new_topics_in_sample": 72,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10340",
-        "name": "Hepatitis B Virus Studies",
-        "description": "This cluster of papers focuses on the epidemiology, clinical management, antiviral therapy, and global burden of hepatitis B virus (HBV) infection. It covers topics such as chronic hepatitis B, hepatocellular carcinoma, viral hepatitis, antiviral therapy, vaccine prevention, and the immune response to HBV infection.",
-        "works_count": 153993,
+        "id": "https://openalex.org/T10308",
+        "name": "Systemic Lupus Erythematosus Research",
+        "description": "This cluster of papers focuses on the systemic lupus erythematosus (SLE) and antiphospholipid syndrome (APS), covering topics such as classification criteria, autoantibody development, interferon-inducible genes, nephritis, B lymphocyte depletion therapy, thrombosis risk, immunopathogenesis, toll-like receptors, and the epidemiology of autoimmune diseases. The research aims to improve understanding, diagnosis, classification, and management of SLE and APS.",
+        "works_count": 165077,
         "field": "Medicine",
-        "subfield": "Epidemiology",
+        "subfield": "Rheumatology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10431",
-        "name": "Ethnobotanical and Medicinal Plants Studies",
-        "description": "This cluster of papers focuses on the traditional ecological knowledge and ethnobotanical survey of medicinal plants, highlighting their cultural importance, phytochemical constituents, and potential for drug discovery. It explores the use of medicinal plants in traditional medicine, their conservation, and sustainable utilization. The papers also discuss the role of plant-derived compounds in pharmacological studies and the integration of herbal medicine with modern healthcare.",
-        "works_count": 96714,
+        "id": "https://openalex.org/T10889",
+        "name": "Soil erosion and sediment transport",
+        "description": "This cluster of papers focuses on the impact of soil erosion on agricultural sustainability, land use change, sediment transport models, ecohydrological processes, soil degradation, runoff and erosion, the global carbon budget, suspended sediments, and gully erosion. It addresses the challenges and implications of soil erosion for environmental change and human security in various regions around the world.",
+        "works_count": 112632,
         "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "subfield": "Soil Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T12188",
-        "name": "Architecture, Modernity, and Design",
-        "description": "This cluster of papers covers a wide range of topics related to architecture and urbanism, including modernism, sustainability, design, landscape, history, culture, and social aspects. It explores the intersection of architecture with urban development, cultural influences on design, and the evolution of architectural theory and practice. The papers also delve into the impact of architecture on society and the environment.",
-        "works_count": 748832,
-        "field": "Engineering",
-        "subfield": "Architecture",
+        "id": "https://openalex.org/T10720",
+        "name": "Complexity and Algorithms in Graphs",
+        "description": "This cluster of papers focuses on combinatorial optimization, approximation algorithms, complexity theory, graph algorithms, submodular functions, network flows, matrix multiplication, communication complexity, linear programming, and algorithmic applications.",
+        "works_count": 112611,
+        "field": "Computer Science",
+        "subfield": "Computational Theory and Mathematics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11898",
-        "name": "Economics of Agriculture and Food Markets",
-        "description": "This cluster of papers examines the impacts of food prices on consumer behavior, poverty, and market dynamics. It explores topics such as price transmission, consumer demand for food, poverty effects of price shocks, market power in agricultural markets, and income elasticities. The research delves into the complex relationships between food prices, consumption patterns, and welfare outcomes.",
-        "works_count": 148134,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Economics and Econometrics",
+        "id": "https://openalex.org/T11779",
+        "name": "Higher Education and Employability",
+        "description": "This cluster of papers explores the multidimensional construct of employability in higher education, focusing on the development of soft skills, graduate attributes, and career management. It delves into the application of work-integrated learning, the evolution of protean and boundaryless careers, and the perspectives of both employers and students on employability. The research also addresses the challenges and opportunities in integrating employability skills into the higher education curriculum.",
+        "works_count": 161973,
+        "field": "Social Sciences",
+        "subfield": "Education",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10694",
-        "name": "Menopause: Health Impacts and Treatments",
-        "description": "This cluster of papers explores the effects of estrogen, hormone therapy, and menopause on women's health, focusing on cardiovascular disease, breast cancer, cognitive function, vasomotor symptoms, ovarian cancer, bone mineral density, and depression.",
-        "works_count": 85308,
+        "id": "https://openalex.org/T10178",
+        "name": "Cancer survivorship and care",
+        "description": "This cluster of papers focuses on the quality of life, survivorship, and psychosocial aspects of individuals who have undergone cancer treatment. It includes research on patient-reported outcomes, depression, anxiety, physical activity, symptom management, and the impact of cancer on various aspects of well-being.",
+        "works_count": 143602,
+        "field": "Medicine",
+        "subfield": "Oncology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10593",
+        "name": "Bacterial biofilms and quorum sensing",
+        "description": "This cluster of papers explores the formation, properties, and implications of bacterial biofilms, with a focus on the role of quorum sensing in regulating biofilm development and antibiotic resistance. It covers various aspects such as microbial communities, virulence, extracellular matrix, and chronic infections associated with biofilms.",
+        "works_count": 80300,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10904",
+        "name": "Embedded Systems Design Techniques",
+        "description": "This cluster of papers focuses on advances in reconfigurable computing systems and design methods, including topics such as high-level synthesis, system-level design, FPGA architectures, multiprocessor SoCs, dynamic reconfiguration, hardware/software codesign, dataflow programming languages, and platform-based design.",
+        "works_count": 107007,
+        "field": "Computer Science",
+        "subfield": "Hardware and Architecture",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11676",
+        "name": "Parental Involvement in Education",
+        "description": "This cluster of papers explores the influence of parental involvement, socioeconomic factors, and family engagement on student achievement. It delves into topics such as the impact of homework, school-community partnerships, cultural capital, and urban education on academic performance. The research emphasizes the significance of parental engagement in shaping educational outcomes.",
+        "works_count": 119438,
+        "field": "Social Sciences",
+        "subfield": "Education",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10839",
+        "name": "Pancreatic function and diabetes",
+        "description": "This cluster of papers focuses on the dysfunction and regeneration of pancreatic islets, particularly related to ß-cell deficit, insulin secretion, diabetes mellitus, islet transplantation, glucose homeostasis, stem cell differentiation, oxidative stress, and pancreas development. The research covers various aspects of pancreatic islet biology and potential therapeutic approaches for addressing islet dysfunction in diabetes.",
+        "works_count": 124599,
         "field": "Medicine",
         "subfield": "Endocrinology, Diabetes and Metabolism",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10993",
-        "name": "Complement system in diseases",
-        "description": "This cluster of papers explores the role of the complement system in immune response, focusing on its involvement in thrombotic microangiopathies, hemolytic uremic syndrome, and inflammatory diseases. It delves into the genetics, regulation, and therapeutic interventions such as Eculizumab for managing complement-related disorders.",
-        "works_count": 71796,
-        "field": "Immunology and Microbiology",
-        "subfield": "Immunology",
+        "id": "https://openalex.org/T12033",
+        "name": "Common Agricultural Policy and Farm Support",
+        "description": "This cluster of papers focuses on the European Common Agricultural Policy (CAP) and its reform, addressing issues such as multifunctionality, sustainability, agricultural subsidies, land values, environmental policy, farm succession, and biodiversity. The papers analyze the impact of CAP on farm structure, income inequality, regional development, and environmental outcomes.",
+        "works_count": 74969,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "General Agricultural and Biological Sciences",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T12216",
-        "name": "Network Time Synchronization Technologies",
-        "description": "This cluster of papers focuses on the various aspects of clock synchronization in networked systems, including wireless sensor networks, time-sensitive networking, industrial communication, IEEE 1588 standard, real-time Ethernet, distributed synchronization, precision time protocol, networked measurement systems, and consensus-based protocols.",
-        "works_count": 197940,
-        "field": "Computer Science",
-        "subfield": "Computer Networks and Communications",
+        "id": "https://openalex.org/T13141",
+        "name": "Statistical Methods and Applications",
+        "description": "This cluster of papers focuses on the application of multivariate analysis in statistical research, covering topics such as principal component analysis, regression analysis, machine learning, model selection, and overfitting. It explores various statistical modeling techniques and data reduction methods to analyze complex relationships within multidimensional datasets.",
+        "works_count": 101968,
+        "field": "Mathematics",
+        "subfield": "Statistics and Probability",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11717",
-        "name": "Postcolonial and Cultural Literary Studies",
-        "description": "This cluster of papers explores the complex intersections of postcolonial literature, globalization, identity, and cultural theory. It delves into themes such as nationalism, feminism, human rights, and the impact of colonial history on contemporary literary expression. The discourse also encompasses the dynamics of cosmopolitanism and the evolving landscape of African studies.",
-        "works_count": 136177,
-        "field": "Arts and Humanities",
-        "subfield": "Literature and Literary Theory",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10562",
-        "name": "Total Knee Arthroplasty Outcomes",
-        "description": "This cluster of papers focuses on the projections, outcomes, and epidemiology of arthroplasty surgeries, particularly total knee and hip replacements, in the United States. It covers topics such as patient satisfaction, revision surgery, alignment, complications, and health-related quality of life following arthroplasty procedures.",
-        "works_count": 78810,
-        "field": "Medicine",
-        "subfield": "Surgery",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11144",
-        "name": "melanin and skin pigmentation",
-        "description": "This cluster of papers explores the genetics, regulation, and adaptive significance of melanin pigmentation in mammalian skin, including its role in UV damage protection, hormonal regulation, and conditions such as vitiligo. It covers a wide range of topics from the molecular mechanisms of melanogenesis to the evolutionary and adaptive aspects of skin coloration.",
-        "works_count": 66104,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Cell Biology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10780",
-        "name": "Reliability and Maintenance Optimization",
-        "description": "This cluster of papers focuses on reliability engineering and maintenance optimization, covering topics such as degradation modeling, condition-based maintenance, multi-state systems, prognostic models, accelerated degradation tests, risk-based maintenance, stochastic modeling, and system reliability. The papers explore various methods and strategies for optimizing maintenance policies and improving the reliability of deteriorating systems.",
-        "works_count": 188229,
-        "field": "Engineering",
-        "subfield": "Safety, Risk, Reliability and Quality",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14081",
-        "name": "Linguistic Education and Pedagogy",
-        "description": "This cluster of papers covers a wide range of topics related to language education, with a focus on German as a foreign language, teaching methods, intercultural competence, digital media in language learning, and the analysis of stereotypes. It explores language acquisition, linguistic competence, multilingualism, and cultural studies in the context of language education.",
-        "works_count": 114343,
-        "field": "Arts and Humanities",
-        "subfield": "Language and Linguistics",
+        "id": "https://openalex.org/T12619",
+        "name": "Political Systems and Governance",
+        "description": "This cluster of papers explores the dynamics of intergovernmental relations, decentralization, and territorial politics within multinational federations. It delves into topics such as national identity, secessionism, collaborative federalism, constitutional change, and the political implications of devolution. The focus is on understanding the complexities and challenges of governance in diverse and multi-level political systems.",
+        "works_count": 101871,
+        "field": "Social Sciences",
+        "subfield": "Political Science and International Relations",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,298 +4069,300 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T12325",
-            "name": "Urban Design and Spatial Analysis",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T10726",
+            "name": "Career Development and Diversity",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W1968983388",
-          "https://openalex.org/W1557948388",
-          "https://openalex.org/W259670100",
-          "https://openalex.org/W1563859898"
+          "https://openalex.org/W2059656629",
+          "https://openalex.org/W1607876034",
+          "https://openalex.org/W2171216914",
+          "https://openalex.org/W2138434422"
         ],
-        "research_question": "How are Architecture, Modernity, and Design and Urban Design and Spatial Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Urban Design and Spatial Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Higher Education and Employability and Career Development and Diversity connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Career Development and Diversity will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11898",
-            "name": "Economics of Agriculture and Food Markets",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11161",
-            "name": "Consumer Market Behavior and Pricing",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2170513424",
-          "https://openalex.org/W2043147463",
-          "https://openalex.org/W2081590363",
-          "https://openalex.org/W2159401107"
-        ],
-        "research_question": "How are Economics of Agriculture and Food Markets and Consumer Market Behavior and Pricing connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Economics of Agriculture and Food Markets and Consumer Market Behavior and Pricing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13599",
-            "name": "Architecture and Cultural Influences",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W1968983388",
-          "https://openalex.org/W1563859898"
-        ],
-        "research_question": "How are Architecture, Modernity, and Design and Architecture and Cultural Influences connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Architecture and Cultural Influences will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W1557557006",
-          "https://openalex.org/W1603697903"
-        ],
-        "research_question": "How are Architecture, Modernity, and Design and Architecture and Art History Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Architecture and Art History Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11898",
-            "name": "Economics of Agriculture and Food Markets",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10446",
-            "name": "Income, Poverty, and Inequality",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2048711016",
-          "https://openalex.org/W2043147463"
-        ],
-        "research_question": "How are Economics of Agriculture and Food Markets and Income, Poverty, and Inequality connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Economics of Agriculture and Food Markets and Income, Poverty, and Inequality will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10431",
-            "name": "Ethnobotanical and Medicinal Plants Studies",
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12298",
-            "name": "Phytochemicals and Medicinal Plants",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T12383",
+            "name": "Aeolian processes and effects",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W1728792544",
+          "https://openalex.org/W1596061762",
+          "https://openalex.org/W2050900592",
+          "https://openalex.org/W1978110877"
+        ],
+        "research_question": "How are Soil erosion and sediment transport and Aeolian processes and effects connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Aeolian processes and effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12843",
+            "name": "Human Resource and Talent Management",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W1607876034",
+          "https://openalex.org/W2138434422",
+          "https://openalex.org/W2064812156"
+        ],
+        "research_question": "How are Higher Education and Employability and Human Resource and Talent Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Human Resource and Talent Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10577",
+            "name": "Hydrology and Sediment Transport Processes",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2041158780",
+          "https://openalex.org/W2049468624",
+          "https://openalex.org/W1978110877"
+        ],
+        "research_question": "How are Soil erosion and sediment transport and Hydrology and Sediment Transport Processes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Hydrology and Sediment Transport Processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10006",
+            "name": "Job Satisfaction and Organizational Behavior",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W365713858",
-          "https://openalex.org/W2141449020"
+          "https://openalex.org/W2171216914",
+          "https://openalex.org/W2064812156"
         ],
-        "research_question": "How are Ethnobotanical and Medicinal Plants Studies and Phytochemicals and Medicinal Plants connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Ethnobotanical and Medicinal Plants Studies and Phytochemicals and Medicinal Plants will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Higher Education and Employability and Job Satisfaction and Organizational Behavior connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Job Satisfaction and Organizational Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10965",
+            "name": "Geological formations and processes",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2041158780",
+          "https://openalex.org/W2049468624"
+        ],
+        "research_question": "How are Soil erosion and sediment transport and Geological formations and processes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Geological formations and processes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10720",
+            "name": "Complexity and Algorithms in Graphs",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11592",
-            "name": "Phenomenology and Existential Philosophy",
-            "field": "Arts and Humanities",
+            "id": "https://openalex.org/T12709",
+            "name": "Optimization and Mathematical Programming",
+            "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1603697903"
+          "https://openalex.org/W2169528473"
         ],
-        "research_question": "How are Architecture, Modernity, and Design and Phenomenology and Existential Philosophy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Phenomenology and Existential Philosophy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Complexity and Algorithms in Graphs and Optimization and Mathematical Programming connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Complexity and Algorithms in Graphs and Optimization and Mathematical Programming will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10720",
+            "name": "Complexity and Algorithms in Graphs",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13666",
-            "name": "Postmodernism in Literature and Education",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10567",
+            "name": "Vehicle Routing Optimization Methods",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2316495354"
+          "https://openalex.org/W1965680834"
         ],
-        "research_question": "How are Architecture, Modernity, and Design and Postmodernism in Literature and Education connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Postmodernism in Literature and Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Complexity and Algorithms in Graphs and Vehicle Routing Optimization Methods connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Complexity and Algorithms in Graphs and Vehicle Routing Optimization Methods will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12397",
-            "name": "Critical Theory and Philosophy",
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
             "field": "Social Sciences",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11959",
+            "name": "Employment and Welfare Studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2316495354"
+          "https://openalex.org/W2059656629"
         ],
-        "research_question": "How are Architecture, Modernity, and Design and Critical Theory and Philosophy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Critical Theory and Philosophy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Higher Education and Employability and Employment and Welfare Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Employment and Welfare Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13519",
-            "name": "Historical Architecture and Urbanism",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1557948388"
-        ],
-        "research_question": "How are Architecture, Modernity, and Design and Historical Architecture and Urbanism connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture, Modernity, and Design and Historical Architecture and Urbanism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11898",
-            "name": "Economics of Agriculture and Food Markets",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11544",
-            "name": "Gender, Labor, and Family Dynamics",
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
             "field": "Social Sciences",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12415",
+            "name": "Employer Branding and e-HRM",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2048711016"
+          "https://openalex.org/W2143291310"
         ],
-        "research_question": "How are Economics of Agriculture and Food Markets and Gender, Labor, and Family Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Economics of Agriculture and Food Markets and Gender, Labor, and Family Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Higher Education and Employability and Employer Branding and e-HRM connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Employer Branding and e-HRM will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11898",
-            "name": "Economics of Agriculture and Food Markets",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11871",
-            "name": "Advanced Statistical Methods and Models",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12584",
+            "name": "Hospitality and Tourism Education",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1968097274"
+          "https://openalex.org/W2090782000"
         ],
-        "research_question": "How are Economics of Agriculture and Food Markets and Advanced Statistical Methods and Models connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Economics of Agriculture and Food Markets and Advanced Statistical Methods and Models will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Higher Education and Employability and Hospitality and Tourism Education connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Higher Education and Employability and Hospitality and Tourism Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13961",
+            "name": "Socioeconomics of Resources and Conservation",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2050154560"
+        ],
+        "research_question": "How are Soil erosion and sediment transport and Socioeconomics of Resources and Conservation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Soil erosion and sediment transport and Socioeconomics of Resources and Conservation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4385,32 +4387,32 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-26919289d635109a",
-      "key": "https://openalex.org/T12188|https://openalex.org/T12325",
+      "id": "lead-c8f3d940703cfa93",
+      "key": "https://openalex.org/T10889|https://openalex.org/T12383",
       "topics": [
         {
-          "id": "https://openalex.org/T12188",
-          "name": "Architecture, Modernity, and Design",
-          "field": "Engineering",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10889",
+          "name": "Soil erosion and sediment transport",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T12325",
-          "name": "Urban Design and Spatial Analysis",
-          "field": "Social Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T12383",
+          "name": "Aeolian processes and effects",
+          "field": "Earth and Planetary Sciences",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Architecture, Modernity, and Design and Urban Design and Spatial Analysis associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Architecture, Modernity, and Design and Urban Design and Spatial Analysis; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Aeolian processes and effects associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Aeolian processes and effects; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W1968983388",
-          "https://openalex.org/W1557948388",
-          "https://openalex.org/W259670100",
-          "https://openalex.org/W1563859898"
+          "https://openalex.org/W1728792544",
+          "https://openalex.org/W1596061762",
+          "https://openalex.org/W2050900592",
+          "https://openalex.org/W1978110877"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
@@ -4459,32 +4461,32 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-26919289d635109a",
-        "key": "https://openalex.org/T12188|https://openalex.org/T12325",
+        "id": "lead-c8f3d940703cfa93",
+        "key": "https://openalex.org/T10889|https://openalex.org/T12383",
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12325",
-            "name": "Urban Design and Spatial Analysis",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12383",
+            "name": "Aeolian processes and effects",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Architecture, Modernity, and Design and Urban Design and Spatial Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture, Modernity, and Design and Urban Design and Spatial Analysis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Aeolian processes and effects associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Aeolian processes and effects; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W1968983388",
-            "https://openalex.org/W1557948388",
-            "https://openalex.org/W259670100",
-            "https://openalex.org/W1563859898"
+            "https://openalex.org/W1728792544",
+            "https://openalex.org/W1596061762",
+            "https://openalex.org/W2050900592",
+            "https://openalex.org/W1978110877"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4532,111 +4534,41 @@
         }
       },
       {
-        "id": "lead-b5221f500a28b43f",
-        "key": "https://openalex.org/T10431|https://openalex.org/T12298",
+        "id": "lead-249e2f13677743a4",
+        "key": "https://openalex.org/T10577|https://openalex.org/T10889",
         "topics": [
           {
-            "id": "https://openalex.org/T10431",
-            "name": "Ethnobotanical and Medicinal Plants Studies",
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12298",
-            "name": "Phytochemicals and Medicinal Plants",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Ethnobotanical and Medicinal Plants Studies and Phytochemicals and Medicinal Plants associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Ethnobotanical and Medicinal Plants Studies and Phytochemicals and Medicinal Plants; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W365713858",
-            "https://openalex.org/W2141449020"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-3e133f6383ab2872",
-        "key": "https://openalex.org/T12188|https://openalex.org/T13133",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10577",
+            "name": "Hydrology and Sediment Transport Processes",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Architecture, Modernity, and Design and Architecture and Art History Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture, Modernity, and Design and Architecture and Art History Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Hydrology and Sediment Transport Processes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Hydrology and Sediment Transport Processes; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1557557006",
-            "https://openalex.org/W1603697903"
+            "https://openalex.org/W2041158780",
+            "https://openalex.org/W2049468624",
+            "https://openalex.org/W1978110877"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.7411,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4674,30 +4606,30 @@
         }
       },
       {
-        "id": "lead-e67e450b724c8175",
-        "key": "https://openalex.org/T12188|https://openalex.org/T13599",
+        "id": "lead-ab795f4bacbe640a",
+        "key": "https://openalex.org/T10889|https://openalex.org/T10965",
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10965",
+            "name": "Geological formations and processes",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13599",
-            "name": "Architecture and Cultural Influences",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Architecture, Modernity, and Design and Architecture and Cultural Influences associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture, Modernity, and Design and Architecture and Cultural Influences; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Geological formations and processes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Geological formations and processes; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1968983388",
-            "https://openalex.org/W1563859898"
+            "https://openalex.org/W2041158780",
+            "https://openalex.org/W2049468624"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4745,32 +4677,32 @@
         }
       },
       {
-        "id": "lead-46140517cbb42164",
-        "key": "https://openalex.org/T11161|https://openalex.org/T11898",
+        "id": "lead-42c34b3a6c07276d",
+        "key": "https://openalex.org/T10726|https://openalex.org/T11779",
         "topics": [
           {
-            "id": "https://openalex.org/T11898",
-            "name": "Economics of Agriculture and Food Markets",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11161",
-            "name": "Consumer Market Behavior and Pricing",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T10726",
+            "name": "Career Development and Diversity",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Economics of Agriculture and Food Markets and Consumer Market Behavior and Pricing associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Economics of Agriculture and Food Markets and Consumer Market Behavior and Pricing; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Higher Education and Employability and Career Development and Diversity associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Higher Education and Employability and Career Development and Diversity; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W2170513424",
-            "https://openalex.org/W2043147463",
-            "https://openalex.org/W2081590363",
-            "https://openalex.org/W2159401107"
+            "https://openalex.org/W2059656629",
+            "https://openalex.org/W1607876034",
+            "https://openalex.org/W2171216914",
+            "https://openalex.org/W2138434422"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4818,169 +4750,241 @@
         }
       },
       {
-        "id": "lead-e50f8609dc1e1abb",
-        "key": "https://openalex.org/T11592|https://openalex.org/T12188",
+        "id": "lead-d29c6388912db93b",
+        "key": "https://openalex.org/T11779|https://openalex.org/T12843",
         "topics": [
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11592",
-            "name": "Phenomenology and Existential Philosophy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Architecture, Modernity, and Design and Phenomenology and Existential Philosophy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture, Modernity, and Design and Phenomenology and Existential Philosophy; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1603697903"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-adda819781a39061",
-        "key": "https://openalex.org/T11871|https://openalex.org/T11898",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11898",
-            "name": "Economics of Agriculture and Food Markets",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11871",
-            "name": "Advanced Statistical Methods and Models",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Economics of Agriculture and Food Markets and Advanced Statistical Methods and Models associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Economics of Agriculture and Food Markets and Advanced Statistical Methods and Models; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1968097274"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-f05de40e7bfc0992",
-        "key": "https://openalex.org/T12188|https://openalex.org/T12397",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12397",
-            "name": "Critical Theory and Philosophy",
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
             "field": "Social Sciences",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12843",
+            "name": "Human Resource and Talent Management",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Architecture, Modernity, and Design and Critical Theory and Philosophy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture, Modernity, and Design and Critical Theory and Philosophy; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Higher Education and Employability and Human Resource and Talent Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Higher Education and Employability and Human Resource and Talent Management; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W1607876034",
+            "https://openalex.org/W2138434422",
+            "https://openalex.org/W2064812156"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-11df295c9df9b4ce",
+        "key": "https://openalex.org/T10720|https://openalex.org/T12709",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10720",
+            "name": "Complexity and Algorithms in Graphs",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12709",
+            "name": "Optimization and Mathematical Programming",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Complexity and Algorithms in Graphs and Optimization and Mathematical Programming associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Complexity and Algorithms in Graphs and Optimization and Mathematical Programming; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2316495354"
+            "https://openalex.org/W2169528473"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-c78f53e9db063036",
+        "key": "https://openalex.org/T10889|https://openalex.org/T13961",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10889",
+            "name": "Soil erosion and sediment transport",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13961",
+            "name": "Socioeconomics of Resources and Conservation",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Soil erosion and sediment transport and Socioeconomics of Resources and Conservation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Soil erosion and sediment transport and Socioeconomics of Resources and Conservation; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2050154560"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-eeb7a11b12bfe9ac",
+        "key": "https://openalex.org/T11779|https://openalex.org/T11959",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11779",
+            "name": "Higher Education and Employability",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11959",
+            "name": "Employment and Welfare Studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Higher Education and Employability and Employment and Welfare Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Higher Education and Employability and Employment and Welfare Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2059656629"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5029,8 +5033,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 28,
-      "distinct_hypothesis_keys_seen": 347,
+      "cycles_completed": 29,
+      "distinct_hypothesis_keys_seen": 359,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8419,16 +8423,39 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8455,57 +8482,6 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
         "id": "zenodo",
@@ -8539,49 +8515,8 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
-    "results": [
-      {
-        "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
-        "year": 2023,
-        "type": "article",
-        "doi": "https://doi.org/10.3390/jcdd10020057",
-        "openalex_id": "https://openalex.org/W4318612675",
-        "cited_by_count": 18
-      },
-      {
-        "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
-        "year": 2025,
-        "type": "article",
-        "doi": "https://doi.org/10.47895/amp.vi0.6790",
-        "openalex_id": "https://openalex.org/W4410047673",
-        "cited_by_count": 0
-      },
-      {
-        "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
-        "year": 2022,
-        "type": "article",
-        "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
-        "openalex_id": "https://openalex.org/W4214774388",
-        "cited_by_count": 1
-      },
-      {
-        "title": "Trends of Urbanization in West Bengal: A District Level Study",
-        "year": 2023,
-        "type": "article",
-        "doi": "https://doi.org/10.48175/ijarsct-10419m",
-        "openalex_id": "https://openalex.org/W4393111855",
-        "cited_by_count": 0
-      },
-      {
-        "title": "The Little Data Book on Information and Communication Technology 2014",
-        "year": 2014,
-        "type": "book",
-        "doi": "https://doi.org/10.1596/978-1-4648-0177-8",
-        "openalex_id": "https://openalex.org/W4235301359",
-        "cited_by_count": 18
-      }
-    ],
+    "query_url": null,
+    "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8589,17 +8524,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "literacy",
-        "urban_population"
+        "gdp_per_capita",
+        "unemployment"
       ],
-      "priority_score": 0.9535,
+      "priority_score": 0.775,
       "selected_labels": [
-        "Adult literacy rate (%)",
-        "Urban population (% of total)"
+        "GDP per capita (constant 2015 US$)",
+        "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.317833,
+      "selection_score": 0.258333,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8608,8 +8543,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 52,
-    "next_question": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 53,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
