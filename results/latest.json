@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261207T015412Z",
-  "started_at": "2026-12-07T01:53:45.524521+00:00",
-  "completed_at": "2026-12-07T01:54:12.150208+00:00",
+  "run_id": "20261207T113850Z",
+  "started_at": "2026-12-07T11:38:31.820750+00:00",
+  "completed_at": "2026-12-07T11:38:50.009736+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-07T01:53:45.524521+00:00",
+      "retrieved_at": "2026-12-07T11:38:31.820750+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289930970,
-      "2022": 253846646,
-      "2021": 241853866,
-      "2020": 214814959,
-      "2019": 186960869,
-      "2018": 160985734,
-      "2017": 154102693,
-      "2016": 141165951,
-      "2015": 114180433,
+      "2023": 289935150,
+      "2022": 253846823,
+      "2021": 241853868,
+      "2020": 214814976,
+      "2019": 186960895,
+      "2018": 160985742,
+      "2017": 154103133,
+      "2016": 141165958,
+      "2015": 114180471,
       "2014": 106960481,
-      "2013": 91826204,
-      "2012": 83565557,
-      "2011": 71349285,
-      "2010": 65489142,
-      "2009": 56707891,
-      "2008": 49339121,
-      "2007": 45520154,
-      "2006": 40589353,
-      "2005": 38086204,
-      "2004": 34085337,
-      "2003": 30675928,
-      "2002": 28828492,
-      "2001": 26208245,
-      "2000": 25614907
+      "2013": 91826205,
+      "2012": 83565569,
+      "2011": 71349354,
+      "2010": 65489145,
+      "2009": 56708012,
+      "2008": 49339167,
+      "2007": 45520207,
+      "2006": 40589380,
+      "2005": 38086235,
+      "2004": 34085345,
+      "2003": 30675969,
+      "2002": 28828545,
+      "2001": 26208249,
+      "2000": 25614928
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3443,7 +3443,7 @@
             "type": "article",
             "doi": "https://doi.org/10.30897/ijegeo.661533",
             "openalex_id": "https://openalex.org/W2996388701",
-            "cited_by_count": 25
+            "cited_by_count": 26
           },
           {
             "title": "Public Spending and Outcomes: Does Governance Matter?",
@@ -3508,7 +3508,7 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 429,
+        "indexed_work_count": 430,
         "status": "substantial_indexed_literature",
         "results": [
           {
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 65,
+    "new_topics_in_sample": 66,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10010",
-        "name": "Obesity, Physical Activity, Diet",
-        "description": "This cluster of papers covers a wide range of topics related to obesity and overweight, including global prevalence, health effects, childhood obesity, physical activity, dietary risks, and public health implications. The research encompasses epidemiological studies, systematic analyses, and reviews aimed at understanding the causes, consequences, and potential interventions for addressing the obesity epidemic.",
-        "works_count": 157572,
+        "id": "https://openalex.org/T10372",
+        "name": "Cardiac Imaging and Diagnostics",
+        "description": "This cluster of papers focuses on advanced cardiac imaging techniques and diagnostics for the assessment of coronary artery disease, myocardial perfusion, and myocardial infarction using computed tomography angiography and magnetic resonance imaging. It also explores the association of coronary calcium, microvascular dysfunction, and cardiovascular risk assessment with cardiac imaging, while addressing concerns related to radiation exposure.",
+        "works_count": 165799,
         "field": "Medicine",
-        "subfield": "Public Health, Environmental and Occupational Health",
+        "subfield": "Radiology, Nuclear Medicine and Imaging",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10169",
-        "name": "Protein Kinase Regulation and GTPase Signaling",
-        "description": "This cluster of papers focuses on the molecular mechanisms of Ras signaling pathways, including the role of protein kinases, GTPases, and phospholipase C in cell regulation and cancer therapy. It explores the involvement of calcium signaling, cell migration, and transcriptional regulation in oncogenic mutations.",
-        "works_count": 97983,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
+        "id": "https://openalex.org/T12417",
+        "name": "Morphological variations and asymmetry",
+        "description": "This cluster of papers focuses on advances in geometric morphometrics, statistical analysis, and quantitative genetics to study shape variation, morphological integration, modularity, and cranial evolution. It explores methods for landmark-based analysis, phylogenetic analysis, and developmental stability in the context of evolutionary biology.",
+        "works_count": 46800,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Ecology, Evolution, Behavior and Systematics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10026",
-        "name": "Galaxies: Formation, Evolution, Phenomena",
-        "description": "This cluster of papers explores the formation and evolution of galaxies, including topics such as stellar populations, black holes, dark matter, cosmic evolution, quasars, and the extensive use of data from the Sloan Digital Sky Survey. It also includes discussions on astrophysical simulations to understand various aspects of galaxy formation.",
-        "works_count": 280209,
-        "field": "Physics and Astronomy",
-        "subfield": "Astronomy and Astrophysics",
+        "id": "https://openalex.org/T10700",
+        "name": "Metal Forming Simulation Techniques",
+        "description": "This cluster of papers focuses on the study of ductile fracture in sheet metal forming processes, with an emphasis on anisotropic yield functions, plasticity, and fracture mechanics. It covers topics such as incremental forming, formability, triaxial loading effects, void growth, microforming, and springback simulation.",
+        "works_count": 130983,
+        "field": "Engineering",
+        "subfield": "Mechanical Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10628",
-        "name": "China's Socioeconomic Reforms and Governance",
-        "description": "This cluster of papers explores the political economy and governance of China, focusing on topics such as economic reform, inequality, migration, urbanization, land policy, and authoritarianism. It delves into the complexities of China's unique political and economic system, offering insights into its development and challenges.",
-        "works_count": 352221,
-        "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
+        "id": "https://openalex.org/T10128",
+        "name": "Global trade and economics",
+        "description": "This cluster of papers explores the impact of international trade on productivity, firm-level dynamics, and economic growth. It covers topics such as trade liberalization, firm-level data analysis, globalization, technology, market size, innovation, and economic development.",
+        "works_count": 281064,
+        "field": "Economics, Econometrics and Finance",
+        "subfield": "General Economics, Econometrics and Finance",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11580",
-        "name": "Veterinary Medicine and Surgery",
-        "description": "This cluster of papers encompasses a wide range of research related to the health, nutrition, and medical conditions of dogs and cats. It covers topics such as obesity, chronic kidney disease, diabetes mellitus, hypertension, nutritional assessment, urinary tract infections, prostate cancer, surgical procedures like ovariohysterectomy and laparoscopic surgery, as well as adrenal gland tumors. The research aims to improve the understanding and management of various health issues in canine and feline companions.",
-        "works_count": 140856,
-        "field": "Veterinary",
-        "subfield": "Small Animals",
+        "id": "https://openalex.org/T12005",
+        "name": "Spaceflight effects on biology",
+        "description": "This cluster of papers explores the physiological effects of space travel and microgravity on the human body, including topics such as bone loss, muscle atrophy, immune system dysregulation, cardiovascular function, cytoskeletal changes, and neurological effects. It also addresses the psychological challenges faced by astronauts during long-duration space missions.",
+        "works_count": 59111,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11764",
-        "name": "Evolution and Genetic Dynamics",
-        "description": "This cluster of papers explores the evolutionary dynamics of genetic adaptation and mutation, including topics such as experimental evolution, fitness landscapes, population genetics, microbial evolution, and host-parasite coevolution. It investigates the mechanisms and consequences of genetic changes in response to selective pressures, providing insights into the processes driving evolutionary change.",
-        "works_count": 79070,
+        "id": "https://openalex.org/T12929",
+        "name": "Animal Genetics and Reproduction",
+        "description": "This cluster of papers explores the advancements in genetic modification and biopharmaceutical production using transgenic animals. It covers topics such as germ cell transfer, livestock biotechnology, gene expression, animal welfare, and the application of transgenesis in aquaculture. The research also delves into genomic integration and the use of embryonic stem cells in transgenic animal production.",
+        "works_count": 36294,
         "field": "Biochemistry, Genetics and Molecular Biology",
         "subfield": "Genetics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10139",
-        "name": "Heavy metals in environment",
-        "description": "This cluster of papers focuses on the environmental impact of heavy metal contamination, covering topics such as soil and sediment pollution, health risks associated with heavy metal exposure, remediation strategies, bioavailability of heavy metals, and the effects of urbanization on heavy metal distribution.",
-        "works_count": 224506,
-        "field": "Environmental Science",
-        "subfield": "Pollution",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13366",
-        "name": "Accounting Theory and Financial Reporting",
-        "description": "This cluster of papers covers a wide range of topics related to accounting theory, financial reporting, international accounting standards, labor productivity, human and intellectual capital, economic theory, management accounting, and the impact of financial crises. It also explores the role of accounting in addressing social responsibility and value measurement.",
-        "works_count": 229859,
-        "field": "Business, Management and Accounting",
-        "subfield": "Accounting",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10442",
-        "name": "Knee injuries and reconstruction techniques",
-        "description": "This cluster of papers focuses on the biomechanical measures, neuromuscular control, and risk factors related to anterior cruciate ligament (ACL) injuries in athletes. It covers topics such as knee biomechanics, injury mechanisms, rehabilitation strategies, graft selection, and long-term consequences including knee osteoarthritis. The cluster also explores the effectiveness of neuromuscular training programs and the psychological impact of returning to sport after ACL reconstruction surgery.",
-        "works_count": 132949,
-        "field": "Medicine",
-        "subfield": "Surgery",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11927",
-        "name": "Plant Reproductive Biology",
-        "description": "This cluster of papers explores the molecular mechanisms underlying pollen development, including pollen tube growth, self-incompatibility, pollen wall development, male gametophyte function, receptor kinases, tapetum development, pollen germination, S-RNase interactions, fertilization mechanisms, and pectin dynamics in flowering plants.",
-        "works_count": 63946,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10460",
-        "name": "Electronic Packaging and Soldering Technologies",
-        "description": "This cluster of papers focuses on the advances and challenges in the use of lead-free solders, interfacial reactions between solders and base materials, reliability studies in electronic packaging, high-temperature electronics, nanoparticle applications, electromigration effects, thermal behavior, rare earth element additions, and the use of conductive adhesives as alternatives.",
-        "works_count": 103439,
+        "id": "https://openalex.org/T10247",
+        "name": "Perovskite Materials and Applications",
+        "description": "This cluster of papers focuses on the advancements in perovskite solar cell technology, including the use of organometal halide perovskites as light sensitizers for photovoltaic cells, achieving high efficiency and stability, improving charge carrier transport, and exploring applications in light-emitting diodes. The research covers topics such as crystal growth, semiconductor properties, and optoelectronic materials.",
+        "works_count": 105291,
         "field": "Engineering",
         "subfield": "Electrical and Electronic Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10994",
-        "name": "Terrorism, Counterterrorism, and Political Violence",
-        "description": "This cluster of papers explores the multifaceted aspects of terrorism, including its causes, effects, and countermeasures. It delves into the psychology, sociology, and economics of radicalization, as well as the impact of terrorism on global politics, economies, and societies. The papers also examine the role of education, poverty, and political freedom in relation to terrorism.",
-        "works_count": 188379,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
+        "id": "https://openalex.org/T13260",
+        "name": "Linguistics and Language Studies",
+        "description": "This cluster of papers covers a wide range of topics related to language and linguistics, including the study of languages, lexicography, bilingualism, neuroscience, cultural history, and anthropology. It also encompasses research on education, morphology, and the development of dictionaries. The interdisciplinary nature of the papers reflects a comprehensive exploration of language-related subjects.",
+        "works_count": 219910,
+        "field": "Arts and Humanities",
+        "subfield": "Language and Linguistics",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11304",
+        "name": "Advanced Neuroimaging Techniques and Applications",
+        "description": "This cluster of papers focuses on the use of diffusion magnetic resonance imaging (MRI) to study the microstructural organization and connectivity of white matter in the brain. It covers topics such as tractography, brain connectivity, neuroimaging, and the development of brain microstructure using diffusion MRI techniques.",
+        "works_count": 42622,
+        "field": "Medicine",
+        "subfield": "Radiology, Nuclear Medicine and Imaging",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12991",
+        "name": "Phytase and its Applications",
+        "description": "This cluster of papers explores the significance of phytic acid in nutrition and agriculture, focusing on its presence in food sources, impact on human nutrition, bioavailability, genetic and enzymatic manipulation, as well as its interaction with minerals. The research covers topics such as phytase production, myo-inositol metabolism, reduction of phytic acid in food grains, and the protective role of phytic acid against oxidative stress and cancer.",
+        "works_count": 13839,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11234",
+        "name": "Precipitation Measurement and Analysis",
+        "description": "This cluster of papers focuses on the estimation, validation, and improvement of satellite-based precipitation data using a variety of techniques including gauge and radar measurements, hydrological modeling, and spatial interpolation. It covers topics such as global measurement, rainfall estimation from satellite imagery, and the challenges of satellite rainfall estimation over complex terrain.",
+        "works_count": 90303,
+        "field": "Earth and Planetary Sciences",
+        "subfield": "Atmospheric Science",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13006",
+        "name": "Spanish History and Politics",
+        "description": "This cluster of papers explores the impact and legacy of the Spanish Civil War, including its influence on the Francoist regime, post-war Spain, political conflict, Catholicism, nationalism, social movements, historiography, European relations, and propaganda.",
+        "works_count": 192012,
+        "field": "Arts and Humanities",
+        "subfield": "History",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,48 +4069,294 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10628",
-            "name": "China's Socioeconomic Reforms and Governance",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10893",
-            "name": "Chinese history and philosophy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11871",
+            "name": "Advanced Statistical Methods and Models",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2156861904"
+          "https://openalex.org/W2037357509",
+          "https://openalex.org/W1571578421",
+          "https://openalex.org/W2012177884"
         ],
-        "research_question": "How are China's Socioeconomic Reforms and Governance and Chinese history and philosophy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between China's Socioeconomic Reforms and Governance and Chinese history and philosophy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Morphological variations and asymmetry and Advanced Statistical Methods and Models connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Advanced Statistical Methods and Models will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10026",
-            "name": "Galaxies: Formation, Evolution, Phenomena",
-            "field": "Physics and Astronomy",
+            "id": "https://openalex.org/T10128",
+            "name": "Global trade and economics",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12428",
+            "name": "Global Trade and Competitiveness",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W3023875755",
+          "https://openalex.org/W2135296617"
+        ],
+        "research_question": "How are Global trade and economics and Global Trade and Competitiveness connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Global trade and economics and Global Trade and Competitiveness will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10700",
+            "name": "Metal Forming Simulation Techniques",
+            "field": "Engineering",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11694",
-            "name": "Fluid Dynamics Simulations and Interactions",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10204",
+            "name": "Microstructure and mechanical properties",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2086998939",
+          "https://openalex.org/W1977188519"
+        ],
+        "research_question": "How are Metal Forming Simulation Techniques and Microstructure and mechanical properties connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Metal Forming Simulation Techniques and Microstructure and mechanical properties will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13141",
+            "name": "Statistical Methods and Applications",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2132661331",
+          "https://openalex.org/W2012177884"
+        ],
+        "research_question": "How are Morphological variations and asymmetry and Statistical Methods and Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Statistical Methods and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11354",
+            "name": "Evolution and Paleontology Studies",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2082598566",
+          "https://openalex.org/W2342577284"
+        ],
+        "research_question": "How are Morphological variations and asymmetry and Evolution and Paleontology Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Evolution and Paleontology Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10372",
+            "name": "Cardiac Imaging and Diagnostics",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10052",
+            "name": "Medical Image Segmentation Techniques",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2100188138"
+          "https://openalex.org/W2132401137"
         ],
-        "research_question": "How are Galaxies: Formation, Evolution, Phenomena and Fluid Dynamics Simulations and Interactions connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Galaxies: Formation, Evolution, Phenomena and Fluid Dynamics Simulations and Interactions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Cardiac Imaging and Diagnostics and Medical Image Segmentation Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Cardiac Imaging and Diagnostics and Medical Image Segmentation Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10128",
+            "name": "Global trade and economics",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10415",
+            "name": "International Business and FDI",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2071249181"
+        ],
+        "research_question": "How are Global trade and economics and International Business and FDI connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Global trade and economics and International Business and FDI will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10128",
+            "name": "Global trade and economics",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11871",
+            "name": "Advanced Statistical Methods and Models",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2100130392"
+        ],
+        "research_question": "How are Global trade and economics and Advanced Statistical Methods and Models connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Global trade and economics and Advanced Statistical Methods and Models will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13487",
+            "name": "Statistical and numerical algorithms",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2037357509"
+        ],
+        "research_question": "How are Morphological variations and asymmetry and Statistical and numerical algorithms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Statistical and numerical algorithms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10012",
+            "name": "Genetic diversity and population structure",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2130728229"
+        ],
+        "research_question": "How are Morphological variations and asymmetry and Genetic diversity and population structure connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Genetic diversity and population structure will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12536",
+            "name": "Topological and Geometric Data Analysis",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1571578421"
+        ],
+        "research_question": "How are Morphological variations and asymmetry and Topological and Geometric Data Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Topological and Geometric Data Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11764",
+            "name": "Evolution and Genetic Dynamics",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2335268614"
+        ],
+        "research_question": "How are Morphological variations and asymmetry and Evolution and Genetic Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Morphological variations and asymmetry and Evolution and Genetic Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4132,45 +4378,47 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 12,
-    "new_candidate_leads": 2,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-26e3f1deb0706f88",
-      "key": "https://openalex.org/T10026|https://openalex.org/T11694",
+      "id": "lead-cfcab654c3f62c25",
+      "key": "https://openalex.org/T11871|https://openalex.org/T12417",
       "topics": [
         {
-          "id": "https://openalex.org/T10026",
-          "name": "Galaxies: Formation, Evolution, Phenomena",
-          "field": "Physics and Astronomy",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T12417",
+          "name": "Morphological variations and asymmetry",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T11694",
-          "name": "Fluid Dynamics Simulations and Interactions",
-          "field": "Engineering",
+          "id": "https://openalex.org/T11871",
+          "name": "Advanced Statistical Methods and Models",
+          "field": "Mathematics",
           "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Galaxies: Formation, Evolution, Phenomena and Fluid Dynamics Simulations and Interactions associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Galaxies: Formation, Evolution, Phenomena and Fluid Dynamics Simulations and Interactions; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Morphological variations and asymmetry and Advanced Statistical Methods and Models associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Morphological variations and asymmetry and Advanced Statistical Methods and Models; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2100188138"
+          "https://openalex.org/W2037357509",
+          "https://openalex.org/W1571578421",
+          "https://openalex.org/W2012177884"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.6505,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.228,
+        "literature_signal": 0.455,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4206,505 +4454,534 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-26e3f1deb0706f88",
-        "key": "https://openalex.org/T10026|https://openalex.org/T11694",
+        "id": "lead-cfcab654c3f62c25",
+        "key": "https://openalex.org/T11871|https://openalex.org/T12417",
         "topics": [
           {
-            "id": "https://openalex.org/T10026",
-            "name": "Galaxies: Formation, Evolution, Phenomena",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11694",
-            "name": "Fluid Dynamics Simulations and Interactions",
-            "field": "Engineering",
+            "id": "https://openalex.org/T11871",
+            "name": "Advanced Statistical Methods and Models",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Galaxies: Formation, Evolution, Phenomena and Fluid Dynamics Simulations and Interactions associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Galaxies: Formation, Evolution, Phenomena and Fluid Dynamics Simulations and Interactions; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Morphological variations and asymmetry and Advanced Statistical Methods and Models associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Morphological variations and asymmetry and Advanced Statistical Methods and Models; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2037357509",
+            "https://openalex.org/W1571578421",
+            "https://openalex.org/W2012177884"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-fc321937b783cee0",
+        "key": "https://openalex.org/T11354|https://openalex.org/T12417",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11354",
+            "name": "Evolution and Paleontology Studies",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Morphological variations and asymmetry and Evolution and Paleontology Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Morphological variations and asymmetry and Evolution and Paleontology Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2082598566",
+            "https://openalex.org/W2342577284"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-2c8dab609eb21497",
+        "key": "https://openalex.org/T12417|https://openalex.org/T13141",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13141",
+            "name": "Statistical Methods and Applications",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Morphological variations and asymmetry and Statistical Methods and Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Morphological variations and asymmetry and Statistical Methods and Applications; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2132661331",
+            "https://openalex.org/W2012177884"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d4855f711a964f03",
+        "key": "https://openalex.org/T10052|https://openalex.org/T10372",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10372",
+            "name": "Cardiac Imaging and Diagnostics",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10052",
+            "name": "Medical Image Segmentation Techniques",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Cardiac Imaging and Diagnostics and Medical Image Segmentation Techniques associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Cardiac Imaging and Diagnostics and Medical Image Segmentation Techniques; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2100188138"
+            "https://openalex.org/W2132401137"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-102404e688d56f99",
+        "key": "https://openalex.org/T10128|https://openalex.org/T11871",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10128",
+            "name": "Global trade and economics",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11871",
+            "name": "Advanced Statistical Methods and Models",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Global trade and economics and Advanced Statistical Methods and Models associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Global trade and economics and Advanced Statistical Methods and Models; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2100130392"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-7c33de867cdb0d15",
+        "key": "https://openalex.org/T12417|https://openalex.org/T12536",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12536",
+            "name": "Topological and Geometric Data Analysis",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Morphological variations and asymmetry and Topological and Geometric Data Analysis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Morphological variations and asymmetry and Topological and Geometric Data Analysis; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W1571578421"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-715dec0c6d587140",
+        "key": "https://openalex.org/T12417|https://openalex.org/T13487",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12417",
+            "name": "Morphological variations and asymmetry",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13487",
+            "name": "Statistical and numerical algorithms",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Morphological variations and asymmetry and Statistical and numerical algorithms associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Morphological variations and asymmetry and Statistical and numerical algorithms; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2037357509"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d7e14a183ba6dbeb",
+        "key": "https://openalex.org/T10128|https://openalex.org/T12428",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10128",
+            "name": "Global trade and economics",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12428",
+            "name": "Global Trade and Competitiveness",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Global trade and economics and Global Trade and Competitiveness associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Global trade and economics and Global Trade and Competitiveness; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W3023875755",
+            "https://openalex.org/W2135296617"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
+        "priority_score": 0.6772,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-216983813288c96e",
-        "key": "https://openalex.org/T10628|https://openalex.org/T10893",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10628",
-            "name": "China's Socioeconomic Reforms and Governance",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10893",
-            "name": "Chinese history and philosophy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are China's Socioeconomic Reforms and Governance and Chinese history and philosophy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between China's Socioeconomic Reforms and Governance and Chinese history and philosophy; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2156861904"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-96f51a764b8910f5",
-        "key": "quant:gdp_per_capita|health_spending",
-        "topics": [
-          {
-            "name": "GDP per capita (constant 2015 US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Current health expenditure per capita (US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-45103382eaa5fdcc",
-        "key": "quant:gdp_per_capita|unemployment",
-        "topics": [
-          {
-            "name": "GDP per capita (constant 2015 US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Unemployment (% of labor force)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-f67a24bba57a7515",
-        "key": "quant:gdp_per_capita|urban_population",
-        "topics": [
-          {
-            "name": "GDP per capita (constant 2015 US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Urban population (% of total)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-3420785f454cbc71",
-        "key": "quant:infant_mortality|life_expectancy",
-        "topics": [
-          {
-            "name": "Infant mortality (per 1,000 live births)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Life expectancy at birth (years)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-25cd1975c7d13045",
-        "key": "quant:infant_mortality|literacy",
-        "topics": [
-          {
-            "name": "Infant mortality (per 1,000 live births)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Adult literacy rate (%)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-13547ac75e641873",
-        "key": "quant:infant_mortality|urban_population",
-        "topics": [
-          {
-            "name": "Infant mortality (per 1,000 live births)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Urban population (% of total)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
+          "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4743,8 +5020,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 35,
-      "distinct_hypothesis_keys_seen": 417,
+      "cycles_completed": 36,
+      "distinct_hypothesis_keys_seen": 429,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -4852,7 +5129,7 @@
           "type": "article",
           "doi": "https://doi.org/10.30897/ijegeo.661533",
           "openalex_id": "https://openalex.org/W2996388701",
-          "cited_by_count": 25
+          "cited_by_count": 26
         },
         {
           "title": "Public Spending and Outcomes: Does Governance Matter?",
@@ -4886,7 +5163,7 @@
       ]
     },
     {
-      "indexed_work_count": 429,
+      "indexed_work_count": 430,
       "results": [
         {
           "title": "Guinea: Background Appendices",
@@ -8133,43 +8410,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "world_bank_wdi",
-        "name": "World Bank World Development Indicators",
-        "domains": [
-          "economics",
-          "demography",
-          "public_health",
-          "environment",
-          "development"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "literacy",
-          "gross domestic product",
-          "mortality",
-          "unemployment",
-          "health expenditure",
-          "urbanization",
-          "country indicators"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.worldbank.org/v2/",
-        "auth_required": false,
-        "integration_status": "active",
-        "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
       {
         "id": "our_world_in_data",
         "name": "Our World in Data",
@@ -8197,6 +8447,33 @@
         "auth_required": false,
         "integration_status": "catalogued",
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "world_bank_wdi",
+        "name": "World Bank World Development Indicators",
+        "domains": [
+          "economics",
+          "demography",
+          "public_health",
+          "environment",
+          "development"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "literacy",
+          "gross domestic product",
+          "mortality",
+          "unemployment",
+          "health expenditure",
+          "urbanization",
+          "country indicators"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.worldbank.org/v2/",
+        "auth_required": false,
+        "integration_status": "active",
+        "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
         "id": "gbif",
@@ -8276,49 +8553,8 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
-    "results": [
-      {
-        "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
-        "year": 2006,
-        "type": "article",
-        "doi": "https://doi.org/10.3390/ijerph2006030026",
-        "openalex_id": "https://openalex.org/W2151580544",
-        "cited_by_count": 31
-      },
-      {
-        "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
-        "year": 2026,
-        "type": "article",
-        "doi": "https://doi.org/10.5281/zenodo.21943944",
-        "openalex_id": "https://openalex.org/W7203551086",
-        "cited_by_count": 0
-      },
-      {
-        "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
-        "year": 2003,
-        "type": "book",
-        "doi": "https://doi.org/10.1596/0-8213-5669-0",
-        "openalex_id": "https://openalex.org/W2504057722",
-        "cited_by_count": 34
-      },
-      {
-        "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
-        "year": 2023,
-        "type": "conference-paper",
-        "doi": "https://doi.org/10.1051/e3sconf/202345101016",
-        "openalex_id": "https://openalex.org/W4388936344",
-        "cited_by_count": 1
-      },
-      {
-        "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
-        "year": 2017,
-        "type": "article",
-        "doi": "https://doi.org/10.1080/13696998.2016.1277228",
-        "openalex_id": "https://openalex.org/W2562498195",
-        "cited_by_count": 42
-      }
-    ],
+    "query_url": null,
+    "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8326,17 +8562,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
-        "life_expectancy"
+        "life_expectancy",
+        "urban_population"
       ],
-      "priority_score": 0.9969,
+      "priority_score": 0.9941,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
-        "Life expectancy at birth (years)"
+        "Life expectancy at birth (years)",
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.249225,
+      "selection_score": 0.248525,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8345,8 +8581,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 59,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 60,
+    "next_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
