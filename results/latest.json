@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261210T194540Z",
-  "started_at": "2026-12-10T19:45:13.309508+00:00",
-  "completed_at": "2026-12-10T19:45:40.215976+00:00",
+  "run_id": "20261211T101840Z",
+  "started_at": "2026-12-11T10:18:22.783938+00:00",
+  "completed_at": "2026-12-11T10:18:40.573173+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-10T19:45:13.309508+00:00",
+      "retrieved_at": "2026-12-11T10:18:22.783938+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289942257,
-      "2022": 253848450,
-      "2021": 241901528,
-      "2020": 214901385,
-      "2019": 187058399,
-      "2018": 161065687,
-      "2017": 154173002,
-      "2016": 141200474,
-      "2015": 114187733,
-      "2014": 106961440,
-      "2013": 91826836,
-      "2012": 83566081,
-      "2011": 71349642,
-      "2010": 65489634,
-      "2009": 56708844,
-      "2008": 49343273,
-      "2007": 45519311,
-      "2006": 40592027,
-      "2005": 38085917,
-      "2004": 34085855,
-      "2003": 30677059,
-      "2002": 28828117,
-      "2001": 26208142,
-      "2000": 25614657
+      "2023": 289956618,
+      "2022": 253859373,
+      "2021": 241910819,
+      "2020": 214907808,
+      "2019": 187062475,
+      "2018": 161068444,
+      "2017": 154175173,
+      "2016": 141202035,
+      "2015": 114189552,
+      "2014": 106962860,
+      "2013": 91828084,
+      "2012": 83567113,
+      "2011": 71350360,
+      "2010": 65490198,
+      "2009": 56709669,
+      "2008": 49343940,
+      "2007": 45519923,
+      "2006": 40592290,
+      "2005": 38086170,
+      "2004": 34086140,
+      "2003": 30677287,
+      "2002": 28830258,
+      "2001": 26211659,
+      "2000": 25616081
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3180,8 +3180,8 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 47,
-        "status": "some_indexed_matches",
+        "indexed_work_count": 52,
+        "status": "substantial_indexed_literature",
         "results": [
           {
             "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
@@ -3467,7 +3467,7 @@
             "type": "report",
             "doi": "https://doi.org/10.1596/1813-9450-2840",
             "openalex_id": "https://openalex.org/W3124544936",
-            "cited_by_count": 170
+            "cited_by_count": 166
           }
         ],
         "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -3508,7 +3508,7 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 439,
+        "indexed_work_count": 445,
         "status": "substantial_indexed_literature",
         "results": [
           {
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 67,
+    "new_topics_in_sample": 70,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10337",
-        "name": "Liver Disease and Transplantation",
-        "description": "This cluster of papers focuses on the management, prognosis, and complications of liver cirrhosis, including topics such as hepatic encephalopathy, portal hypertension, ascites, hepatorenal syndrome, variceal hemorrhage, MELD score, transjugular intrahepatic portosystemic shunt (TIPS), acute-on-chronic liver failure, and coagulopathy.",
-        "works_count": 164245,
-        "field": "Medicine",
-        "subfield": "Hepatology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12359",
-        "name": "Fern and Epiphyte Biology",
-        "description": "This cluster of papers explores the evolution, diversity, and ecological significance of vascular epiphytes and ferns, with a focus on phylogeny, adaptive radiation, biogeography, and ecological strategies. It delves into the relationships between epiphytes and their host trees, the impact of climate change on canopy communities, and the physiological ecology of vascular epiphytes. The cluster also addresses topics such as polyploidy, gametophyte ecology, and the morphological evolution of ferns.",
-        "works_count": 246671,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Ecology, Evolution, Behavior and Systematics",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10173",
-        "name": "Computational Fluid Dynamics and Aerodynamics",
-        "description": "This cluster of papers covers advances in computational fluid dynamics, including high-order schemes, turbulence modeling, shock-wave interactions, adaptive mesh refinement, supersonic combustion, finite volume methods, detached-eddy simulation, hyperbolic conservation laws, aerostructural analysis, and the use of radial basis functions.",
-        "works_count": 210352,
-        "field": "Engineering",
-        "subfield": "Computational Mechanics",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11198",
-        "name": "Japanese History and Culture",
-        "description": "This cluster of papers covers a wide range of topics related to Japanese culture, society, and history, including modernization, gender dynamics, colonialism, literature, and politics. It explores the complexities of Japanese identity and its interactions with East Asian cultures.",
-        "works_count": 1102768,
-        "field": "Social Sciences",
-        "subfield": "Cultural Studies",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11905",
-        "name": "Veterinary Pharmacology and Anesthesia",
-        "description": "This cluster of papers focuses on pain management, anesthesia, and welfare assessment in laboratory animals, with a specific emphasis on the use of tramadol, pharmacokinetics of analgesic drugs, behavioral assessment of pain, and postoperative pain management. The papers cover various routes and volumes of drug administration, development of pain assessment scales, evaluation of analgesic efficacy, and the impact of different anesthetic agents on animal welfare.",
-        "works_count": 53858,
-        "field": "Veterinary",
-        "subfield": "Small Animals",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11214",
-        "name": "Human-Animal Interaction Studies",
-        "description": "This cluster of papers focuses on genetic and behavioral studies related to the domestication of dogs, including genomic analysis, animal-assisted therapy, social cognition, human-animal bond, genetic structure, oxytocin, behavioral traits, canine genetics, and an evolutionary view of domestication. The papers cover a wide range of topics such as the origin of domestic dogs, genetic evidence for dog domestication, the impact of pets on human health and psychological well-being, and the cognitive evolution in captive foxes as a correlated by-product of experimental domestication.",
-        "works_count": 62777,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Animal Science and Zoology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10138",
-        "name": "Network Traffic and Congestion Control",
-        "description": "This cluster of papers focuses on various aspects of congestion control in computer networks, including TCP performance, active queue management, bandwidth estimation, internet topology, multicast routing, delay analysis, wireless networks, and quality of service (QoS) routing.",
-        "works_count": 170643,
-        "field": "Computer Science",
-        "subfield": "Computer Networks and Communications",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14475",
-        "name": "History of Science and Medicine",
-        "description": "This cluster of papers covers a wide range of topics related to the history of science, medicine, and technology, including the evolution of scientific thought, the impact of innovations on society and culture, and the biographies of influential figures in these fields.",
-        "works_count": 747568,
-        "field": "Arts and Humanities",
-        "subfield": "History and Philosophy of Science",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12057",
-        "name": "Consumer Attitudes and Food Labeling",
-        "description": "This cluster of papers focuses on the impact of ultra-processed foods on consumer health, including topics such as consumer acceptance, nutrition labeling, functional foods, health claims, obesity, food classification, consumer perception, nutrient content, and chronic diseases.",
-        "works_count": 51173,
+        "id": "https://openalex.org/T13147",
+        "name": "Ethics and bioethics in healthcare",
+        "description": "This cluster of papers explores various aspects of bioethics, patient rights, and healthcare ethics. It covers topics such as informed consent, patient autonomy, ethical principles in medical practice and research, human dignity, and end-of-life care. The papers also delve into the legal and practical implications of patient rights and bioethical issues in healthcare.",
+        "works_count": 205252,
         "field": "Medicine",
         "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12370",
-        "name": "Advances in Cucurbitaceae Research",
-        "description": "This cluster of papers focuses on the genetics and genomics of the Cucurbitaceae family, including cucumbers, melons, watermelons, pumpkins, and related species. It covers topics such as domestication, phylogenetic relationships, biosynthesis of bioactive compounds like cucurbitacins, pharmacological activities, genetic diversity, QTL mapping for important traits, and crop evolution.",
-        "works_count": 48016,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Genetics",
+        "id": "https://openalex.org/T11275",
+        "name": "Composting and Vermicomposting Techniques",
+        "description": "This cluster of papers focuses on the composting of organic wastes, including animal manures and municipal solid waste, and the assessment of compost maturity. It covers topics such as microbial activity, the influence of additives like biochar, vermicomposting, greenhouse gases emissions, and sustainability of composting technologies.",
+        "works_count": 59329,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Soil Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T14423",
-        "name": "Military Weapons and Equipment",
-        "description": "This cluster of papers covers various aspects related to the modernization and development of air force capabilities, including the use of unmanned aerial vehicles, radar systems, military communication, electronic components, and strategic planning. It also explores the intersection of strategic planning, foresight, and design in the context of air force modernization.",
-        "works_count": 160071,
-        "field": "Engineering",
-        "subfield": "Aerospace Engineering",
+        "id": "https://openalex.org/T11211",
+        "name": "3D Surveying and Cultural Heritage",
+        "description": "This cluster of papers explores the advancements in 3D geospatial modelling techniques, including photogrammetry, UAV and terrestrial laser scanning, structure from motion, and their applications in geoscience, cultural heritage, and remote sensing. The focus is on accurate 3D reconstruction, point cloud generation, and digital preservation of natural and cultural heritage sites.",
+        "works_count": 166618,
+        "field": "Earth and Planetary Sciences",
+        "subfield": "Geology",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13042",
-        "name": "Economic and Fiscal Studies",
-        "description": "This cluster of papers explores the economic implications of taxation policies and systems, including topics such as tax expenditures, fiscal policy, global economy, income taxation, government spending, corporate sovereignty, excise taxation, and financial management.",
-        "works_count": 282021,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Economics and Econometrics",
+        "id": "https://openalex.org/T13922",
+        "name": "Historical Art and Culture Studies",
+        "description": "This cluster of papers explores the cultural transfer and artistic exchange in Europe, focusing on topics such as European travel, the Grand Tour, Shakespeare commemoration, Renaissance education, landscape art, portraiture, historical memory, and cosmopolitanism.",
+        "works_count": 186392,
+        "field": "Arts and Humanities",
+        "subfield": "Museology",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10309",
+        "name": "Acute Myeloid Leukemia Research",
+        "description": "This cluster of papers focuses on the diagnosis, management, and genomic classification of Acute Myeloid Leukemia (AML). It covers topics such as prognostic factors, clonal hematopoiesis, FLT3 mutations, epigenetic landscapes, therapeutic trials, and the role of hematopoietic stem cells in AML.",
+        "works_count": 143361,
+        "field": "Medicine",
+        "subfield": "Hematology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10836",
+        "name": "Metabolomics and Mass Spectrometry Studies",
+        "description": "This cluster of papers represents advances in metabolomics research, focusing on techniques such as mass spectrometry and NMR spectroscopy for analyzing the metabolome. It covers topics including data processing, biomarker identification, lipidomics, and the use of metabolomics in genomics and precision medicine.",
+        "works_count": 51083,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10386",
+        "name": "Microstructure and Mechanical Properties of Steels",
+        "description": "This cluster of papers focuses on the advancements in high-strength steel materials, particularly related to microstructure, martensite transformation, austenite stability, strain hardening, TRIP/TWIP steels, dislocation density, nanoprecipitation, bainite formation, and grain refinement.",
+        "works_count": 151351,
+        "field": "Engineering",
+        "subfield": "Mechanical Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10003",
+        "name": "Innovation and Knowledge Management",
+        "description": "This cluster of papers revolves around the topics of knowledge management, organizational innovation, and strategic capabilities. It encompasses research on dynamic capabilities, knowledge transfer, business models, innovation networks, organizational learning, absorptive capacity, strategic alliances, social capital, resource-based view, and market orientation.",
+        "works_count": 152945,
+        "field": "Business, Management and Accounting",
+        "subfield": "Strategy and Management",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10196",
+        "name": "Pain Mechanisms and Treatments",
+        "description": "This cluster of papers explores the mechanisms, diagnosis, and treatment of neuropathic pain, focusing on central sensitization, neuroinflammation, glial activation, and the modulation of pain perception. It covers topics such as nociception, neuronal plasticity, chronic pain, hyperalgesia, and diabetic neuropathy.",
+        "works_count": 130873,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12896",
+        "name": "Sustainable Agricultural Systems Analysis",
+        "description": "This cluster of papers focuses on the evaluation of environmental impact and sustainability of agricultural systems at the farm level. It includes the development and comparison of indicator-based methods, assessment frameworks, and tools for measuring sustainability in agri-environmental systems. The papers cover a wide range of topics such as multi-criteria assessment, livestock farming, sustainable development, and integrated assessment for rural planning.",
+        "works_count": 45774,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Agronomy and Crop Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11126",
+        "name": "Metallurgical Processes and Thermodynamics",
+        "description": "This cluster of papers focuses on the development, application, and optimization of thermochemical software and databases in metallurgical processes, particularly in the context of steel casting, slag chemistry, inclusion control, solidification modeling, mold fluxes, and heat recovery. The research encompasses a wide range of topics such as thermodynamic modeling, phase equilibrium, fluid flow, and the utilization of waste heat in the steelmaking industry.",
+        "works_count": 147339,
+        "field": "Materials Science",
+        "subfield": "Metals and Alloys",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12648",
+        "name": "Academic Writing and Publishing",
+        "description": "This cluster of papers focuses on scientific writing, publication practices, and citation accuracy in academic journals. It covers topics such as the impact of article titles on citations, best practices for writing research papers, the role of peer review, and the use of nanoscience in scholarly communication. Additionally, it explores the effectiveness of poster presentations and the challenges of referencing in various fields.",
+        "works_count": 151607,
+        "field": "Social Sciences",
+        "subfield": "Library and Information Sciences",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,292 +4069,306 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10173",
-            "name": "Computational Fluid Dynamics and Aerodynamics",
-            "field": "Engineering",
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12727",
-            "name": "Singular Perturbation, Asymptotics and Difference Schemes",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T12983",
+            "name": "Satellite Image Processing and Photogrammetry",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W4245037559",
-          "https://openalex.org/W2112548197",
-          "https://openalex.org/W1555627060",
-          "https://openalex.org/W2039150507"
+          "https://openalex.org/W2027254180",
+          "https://openalex.org/W1993267444",
+          "https://openalex.org/W1998943389",
+          "https://openalex.org/W2019400639"
         ],
-        "research_question": "How are Computational Fluid Dynamics and Aerodynamics and Singular Perturbation, Asymptotics and Difference Schemes connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Computational Fluid Dynamics and Aerodynamics and Singular Perturbation, Asymptotics and Difference Schemes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are 3D Surveying and Cultural Heritage and Satellite Image Processing and Photogrammetry connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Satellite Image Processing and Photogrammetry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11275",
+            "name": "Composting and Vermicomposting Techniques",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T14031",
-            "name": "Global and Cross-Cultural Management",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T11952",
+            "name": "Landfill Environmental Impact Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W2283597504",
+          "https://openalex.org/W2155462962",
+          "https://openalex.org/W2117700505",
+          "https://openalex.org/W2055742252"
+        ],
+        "research_question": "How are Composting and Vermicomposting Techniques and Landfill Environmental Impact Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Composting and Vermicomposting Techniques and Landfill Environmental Impact Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13275",
+            "name": "Medical and Health Sciences Research",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W3033410427",
+          "https://openalex.org/W4211095984",
+          "https://openalex.org/W3204842173",
+          "https://openalex.org/W2120229733"
+        ],
+        "research_question": "How are Ethics and bioethics in healthcare and Medical and Health Sciences Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Ethics and bioethics in healthcare and Medical and Health Sciences Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13511",
+            "name": "Geodetic Measurements and Engineering Structures",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2027254180",
+          "https://openalex.org/W2019400639",
+          "https://openalex.org/W1975809100"
+        ],
+        "research_question": "How are 3D Surveying and Cultural Heritage and Geodetic Measurements and Engineering Structures connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Geodetic Measurements and Engineering Structures will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10531",
+            "name": "Advanced Vision and Imaging",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2964339842",
+          "https://openalex.org/W2129201358",
+          "https://openalex.org/W1573748084"
+        ],
+        "research_question": "How are 3D Surveying and Cultural Heritage and Advanced Vision and Imaging connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Advanced Vision and Imaging will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11537",
+            "name": "Ethics in medical practice",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2028770837",
+          "https://openalex.org/W3033410427",
+          "https://openalex.org/W2120229733"
+        ],
+        "research_question": "How are Ethics and bioethics in healthcare and Ethics in medical practice connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Ethics and bioethics in healthcare and Ethics in medical practice will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10297",
+            "name": "Philosophical Ethics and Theory",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W4245728026",
+          "https://openalex.org/W4211095984",
+          "https://openalex.org/W2604079880"
+        ],
+        "research_question": "How are Ethics and bioethics in healthcare and Philosophical Ethics and Theory connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Ethics and bioethics in healthcare and Philosophical Ethics and Theory will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10719",
+            "name": "3D Shape Modeling and Analysis",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W3014562457",
-          "https://openalex.org/W2128823042"
+          "https://openalex.org/W2964339842",
+          "https://openalex.org/W1975809100"
         ],
-        "research_question": "How are Japanese History and Culture and Global and Cross-Cultural Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and Global and Cross-Cultural Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are 3D Surveying and Cultural Heritage and 3D Shape Modeling and Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and 3D Shape Modeling and Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10173",
-            "name": "Computational Fluid Dynamics and Aerodynamics",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10553",
-            "name": "Combustion and flame dynamics",
-            "field": "Chemical Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1981401379"
-        ],
-        "research_question": "How are Computational Fluid Dynamics and Aerodynamics and Combustion and flame dynamics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Computational Fluid Dynamics and Aerodynamics and Combustion and flame dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12359",
-            "name": "Fern and Epiphyte Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10012",
-            "name": "Genetic diversity and population structure",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2320360751"
-        ],
-        "research_question": "How are Fern and Epiphyte Biology and Genetic diversity and population structure connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fern and Epiphyte Biology and Genetic diversity and population structure will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12359",
-            "name": "Fern and Epiphyte Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11468",
-            "name": "Genetic Mapping and Diversity in Plants and Animals",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2320360751"
-        ],
-        "research_question": "How are Fern and Epiphyte Biology and Genetic Mapping and Diversity in Plants and Animals connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fern and Epiphyte Biology and Genetic Mapping and Diversity in Plants and Animals will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12359",
-            "name": "Fern and Epiphyte Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11354",
-            "name": "Evolution and Paleontology Studies",
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
             "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13487",
+            "name": "Statistical and numerical algorithms",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2094646746"
+          "https://openalex.org/W1993267444"
         ],
-        "research_question": "How are Fern and Epiphyte Biology and Evolution and Paleontology Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fern and Epiphyte Biology and Evolution and Paleontology Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are 3D Surveying and Cultural Heritage and Statistical and numerical algorithms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Statistical and numerical algorithms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12507",
-            "name": "Utopian, Dystopian, and Speculative Fiction",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11164",
+            "name": "Remote Sensing and LiDAR Applications",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W3114284325"
+          "https://openalex.org/W1998943389"
         ],
-        "research_question": "How are Japanese History and Culture and Utopian, Dystopian, and Speculative Fiction connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and Utopian, Dystopian, and Speculative Fiction will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are 3D Surveying and Cultural Heritage and Remote Sensing and LiDAR Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Remote Sensing and LiDAR Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12448",
-            "name": "Paranormal Experiences and Beliefs",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10627",
+            "name": "Advanced Image and Video Retrieval Techniques",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W3114284325"
+          "https://openalex.org/W2129201358"
         ],
-        "research_question": "How are Japanese History and Culture and Paranormal Experiences and Beliefs connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and Paranormal Experiences and Beliefs will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are 3D Surveying and Cultural Heritage and Advanced Image and Video Retrieval Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Advanced Image and Video Retrieval Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13911",
-            "name": "Employment, Labor, and Gender Studies",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10481",
+            "name": "Computer Graphics and Visualization Techniques",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W4243005319"
+          "https://openalex.org/W1573748084"
         ],
-        "research_question": "How are Japanese History and Culture and Employment, Labor, and Gender Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and Employment, Labor, and Gender Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13231",
-            "name": "History, Culture, and Diplomacy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2159587069"
-        ],
-        "research_question": "How are Japanese History and Culture and History, Culture, and Diplomacy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and History, Culture, and Diplomacy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10893",
-            "name": "Chinese history and philosophy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2159587069"
-        ],
-        "research_question": "How are Japanese History and Culture and Chinese history and philosophy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and Chinese history and philosophy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13863",
-            "name": "Cultural History and Identity Formation",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W4242857954"
-        ],
-        "research_question": "How are Japanese History and Culture and Cultural History and Identity Formation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Japanese History and Culture and Cultural History and Identity Formation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are 3D Surveying and Cultural Heritage and Computer Graphics and Visualization Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between 3D Surveying and Cultural Heritage and Computer Graphics and Visualization Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4377,47 +4391,47 @@
       "reviewer"
     ],
     "candidate_leads_generated": 22,
-    "new_candidate_leads": 11,
+    "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-87acb8f9a6794364",
-      "key": "https://openalex.org/T10173|https://openalex.org/T12727",
+      "id": "lead-9ad363369c3c126c",
+      "key": "https://openalex.org/T11275|https://openalex.org/T11952",
       "topics": [
         {
-          "id": "https://openalex.org/T10173",
-          "name": "Computational Fluid Dynamics and Aerodynamics",
-          "field": "Engineering",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T11275",
+          "name": "Composting and Vermicomposting Techniques",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T12727",
-          "name": "Singular Perturbation, Asymptotics and Difference Schemes",
-          "field": "Mathematics",
+          "id": "https://openalex.org/T11952",
+          "name": "Landfill Environmental Impact Studies",
+          "field": "Environmental Science",
           "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Computational Fluid Dynamics and Aerodynamics and Singular Perturbation, Asymptotics and Difference Schemes associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Computational Fluid Dynamics and Aerodynamics and Singular Perturbation, Asymptotics and Difference Schemes; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Composting and Vermicomposting Techniques and Landfill Environmental Impact Studies associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Composting and Vermicomposting Techniques and Landfill Environmental Impact Studies; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W4245037559",
-          "https://openalex.org/W2112548197",
-          "https://openalex.org/W1555627060",
-          "https://openalex.org/W2039150507"
+          "https://openalex.org/W2283597504",
+          "https://openalex.org/W2155462962",
+          "https://openalex.org/W2117700505",
+          "https://openalex.org/W2055742252"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7107,
+      "priority_score": 0.7557,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
         "literature_signal": 0.529,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4453,32 +4467,250 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-87acb8f9a6794364",
-        "key": "https://openalex.org/T10173|https://openalex.org/T12727",
+        "id": "lead-9ad363369c3c126c",
+        "key": "https://openalex.org/T11275|https://openalex.org/T11952",
         "topics": [
           {
-            "id": "https://openalex.org/T10173",
-            "name": "Computational Fluid Dynamics and Aerodynamics",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11275",
+            "name": "Composting and Vermicomposting Techniques",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12727",
-            "name": "Singular Perturbation, Asymptotics and Difference Schemes",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T11952",
+            "name": "Landfill Environmental Impact Studies",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Computational Fluid Dynamics and Aerodynamics and Singular Perturbation, Asymptotics and Difference Schemes associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Computational Fluid Dynamics and Aerodynamics and Singular Perturbation, Asymptotics and Difference Schemes; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Composting and Vermicomposting Techniques and Landfill Environmental Impact Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Composting and Vermicomposting Techniques and Landfill Environmental Impact Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W4245037559",
-            "https://openalex.org/W2112548197",
-            "https://openalex.org/W1555627060",
-            "https://openalex.org/W2039150507"
+            "https://openalex.org/W2283597504",
+            "https://openalex.org/W2155462962",
+            "https://openalex.org/W2117700505",
+            "https://openalex.org/W2055742252"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-ab6ab8225c5437b9",
+        "key": "https://openalex.org/T13147|https://openalex.org/T13275",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13275",
+            "name": "Medical and Health Sciences Research",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Ethics and bioethics in healthcare and Medical and Health Sciences Research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Ethics and bioethics in healthcare and Medical and Health Sciences Research; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W3033410427",
+            "https://openalex.org/W4211095984",
+            "https://openalex.org/W3204842173",
+            "https://openalex.org/W2120229733"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-ff97a9fd99bb5d62",
+        "key": "https://openalex.org/T10297|https://openalex.org/T13147",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10297",
+            "name": "Philosophical Ethics and Theory",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Ethics and bioethics in healthcare and Philosophical Ethics and Theory associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Ethics and bioethics in healthcare and Philosophical Ethics and Theory; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W4245728026",
+            "https://openalex.org/W4211095984",
+            "https://openalex.org/W2604079880"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-eb82f25057bf4663",
+        "key": "https://openalex.org/T11211|https://openalex.org/T12983",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12983",
+            "name": "Satellite Image Processing and Photogrammetry",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are 3D Surveying and Cultural Heritage and Satellite Image Processing and Photogrammetry associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between 3D Surveying and Cultural Heritage and Satellite Image Processing and Photogrammetry; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W2027254180",
+            "https://openalex.org/W1993267444",
+            "https://openalex.org/W1998943389",
+            "https://openalex.org/W2019400639"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4526,29 +4758,245 @@
         }
       },
       {
-        "id": "lead-dc29a1b48e283544",
-        "key": "https://openalex.org/T11354|https://openalex.org/T12359",
+        "id": "lead-9f0ffecc82919845",
+        "key": "https://openalex.org/T10531|https://openalex.org/T11211",
         "topics": [
           {
-            "id": "https://openalex.org/T12359",
-            "name": "Fern and Epiphyte Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11354",
-            "name": "Evolution and Paleontology Studies",
-            "field": "Earth and Planetary Sciences",
+            "id": "https://openalex.org/T10531",
+            "name": "Advanced Vision and Imaging",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Fern and Epiphyte Biology and Evolution and Paleontology Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Fern and Epiphyte Biology and Evolution and Paleontology Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are 3D Surveying and Cultural Heritage and Advanced Vision and Imaging associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between 3D Surveying and Cultural Heritage and Advanced Vision and Imaging; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2964339842",
+            "https://openalex.org/W2129201358",
+            "https://openalex.org/W1573748084"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-adfa407cf88ff33b",
+        "key": "https://openalex.org/T11211|https://openalex.org/T13511",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13511",
+            "name": "Geodetic Measurements and Engineering Structures",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are 3D Surveying and Cultural Heritage and Geodetic Measurements and Engineering Structures associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between 3D Surveying and Cultural Heritage and Geodetic Measurements and Engineering Structures; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2027254180",
+            "https://openalex.org/W2019400639",
+            "https://openalex.org/W1975809100"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-a58ee7fcf50bec11",
+        "key": "https://openalex.org/T11537|https://openalex.org/T13147",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11537",
+            "name": "Ethics in medical practice",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Ethics and bioethics in healthcare and Ethics in medical practice associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Ethics and bioethics in healthcare and Ethics in medical practice; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2028770837",
+            "https://openalex.org/W3033410427",
+            "https://openalex.org/W2120229733"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-b806541f21acfb57",
+        "key": "https://openalex.org/T11164|https://openalex.org/T11211",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11211",
+            "name": "3D Surveying and Cultural Heritage",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11164",
+            "name": "Remote Sensing and LiDAR Applications",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are 3D Surveying and Cultural Heritage and Remote Sensing and LiDAR Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between 3D Surveying and Cultural Heritage and Remote Sensing and LiDAR Applications; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2094646746"
+            "https://openalex.org/W1998943389"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4594,432 +5042,11 @@
             "Human domain review and independent replication are required before strong claims."
           ]
         }
-      },
-      {
-        "id": "lead-7a51e4ad4ffd7fbd",
-        "key": "https://openalex.org/T11198|https://openalex.org/T14031",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14031",
-            "name": "Global and Cross-Cultural Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Japanese History and Culture and Global and Cross-Cultural Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Japanese History and Culture and Global and Cross-Cultural Management; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W3014562457",
-            "https://openalex.org/W2128823042"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-2b23d084af4fe96c",
-        "key": "https://openalex.org/T10012|https://openalex.org/T12359",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12359",
-            "name": "Fern and Epiphyte Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10012",
-            "name": "Genetic diversity and population structure",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Fern and Epiphyte Biology and Genetic diversity and population structure associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Fern and Epiphyte Biology and Genetic diversity and population structure; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2320360751"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-006c4d2e874f4440",
-        "key": "https://openalex.org/T10893|https://openalex.org/T11198",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10893",
-            "name": "Chinese history and philosophy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Japanese History and Culture and Chinese history and philosophy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Japanese History and Culture and Chinese history and philosophy; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2159587069"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-6b0ac18efc62528a",
-        "key": "https://openalex.org/T11198|https://openalex.org/T12448",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12448",
-            "name": "Paranormal Experiences and Beliefs",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Japanese History and Culture and Paranormal Experiences and Beliefs associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Japanese History and Culture and Paranormal Experiences and Beliefs; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W3114284325"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-dbcc6efa33166b23",
-        "key": "https://openalex.org/T11198|https://openalex.org/T12507",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12507",
-            "name": "Utopian, Dystopian, and Speculative Fiction",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Japanese History and Culture and Utopian, Dystopian, and Speculative Fiction associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Japanese History and Culture and Utopian, Dystopian, and Speculative Fiction; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W3114284325"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-6e80fd8348a656b2",
-        "key": "https://openalex.org/T11198|https://openalex.org/T13231",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11198",
-            "name": "Japanese History and Culture",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13231",
-            "name": "History, Culture, and Diplomacy",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Japanese History and Culture and History, Culture, and Diplomacy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Japanese History and Culture and History, Culture, and Diplomacy; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2159587069"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
       }
     ],
     "memory": {
-      "cycles_completed": 42,
-      "distinct_hypothesis_keys_seen": 493,
+      "cycles_completed": 43,
+      "distinct_hypothesis_keys_seen": 505,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -5052,7 +5079,7 @@
   },
   "literature_screenings": [
     {
-      "indexed_work_count": 47,
+      "indexed_work_count": 52,
       "results": [
         {
           "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
@@ -5151,7 +5178,7 @@
           "type": "report",
           "doi": "https://doi.org/10.1596/1813-9450-2840",
           "openalex_id": "https://openalex.org/W3124544936",
-          "cited_by_count": 170
+          "cited_by_count": 166
         }
       ],
       "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -5161,7 +5188,7 @@
       ]
     },
     {
-      "indexed_work_count": 439,
+      "indexed_work_count": 445,
       "results": [
         {
           "title": "Guinea: Background Appendices",
@@ -8408,43 +8435,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "world_bank_wdi",
-        "name": "World Bank World Development Indicators",
-        "domains": [
-          "economics",
-          "demography",
-          "public_health",
-          "environment",
-          "development"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "literacy",
-          "gross domestic product",
-          "mortality",
-          "unemployment",
-          "health expenditure",
-          "urbanization",
-          "country indicators"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.worldbank.org/v2/",
-        "auth_required": false,
-        "integration_status": "active",
-        "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
       {
         "id": "openalex",
         "name": "OpenAlex",
@@ -8497,29 +8497,31 @@
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
-        "id": "pubmed",
-        "name": "PubMed / NCBI E-utilities",
+        "id": "world_bank_wdi",
+        "name": "World Bank World Development Indicators",
         "domains": [
-          "biology",
-          "medicine",
+          "economics",
+          "demography",
           "public_health",
-          "neuroscience",
-          "psychology"
+          "environment",
+          "development"
         ],
-        "kind": "literature",
+        "kind": "quantitative_data",
         "keywords": [
-          "clinical",
-          "disease",
-          "health",
-          "medical",
-          "brain",
-          "mental health"
+          "life expectancy",
+          "literacy",
+          "gross domestic product",
+          "mortality",
+          "unemployment",
+          "health expenditure",
+          "urbanization",
+          "country indicators"
         ],
         "access": "public_api",
-        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "endpoint": "https://api.worldbank.org/v2/",
         "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
+        "integration_status": "active",
+        "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
         "id": "zenodo",
@@ -8562,17 +8564,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "health_spending",
-        "literacy"
+        "gdp_per_capita",
+        "urban_population"
       ],
-      "priority_score": 0.7337,
+      "priority_score": 0.966,
       "selected_labels": [
-        "Current health expenditure per capita (US$)",
-        "Adult literacy rate (%)"
+        "GDP per capita (constant 2015 US$)",
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.244567,
+      "selection_score": 0.2415,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8581,8 +8583,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 66,
-    "next_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 67,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
