@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261216T063616Z",
-  "started_at": "2026-12-16T06:35:59.242192+00:00",
-  "completed_at": "2026-12-16T06:36:16.947304+00:00",
+  "run_id": "20261216T180018Z",
+  "started_at": "2026-12-16T17:59:38.826875+00:00",
+  "completed_at": "2026-12-16T18:00:18.708124+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
+      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289972617,
-      "2022": 253869223,
-      "2021": 241918272,
-      "2020": 214913036,
-      "2019": 187067504,
-      "2018": 161072872,
-      "2017": 154179264,
-      "2016": 141205675,
+      "2023": 289973630,
+      "2022": 253870162,
+      "2021": 241919198,
+      "2020": 214913268,
+      "2019": 187067564,
+      "2018": 161073305,
+      "2017": 154179220,
+      "2016": 141205559,
       "2015": 114192630,
-      "2014": 106966116,
-      "2013": 91832443,
-      "2012": 83573851,
-      "2011": 71353395,
-      "2010": 65492639,
-      "2009": 56719872,
-      "2008": 49348623,
-      "2007": 45526507,
-      "2006": 40597721,
-      "2005": 38089926,
-      "2004": 34090799,
-      "2003": 30681406,
-      "2002": 28832539,
-      "2001": 26213561,
-      "2000": 25618727
+      "2014": 106920402,
+      "2013": 91832385,
+      "2012": 83573822,
+      "2011": 71353409,
+      "2010": 65492628,
+      "2009": 56719875,
+      "2008": 49348625,
+      "2007": 45526519,
+      "2006": 40597734,
+      "2005": 38090076,
+      "2004": 34090802,
+      "2003": 30681405,
+      "2002": 28832553,
+      "2001": 26213562,
+      "2000": 25618731
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -401,131 +401,131 @@
         "Infant mortality (per 1,000 live births)",
         "Adult literacy rate (%)"
       ],
-      "median_yearly_r": -0.8929,
-      "mean_absolute_yearly_r": 0.8801,
+      "median_yearly_r": -0.8939,
+      "mean_absolute_yearly_r": 0.8813,
       "direction_consistency": 1.0,
       "years_analysed": 24,
-      "total_country_year_observations": 1778,
+      "total_country_year_observations": 1848,
       "yearly_results": [
         {
           "year": 2000,
-          "r": -0.7844,
-          "n": 80
+          "r": -0.7863,
+          "n": 84
         },
         {
           "year": 2001,
-          "r": -0.8772,
-          "n": 65
+          "r": -0.8811,
+          "n": 70
         },
         {
           "year": 2002,
-          "r": -0.8778,
-          "n": 56
-        },
-        {
-          "year": 2003,
-          "r": -0.8955,
-          "n": 51
-        },
-        {
-          "year": 2004,
-          "r": -0.9127,
-          "n": 56
-        },
-        {
-          "year": 2005,
-          "r": -0.9142,
+          "r": -0.8739,
           "n": 58
         },
         {
+          "year": 2003,
+          "r": -0.902,
+          "n": 52
+        },
+        {
+          "year": 2004,
+          "r": -0.9092,
+          "n": 58
+        },
+        {
+          "year": 2005,
+          "r": -0.9102,
+          "n": 60
+        },
+        {
           "year": 2006,
-          "r": -0.8988,
-          "n": 65
+          "r": -0.8963,
+          "n": 68
         },
         {
           "year": 2007,
-          "r": -0.9068,
-          "n": 66
+          "r": -0.8916,
+          "n": 68
         },
         {
           "year": 2008,
           "r": -0.9135,
-          "n": 70
+          "n": 74
         },
         {
           "year": 2009,
-          "r": -0.8904,
-          "n": 67
+          "r": -0.905,
+          "n": 70
         },
         {
           "year": 2010,
-          "r": -0.916,
-          "n": 82
-        },
-        {
-          "year": 2011,
-          "r": -0.908,
-          "n": 88
-        },
-        {
-          "year": 2012,
-          "r": -0.8764,
-          "n": 80
-        },
-        {
-          "year": 2013,
-          "r": -0.8993,
-          "n": 69
-        },
-        {
-          "year": 2014,
-          "r": -0.902,
-          "n": 82
-        },
-        {
-          "year": 2015,
-          "r": -0.8959,
-          "n": 84
-        },
-        {
-          "year": 2016,
-          "r": -0.8237,
-          "n": 81
-        },
-        {
-          "year": 2017,
-          "r": -0.9066,
-          "n": 80
-        },
-        {
-          "year": 2018,
-          "r": -0.8391,
+          "r": -0.9001,
           "n": 87
         },
         {
+          "year": 2011,
+          "r": -0.9096,
+          "n": 92
+        },
+        {
+          "year": 2012,
+          "r": -0.8783,
+          "n": 83
+        },
+        {
+          "year": 2013,
+          "r": -0.9014,
+          "n": 73
+        },
+        {
+          "year": 2014,
+          "r": -0.8962,
+          "n": 84
+        },
+        {
+          "year": 2015,
+          "r": -0.8971,
+          "n": 86
+        },
+        {
+          "year": 2016,
+          "r": -0.8308,
+          "n": 87
+        },
+        {
+          "year": 2017,
+          "r": -0.908,
+          "n": 83
+        },
+        {
+          "year": 2018,
+          "r": -0.8494,
+          "n": 88
+        },
+        {
           "year": 2019,
-          "r": -0.8087,
+          "r": -0.8265,
           "n": 94
         },
         {
           "year": 2020,
-          "r": -0.8725,
-          "n": 82
+          "r": -0.8749,
+          "n": 80
         },
         {
           "year": 2021,
-          "r": -0.8734,
-          "n": 82
+          "r": -0.8812,
+          "n": 84
         },
         {
           "year": 2022,
-          "r": -0.8631,
-          "n": 83
+          "r": -0.8736,
+          "n": 88
         },
         {
           "year": 2023,
-          "r": -0.8656,
-          "n": 70
+          "r": -0.8545,
+          "n": 77
         }
       ],
       "interpretation": "Exploratory cross-country association within each year; not evidence of causation."
@@ -539,131 +539,131 @@
         "Life expectancy at birth (years)",
         "Adult literacy rate (%)"
       ],
-      "median_yearly_r": 0.8118,
-      "mean_absolute_yearly_r": 0.8176,
+      "median_yearly_r": 0.8032,
+      "mean_absolute_yearly_r": 0.8104,
       "direction_consistency": 1.0,
       "years_analysed": 24,
-      "total_country_year_observations": 1788,
+      "total_country_year_observations": 1862,
       "yearly_results": [
         {
           "year": 2000,
-          "r": 0.7557,
-          "n": 81
+          "r": 0.7417,
+          "n": 85
         },
         {
           "year": 2001,
-          "r": 0.802,
-          "n": 66
+          "r": 0.7947,
+          "n": 71
         },
         {
           "year": 2002,
-          "r": 0.8087,
-          "n": 56
-        },
-        {
-          "year": 2003,
-          "r": 0.8367,
-          "n": 51
-        },
-        {
-          "year": 2004,
-          "r": 0.8845,
-          "n": 56
-        },
-        {
-          "year": 2005,
-          "r": 0.8719,
+          "r": 0.7899,
           "n": 58
         },
         {
+          "year": 2003,
+          "r": 0.8297,
+          "n": 52
+        },
+        {
+          "year": 2004,
+          "r": 0.8726,
+          "n": 58
+        },
+        {
+          "year": 2005,
+          "r": 0.8633,
+          "n": 60
+        },
+        {
           "year": 2006,
-          "r": 0.8149,
-          "n": 66
-        },
-        {
-          "year": 2007,
-          "r": 0.8402,
-          "n": 67
-        },
-        {
-          "year": 2008,
-          "r": 0.8533,
-          "n": 70
-        },
-        {
-          "year": 2009,
-          "r": 0.7973,
-          "n": 67
-        },
-        {
-          "year": 2010,
-          "r": 0.823,
-          "n": 84
-        },
-        {
-          "year": 2011,
-          "r": 0.7913,
-          "n": 89
-        },
-        {
-          "year": 2012,
-          "r": 0.7929,
-          "n": 80
-        },
-        {
-          "year": 2013,
-          "r": 0.8564,
+          "r": 0.8081,
           "n": 69
         },
         {
-          "year": 2014,
-          "r": 0.8444,
-          "n": 82
+          "year": 2007,
+          "r": 0.7629,
+          "n": 69
         },
         {
-          "year": 2015,
-          "r": 0.8334,
+          "year": 2008,
+          "r": 0.8482,
+          "n": 74
+        },
+        {
+          "year": 2009,
+          "r": 0.8099,
+          "n": 70
+        },
+        {
+          "year": 2010,
+          "r": 0.8034,
+          "n": 89
+        },
+        {
+          "year": 2011,
+          "r": 0.7928,
+          "n": 93
+        },
+        {
+          "year": 2012,
+          "r": 0.7911,
+          "n": 83
+        },
+        {
+          "year": 2013,
+          "r": 0.8559,
+          "n": 73
+        },
+        {
+          "year": 2014,
+          "r": 0.8323,
           "n": 84
         },
         {
+          "year": 2015,
+          "r": 0.828,
+          "n": 86
+        },
+        {
           "year": 2016,
-          "r": 0.7744,
-          "n": 82
+          "r": 0.7707,
+          "n": 89
         },
         {
           "year": 2017,
-          "r": 0.8896,
-          "n": 82
+          "r": 0.8892,
+          "n": 85
         },
         {
           "year": 2018,
-          "r": 0.7835,
-          "n": 87
+          "r": 0.789,
+          "n": 88
         },
         {
           "year": 2019,
-          "r": 0.7654,
+          "r": 0.7837,
           "n": 94
         },
         {
           "year": 2020,
-          "r": 0.7893,
-          "n": 82
+          "r": 0.7815,
+          "n": 80
         },
         {
           "year": 2021,
-          "r": 0.7858,
-          "n": 82
+          "r": 0.803,
+          "n": 87
         },
         {
           "year": 2022,
-          "r": 0.8238,
-          "n": 83
+          "r": 0.8254,
+          "n": 88
         },
         {
           "year": 2023,
-          "r": 0.804,
-          "n": 70
+          "r": 0.7815,
+          "n": 77
         }
       ],
       "interpretation": "Exploratory cross-country association within each year; not evidence of causation."
@@ -677,131 +677,131 @@
         "Adult literacy rate (%)",
         "Urban population (% of total)"
       ],
-      "median_yearly_r": 0.6668,
-      "mean_absolute_yearly_r": 0.6609,
+      "median_yearly_r": 0.673,
+      "mean_absolute_yearly_r": 0.6644,
       "direction_consistency": 1.0,
       "years_analysed": 24,
-      "total_country_year_observations": 1788,
+      "total_country_year_observations": 1862,
       "yearly_results": [
         {
           "year": 2000,
-          "r": 0.4707,
-          "n": 81
+          "r": 0.4653,
+          "n": 85
         },
         {
           "year": 2001,
-          "r": 0.6834,
-          "n": 66
+          "r": 0.6855,
+          "n": 71
         },
         {
           "year": 2002,
-          "r": 0.6808,
-          "n": 56
-        },
-        {
-          "year": 2003,
-          "r": 0.6818,
-          "n": 51
-        },
-        {
-          "year": 2004,
-          "r": 0.7251,
-          "n": 56
-        },
-        {
-          "year": 2005,
-          "r": 0.7712,
+          "r": 0.6721,
           "n": 58
         },
         {
+          "year": 2003,
+          "r": 0.7275,
+          "n": 52
+        },
+        {
+          "year": 2004,
+          "r": 0.726,
+          "n": 58
+        },
+        {
+          "year": 2005,
+          "r": 0.7713,
+          "n": 60
+        },
+        {
           "year": 2006,
-          "r": 0.6507,
-          "n": 66
-        },
-        {
-          "year": 2007,
-          "r": 0.7562,
-          "n": 67
-        },
-        {
-          "year": 2008,
-          "r": 0.6989,
-          "n": 70
-        },
-        {
-          "year": 2009,
-          "r": 0.6389,
-          "n": 67
-        },
-        {
-          "year": 2010,
-          "r": 0.6752,
-          "n": 84
-        },
-        {
-          "year": 2011,
-          "r": 0.6672,
-          "n": 89
-        },
-        {
-          "year": 2012,
-          "r": 0.7775,
-          "n": 80
-        },
-        {
-          "year": 2013,
-          "r": 0.7098,
+          "r": 0.6494,
           "n": 69
         },
         {
-          "year": 2014,
-          "r": 0.6258,
-          "n": 82
+          "year": 2007,
+          "r": 0.7713,
+          "n": 69
         },
         {
-          "year": 2015,
-          "r": 0.6527,
+          "year": 2008,
+          "r": 0.6975,
+          "n": 74
+        },
+        {
+          "year": 2009,
+          "r": 0.6964,
+          "n": 70
+        },
+        {
+          "year": 2010,
+          "r": 0.6385,
+          "n": 89
+        },
+        {
+          "year": 2011,
+          "r": 0.6654,
+          "n": 93
+        },
+        {
+          "year": 2012,
+          "r": 0.7751,
+          "n": 83
+        },
+        {
+          "year": 2013,
+          "r": 0.7078,
+          "n": 73
+        },
+        {
+          "year": 2014,
+          "r": 0.6272,
           "n": 84
         },
         {
+          "year": 2015,
+          "r": 0.6577,
+          "n": 86
+        },
+        {
           "year": 2016,
-          "r": 0.5578,
-          "n": 82
+          "r": 0.5423,
+          "n": 89
         },
         {
           "year": 2017,
-          "r": 0.6412,
-          "n": 82
+          "r": 0.6885,
+          "n": 85
         },
         {
           "year": 2018,
-          "r": 0.6665,
-          "n": 87
+          "r": 0.6871,
+          "n": 88
         },
         {
           "year": 2019,
-          "r": 0.5524,
+          "r": 0.5637,
           "n": 94
         },
         {
           "year": 2020,
-          "r": 0.6902,
-          "n": 82
+          "r": 0.6453,
+          "n": 80
         },
         {
           "year": 2021,
-          "r": 0.6573,
-          "n": 82
+          "r": 0.611,
+          "n": 87
         },
         {
           "year": 2022,
-          "r": 0.6623,
-          "n": 83
+          "r": 0.6739,
+          "n": 88
         },
         {
           "year": 2023,
-          "r": 0.5683,
-          "n": 70
+          "r": 0.5989,
+          "n": 77
         }
       ],
       "interpretation": "Exploratory cross-country association within each year; not evidence of causation."
@@ -938,7 +938,7 @@
         },
         {
           "year": 2023,
-          "r": 0.596,
+          "r": 0.5959,
           "n": 265
         }
       ],
@@ -1352,7 +1352,7 @@
         },
         {
           "year": 2023,
-          "r": 0.618,
+          "r": 0.6181,
           "n": 239
         }
       ],
@@ -1598,7 +1598,7 @@
         },
         {
           "year": 2017,
-          "r": 0.4767,
+          "r": 0.4766,
           "n": 240
         },
         {
@@ -2057,131 +2057,131 @@
         "GDP per capita (constant 2015 US$)",
         "Adult literacy rate (%)"
       ],
-      "median_yearly_r": 0.4416,
-      "mean_absolute_yearly_r": 0.4425,
+      "median_yearly_r": 0.4536,
+      "mean_absolute_yearly_r": 0.4488,
       "direction_consistency": 1.0,
       "years_analysed": 24,
-      "total_country_year_observations": 1787,
+      "total_country_year_observations": 1861,
       "yearly_results": [
         {
           "year": 2000,
-          "r": 0.4174,
-          "n": 81
+          "r": 0.4292,
+          "n": 85
         },
         {
           "year": 2001,
-          "r": 0.4517,
-          "n": 66
+          "r": 0.477,
+          "n": 71
         },
         {
           "year": 2002,
-          "r": 0.6016,
-          "n": 56
-        },
-        {
-          "year": 2003,
-          "r": 0.3952,
-          "n": 51
-        },
-        {
-          "year": 2004,
-          "r": 0.4129,
-          "n": 56
-        },
-        {
-          "year": 2005,
-          "r": 0.4603,
+          "r": 0.6141,
           "n": 58
         },
         {
+          "year": 2003,
+          "r": 0.4157,
+          "n": 52
+        },
+        {
+          "year": 2004,
+          "r": 0.4171,
+          "n": 58
+        },
+        {
+          "year": 2005,
+          "r": 0.4647,
+          "n": 60
+        },
+        {
           "year": 2006,
-          "r": 0.4543,
-          "n": 66
+          "r": 0.461,
+          "n": 69
         },
         {
           "year": 2007,
-          "r": 0.3848,
-          "n": 67
+          "r": 0.3985,
+          "n": 69
         },
         {
           "year": 2008,
-          "r": 0.4411,
-          "n": 69
+          "r": 0.4531,
+          "n": 73
         },
         {
           "year": 2009,
-          "r": 0.3858,
-          "n": 67
+          "r": 0.4101,
+          "n": 70
         },
         {
           "year": 2010,
-          "r": 0.4138,
-          "n": 84
-        },
-        {
-          "year": 2011,
-          "r": 0.3729,
+          "r": 0.4011,
           "n": 89
         },
         {
+          "year": 2011,
+          "r": 0.381,
+          "n": 93
+        },
+        {
           "year": 2012,
-          "r": 0.4025,
-          "n": 80
+          "r": 0.4092,
+          "n": 83
         },
         {
           "year": 2013,
-          "r": 0.4445,
-          "n": 69
+          "r": 0.454,
+          "n": 73
         },
         {
           "year": 2014,
-          "r": 0.4018,
-          "n": 82
-        },
-        {
-          "year": 2015,
-          "r": 0.4929,
+          "r": 0.4065,
           "n": 84
         },
         {
+          "year": 2015,
+          "r": 0.4978,
+          "n": 86
+        },
+        {
           "year": 2016,
-          "r": 0.3851,
-          "n": 82
+          "r": 0.3921,
+          "n": 89
         },
         {
           "year": 2017,
-          "r": 0.4602,
-          "n": 82
+          "r": 0.4756,
+          "n": 85
         },
         {
           "year": 2018,
-          "r": 0.4422,
-          "n": 87
+          "r": 0.4631,
+          "n": 88
         },
         {
           "year": 2019,
-          "r": 0.4164,
+          "r": 0.4346,
           "n": 94
         },
         {
           "year": 2020,
-          "r": 0.4718,
-          "n": 82
+          "r": 0.458,
+          "n": 80
         },
         {
           "year": 2021,
-          "r": 0.4577,
-          "n": 82
+          "r": 0.4813,
+          "n": 87
         },
         {
           "year": 2022,
-          "r": 0.484,
-          "n": 83
+          "r": 0.4814,
+          "n": 88
         },
         {
           "year": 2023,
-          "r": 0.5683,
-          "n": 70
+          "r": 0.4961,
+          "n": 77
         }
       ],
       "interpretation": "Exploratory cross-country association within each year; not evidence of causation."
@@ -2195,131 +2195,131 @@
         "Current health expenditure per capita (US$)",
         "Adult literacy rate (%)"
       ],
-      "median_yearly_r": 0.3937,
-      "mean_absolute_yearly_r": 0.4223,
+      "median_yearly_r": 0.4106,
+      "mean_absolute_yearly_r": 0.4341,
       "direction_consistency": 1.0,
       "years_analysed": 24,
-      "total_country_year_observations": 1761,
+      "total_country_year_observations": 1831,
       "yearly_results": [
         {
           "year": 2000,
-          "r": 0.4113,
-          "n": 79
-        },
-        {
-          "year": 2001,
-          "r": 0.4728,
-          "n": 63
-        },
-        {
-          "year": 2002,
-          "r": 0.5043,
-          "n": 56
-        },
-        {
-          "year": 2003,
-          "r": 0.3019,
-          "n": 50
-        },
-        {
-          "year": 2004,
-          "r": 0.3528,
-          "n": 56
-        },
-        {
-          "year": 2005,
-          "r": 0.3776,
-          "n": 57
-        },
-        {
-          "year": 2006,
-          "r": 0.3449,
-          "n": 64
-        },
-        {
-          "year": 2007,
-          "r": 0.3372,
-          "n": 65
-        },
-        {
-          "year": 2008,
-          "r": 0.3812,
-          "n": 67
-        },
-        {
-          "year": 2009,
-          "r": 0.4062,
-          "n": 66
-        },
-        {
-          "year": 2010,
-          "r": 0.4836,
-          "n": 81
-        },
-        {
-          "year": 2011,
-          "r": 0.5051,
-          "n": 87
-        },
-        {
-          "year": 2012,
-          "r": 0.5481,
-          "n": 79
-        },
-        {
-          "year": 2013,
-          "r": 0.5737,
-          "n": 69
-        },
-        {
-          "year": 2014,
-          "r": 0.4987,
-          "n": 82
-        },
-        {
-          "year": 2015,
-          "r": 0.5198,
+          "r": 0.4275,
           "n": 83
         },
         {
+          "year": 2001,
+          "r": 0.5009,
+          "n": 68
+        },
+        {
+          "year": 2002,
+          "r": 0.5133,
+          "n": 58
+        },
+        {
+          "year": 2003,
+          "r": 0.3207,
+          "n": 51
+        },
+        {
+          "year": 2004,
+          "r": 0.3604,
+          "n": 58
+        },
+        {
+          "year": 2005,
+          "r": 0.385,
+          "n": 59
+        },
+        {
+          "year": 2006,
+          "r": 0.3486,
+          "n": 67
+        },
+        {
+          "year": 2007,
+          "r": 0.3538,
+          "n": 67
+        },
+        {
+          "year": 2008,
+          "r": 0.3937,
+          "n": 71
+        },
+        {
+          "year": 2009,
+          "r": 0.4306,
+          "n": 69
+        },
+        {
+          "year": 2010,
+          "r": 0.4708,
+          "n": 86
+        },
+        {
+          "year": 2011,
+          "r": 0.5194,
+          "n": 91
+        },
+        {
+          "year": 2012,
+          "r": 0.5566,
+          "n": 82
+        },
+        {
+          "year": 2013,
+          "r": 0.5885,
+          "n": 73
+        },
+        {
+          "year": 2014,
+          "r": 0.5092,
+          "n": 84
+        },
+        {
+          "year": 2015,
+          "r": 0.5248,
+          "n": 85
+        },
+        {
           "year": 2016,
-          "r": 0.4776,
-          "n": 80
+          "r": 0.4976,
+          "n": 86
         },
         {
           "year": 2017,
-          "r": 0.3664,
-          "n": 79
+          "r": 0.3897,
+          "n": 82
         },
         {
           "year": 2018,
-          "r": 0.3307,
-          "n": 87
+          "r": 0.3449,
+          "n": 88
         },
         {
           "year": 2019,
-          "r": 0.3171,
+          "r": 0.3213,
           "n": 94
         },
         {
           "year": 2020,
-          "r": 0.3556,
-          "n": 82
+          "r": 0.3371,
+          "n": 80
         },
         {
           "year": 2021,
-          "r": 0.3533,
-          "n": 82
+          "r": 0.3669,
+          "n": 84
         },
         {
           "year": 2022,
-          "r": 0.3409,
-          "n": 83
+          "r": 0.3562,
+          "n": 88
         },
         {
           "year": 2023,
-          "r": 0.5735,
-          "n": 70
+          "r": 0.6011,
+          "n": 77
         }
       ],
       "interpretation": "Exploratory cross-country association within each year; not evidence of causation."
@@ -2333,131 +2333,131 @@
         "Adult literacy rate (%)",
         "Unemployment (% of labor force)"
       ],
-      "median_yearly_r": 0.2922,
-      "mean_absolute_yearly_r": 0.2687,
+      "median_yearly_r": 0.2656,
+      "mean_absolute_yearly_r": 0.256,
       "direction_consistency": 1.0,
       "years_analysed": 24,
-      "total_country_year_observations": 1769,
+      "total_country_year_observations": 1842,
       "yearly_results": [
         {
           "year": 2000,
-          "r": 0.1958,
-          "n": 80
+          "r": 0.1918,
+          "n": 84
         },
         {
           "year": 2001,
-          "r": 0.4499,
-          "n": 65
-        },
-        {
-          "year": 2002,
-          "r": 0.3333,
-          "n": 55
-        },
-        {
-          "year": 2003,
-          "r": 0.435,
-          "n": 51
-        },
-        {
-          "year": 2004,
-          "r": 0.4174,
-          "n": 56
-        },
-        {
-          "year": 2005,
-          "r": 0.3193,
-          "n": 58
-        },
-        {
-          "year": 2006,
-          "r": 0.3235,
-          "n": 66
-        },
-        {
-          "year": 2007,
-          "r": 0.289,
-          "n": 66
-        },
-        {
-          "year": 2008,
-          "r": 0.0082,
+          "r": 0.4312,
           "n": 70
         },
         {
-          "year": 2009,
-          "r": 0.3242,
-          "n": 67
+          "year": 2002,
+          "r": 0.3207,
+          "n": 57
         },
         {
-          "year": 2010,
-          "r": 0.2953,
-          "n": 82
+          "year": 2003,
+          "r": 0.4556,
+          "n": 52
         },
         {
-          "year": 2011,
-          "r": 0.3666,
-          "n": 88
+          "year": 2004,
+          "r": 0.4114,
+          "n": 58
         },
         {
-          "year": 2012,
-          "r": 0.2289,
-          "n": 80
+          "year": 2005,
+          "r": 0.3117,
+          "n": 60
         },
         {
-          "year": 2013,
-          "r": 0.2281,
+          "year": 2006,
+          "r": 0.3211,
+          "n": 69
+        },
+        {
+          "year": 2007,
+          "r": 0.2845,
           "n": 68
         },
         {
-          "year": 2014,
-          "r": 0.2493,
-          "n": 82
+          "year": 2008,
+          "r": 0.0398,
+          "n": 74
         },
         {
-          "year": 2015,
-          "r": 0.1494,
-          "n": 83
+          "year": 2009,
+          "r": 0.3631,
+          "n": 70
         },
         {
-          "year": 2016,
-          "r": 0.3194,
-          "n": 82
-        },
-        {
-          "year": 2017,
-          "r": 0.3072,
-          "n": 81
-        },
-        {
-          "year": 2018,
-          "r": 0.303,
+          "year": 2010,
+          "r": 0.2957,
           "n": 86
         },
         {
+          "year": 2011,
+          "r": 0.377,
+          "n": 92
+        },
+        {
+          "year": 2012,
+          "r": 0.2244,
+          "n": 83
+        },
+        {
+          "year": 2013,
+          "r": 0.2327,
+          "n": 72
+        },
+        {
+          "year": 2014,
+          "r": 0.243,
+          "n": 84
+        },
+        {
+          "year": 2015,
+          "r": 0.1448,
+          "n": 85
+        },
+        {
+          "year": 2016,
+          "r": 0.2749,
+          "n": 89
+        },
+        {
+          "year": 2017,
+          "r": 0.2564,
+          "n": 84
+        },
+        {
+          "year": 2018,
+          "r": 0.2898,
+          "n": 87
+        },
+        {
           "year": 2019,
-          "r": 0.2382,
-          "n": 93
+          "r": 0.23,
+          "n": 92
         },
         {
           "year": 2020,
-          "r": 0.13,
-          "n": 80
+          "r": 0.0963,
+          "n": 79
         },
         {
           "year": 2021,
-          "r": 0.2463,
-          "n": 80
+          "r": 0.1474,
+          "n": 85
         },
         {
           "year": 2022,
-          "r": 0.1378,
-          "n": 81
+          "r": 0.1008,
+          "n": 86
         },
         {
           "year": 2023,
-          "r": 0.1548,
-          "n": 69
+          "r": 0.101,
+          "n": 76
         }
       ],
       "interpretation": "Exploratory cross-country association within each year; not evidence of causation."
@@ -2479,7 +2479,7 @@
       "yearly_results": [
         {
           "year": 2000,
-          "r": 0.1763,
+          "r": 0.1762,
           "n": 235
         },
         {
@@ -2564,7 +2564,7 @@
         },
         {
           "year": 2017,
-          "r": 0.1048,
+          "r": 0.1049,
           "n": 235
         },
         {
@@ -3410,19 +3410,19 @@
         "Adult literacy rate (%)"
       ],
       "research_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
-      "priority_score": 0.9549,
+      "priority_score": 0.9571,
       "priority_components": {
         "direction_consistency": 1.0,
         "robustness_agreement": 1.0,
-        "method_stability": 0.9783,
+        "method_stability": 0.9776,
         "temporal_coverage": 1.0,
-        "data_coverage": 0.5927,
+        "data_coverage": 0.616,
         "warning_penalty_applied": false
       },
       "evidence": {
-        "median_yearly_r": -0.8929,
+        "median_yearly_r": -0.8939,
         "years_analysed": 24,
-        "country_year_observations": 1778,
+        "country_year_observations": 1848,
         "sensitivity_warnings": []
       },
       "literature_context": {
@@ -3492,19 +3492,19 @@
         "Adult literacy rate (%)"
       ],
       "research_question": "Does the association between Life expectancy at birth (years) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
-      "priority_score": 0.9542,
+      "priority_score": 0.9568,
       "priority_components": {
         "direction_consistency": 1.0,
         "robustness_agreement": 1.0,
-        "method_stability": 0.973,
+        "method_stability": 0.9735,
         "temporal_coverage": 1.0,
-        "data_coverage": 0.596,
+        "data_coverage": 0.6207,
         "warning_penalty_applied": false
       },
       "evidence": {
-        "median_yearly_r": 0.8118,
+        "median_yearly_r": 0.8032,
         "years_analysed": 24,
-        "country_year_observations": 1788,
+        "country_year_observations": 1862,
         "sensitivity_warnings": []
       },
       "literature_context": {
@@ -3574,23 +3574,23 @@
         "Urban population (% of total)"
       ],
       "research_question": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
-      "priority_score": 0.9535,
+      "priority_score": 0.9567,
       "priority_components": {
         "direction_consistency": 1.0,
         "robustness_agreement": 1.0,
-        "method_stability": 0.9696,
+        "method_stability": 0.9732,
         "temporal_coverage": 1.0,
-        "data_coverage": 0.596,
+        "data_coverage": 0.6207,
         "warning_penalty_applied": false
       },
       "evidence": {
-        "median_yearly_r": 0.6668,
+        "median_yearly_r": 0.673,
         "years_analysed": 24,
-        "country_year_observations": 1788,
+        "country_year_observations": 1862,
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": 104,
+        "indexed_work_count": 105,
         "status": "substantial_indexed_literature",
         "results": [
           {
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 68,
+    "new_topics_in_sample": 69,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10795",
-        "name": "Healthcare professionals’ stress and burnout",
-        "description": "This cluster of papers explores the prevalence, causes, and consequences of burnout among healthcare professionals and students, with a focus on physicians. It also delves into the impact of burnout on work-life balance, patient care, job satisfaction, mental health, and interventions to address burnout.",
-        "works_count": 57801,
-        "field": "Health Professions",
-        "subfield": "General Health Professions",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11465",
-        "name": "Drug-Induced Hepatotoxicity and Protection",
-        "description": "This cluster of papers focuses on the mechanisms, risk factors, biomarkers, and management of drug-induced hepatotoxicity, with a specific emphasis on acetaminophen-induced liver injury. It covers topics such as oxidative stress, mitochondrial dysfunction, HLA genotype associations, idiosyncratic reactions, and the role of liver transplantation in severe cases.",
-        "works_count": 89488,
-        "field": "Pharmacology, Toxicology and Pharmaceutics",
-        "subfield": "Pharmacology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10164",
-        "name": "Quality and Supply Management",
-        "description": "This cluster of papers focuses on developing evidence-informed knowledge in the field of supply chain management. It covers topics such as lean manufacturing, performance measurement, collaborative relationships, total quality management, agile supply chains, information sharing, supplier development, integration strategies, and continuous improvement.",
-        "works_count": 143746,
-        "field": "Engineering",
-        "subfield": "Industrial and Manufacturing Engineering",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10446",
-        "name": "Income, Poverty, and Inequality",
-        "description": "This cluster of papers explores the complex relationship between income inequality, poverty dynamics, and human development. It delves into various measurement approaches, including the capability approach, and examines the impact of economic growth, globalization, and social justice on wealth distribution. Additionally, it addresses multidimensional poverty and gender inequality.",
-        "works_count": 175390,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10727",
-        "name": "Ultrasound Imaging and Elastography",
-        "description": "This cluster of papers focuses on the advancements in ultrasound elastography techniques for imaging tissue elasticity, including shear wave imaging and acoustic radiation force impulse imaging. The clinical applications of these techniques, particularly in breast lesion diagnosis and muscle stiffness measurement, are extensively explored. Additionally, the cluster covers the use of magnetic resonance elastography for non-invasive mapping of tissue elasticity.",
-        "works_count": 50540,
+        "id": "https://openalex.org/T10157",
+        "name": "Sports Performance and Training",
+        "description": "This cluster of papers covers a wide range of topics in sports science, including training load monitoring, performance analysis, resistance training, physiological demands of soccer, muscle adaptations, high-intensity interval training, neuromuscular fatigue, metabolic responses, and athlete monitoring.",
+        "works_count": 251401,
         "field": "Medicine",
-        "subfield": "Radiology, Nuclear Medicine and Imaging",
+        "subfield": "Orthopedics and Sports Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11426",
-        "name": "Genetically Modified Organisms Research",
-        "description": "This cluster of papers explores the impact of genetically modified crops in agriculture, covering topics such as food safety, environmental risk assessment, consumer attitudes, pollen-mediated gene flow, and the adoption of biotechnology in developing countries. It also delves into the economic, health, and societal implications of transgenic plants and examines public perceptions of genetically modified foods.",
-        "works_count": 75057,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "id": "https://openalex.org/T11324",
+        "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+        "description": "This cluster of papers focuses on the application of Raman spectroscopy, infrared spectroscopy, and related techniques in biomedical research. The papers cover a wide range of topics including protein analysis, tissue diagnosis, glucose monitoring, cancer detection, and chemical imaging for biomedical purposes.",
+        "works_count": 72258,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Biophysics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T12577",
-        "name": "Geography and Environmental Studies",
-        "description": "This cluster of papers focuses on the management and conservation of water resources, including topics such as hydrographic basins, environmental conservation, geospatial analysis, climatology, land use planning, erosion control, geoinformatics, sustainable development, remote sensing, and biodiversity preservation.",
-        "works_count": 86720,
-        "field": "Environmental Science",
-        "subfield": "Water Science and Technology",
+        "id": "https://openalex.org/T10346",
+        "name": "Magnetic confinement fusion research",
+        "description": "This cluster of papers covers a wide range of topics in plasma physics and fusion research, including turbulence, transport, MHD stability, edge localized modes, zonal flows, confinement, neoclassical tearing modes, energetic particles, and diagnostics. The research spans from theoretical modeling to experimental observations in various fusion devices.",
+        "works_count": 179877,
+        "field": "Physics and Astronomy",
+        "subfield": "Nuclear and High Energy Physics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12886",
-        "name": "Historical and Cultural Studies of Poland",
-        "description": "This cluster of papers covers a wide range of topics related to the cultural and social history of Poland and Eastern Europe, including the role of the Polish nobility, religious symbolism in art and architecture, urban and rural development, diplomatic relations, and intellectual movements. It provides insights into the historical linguistics, artistic patronage, traditional architecture, and the rural landscape of the region.",
-        "works_count": 165759,
+        "id": "https://openalex.org/T12324",
+        "name": "History of Medicine Studies",
+        "description": "This cluster of papers covers the history of medicine, including ancient medical practices, Islamic medicine, anatomy, Persian medicine, the contributions of historical figures like Galen and Avicenna, neuroscience, surgery, and traditional medicine.",
+        "works_count": 165618,
         "field": "Arts and Humanities",
         "subfield": "History",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10629",
-        "name": "Health Policy Implementation Science",
-        "description": "This cluster of papers focuses on the advancement of evidence-based practice implementation in healthcare, with a particular emphasis on implementation science, qualitative research methods, healthcare interventions, behavior change, complex interventions, mixed methods research, fidelity of implementation, knowledge translation, and evidence-based practice. The papers cover a wide range of topics related to improving the quality and effectiveness of healthcare delivery through the rigorous study and application of implementation strategies.",
-        "works_count": 50023,
-        "field": "Health Professions",
-        "subfield": "General Health Professions",
+        "id": "https://openalex.org/T10459",
+        "name": "Sexual function and dysfunction studies",
+        "description": "This cluster of papers focuses on the epidemiology, risk factors, and management of sexual dysfunction, including erectile dysfunction, female sexual function, hypoactive sexual desire disorder, and the association with cardiovascular disease. It also explores the impact of menopause, psychological interventions, and endothelial function on sexual health. The Global Study of Sexual Attitudes and Behaviors is a prominent research focus.",
+        "works_count": 117304,
+        "field": "Medicine",
+        "subfield": "Psychiatry and Mental health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10937",
-        "name": "Telomeres, Telomerase, and Senescence",
-        "description": "This cluster of papers explores the mechanisms and implications of cellular senescence, with a focus on telomere dynamics, tumor suppression, inflammation, DNA damage response, and the potential therapeutic role of senolytics in aging-related diseases.",
-        "works_count": 48788,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Cell Biology",
+        "id": "https://openalex.org/T11872",
+        "name": "Barrier Structure and Function Studies",
+        "description": "This cluster of papers focuses on the structure, function, and dysfunction of the blood-brain barrier, as well as the interactions between astrocytes, endothelial cells, and pericytes in the neurovascular unit. It covers topics such as tight junctions, CNS drug delivery, neurological diseases, and the role of various cell types in maintaining vascular homeostasis.",
+        "works_count": 46203,
+        "field": "Neuroscience",
+        "subfield": "Neurology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10410",
-        "name": "COVID-19 epidemiological studies",
-        "description": "This cluster of papers focuses on mathematical modeling, analysis, and forecasting of the transmission dynamics, public health interventions, and epidemiological characteristics of the COVID-19 pandemic. It includes studies on the impact of various factors such as temperature, humidity, social distancing, and travel restrictions on the spread of the virus.",
-        "works_count": 79666,
-        "field": "Mathematics",
-        "subfield": "Modeling and Simulation",
+        "id": "https://openalex.org/T11434",
+        "name": "Electrochemical Analysis and Applications",
+        "description": "This cluster of papers focuses on the electrochemical detection of heavy metal ions using various techniques such as anodic stripping voltammetry, bismuth-coated electrodes, and graphene-based sensors. It also explores the use of scanning electrochemical microscopy for nanoscale imaging and the development of sensors for sensitive detection of heavy metal ions in water.",
+        "works_count": 105484,
+        "field": "Chemistry",
+        "subfield": "Electrochemistry",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13316",
-        "name": "Crafts, Textile, and Design",
-        "description": "This cluster of papers explores the intersection of craft, activism, and well-being, with a focus on topics such as craftivism, feminism, sustainability, and the preservation of cultural heritage. It delves into the role of handcrafts in promoting social change, individual empowerment, and community engagement, while also examining the therapeutic and creative aspects of activities like knitting and textile art. Additionally, it addresses the evolving significance of DIY culture and its impact on contemporary feminist movements.",
-        "works_count": 164601,
+        "id": "https://openalex.org/T10547",
+        "name": "Education, Achievement, and Giftedness",
+        "description": "This cluster of papers explores the psychology of achievement motivation and learning, focusing on topics such as self-efficacy, goal orientation, academic emotions, gender differences, interest development, math anxiety, teacher expectations, student engagement, and motivational interventions in educational contexts.",
+        "works_count": 163654,
+        "field": "Psychology",
+        "subfield": "Developmental and Educational Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11635",
+        "name": "Poisoning and overdose treatments",
+        "description": "This cluster of papers focuses on the management of poisoning and toxic exposures, including surveillance systems for toxic exposures, treatment guidelines for specific poisonings such as methanol and ethylene glycol, pharmacological considerations for substances like bupropion, and the use of interventions like activated charcoal and extracorporeal treatments. It also covers the epidemiology, clinical features, and prognostic signs of various poisonings.",
+        "works_count": 105935,
+        "field": "Medicine",
+        "subfield": "Emergency Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11075",
+        "name": "Insect Resistance and Genetics",
+        "description": "This cluster of papers explores the molecular mechanisms and evolutionary ecology of insect resistance to synthetic and natural xenobiotics, with a focus on Bacillus thuringiensis toxins, RNA interference, P450 enzymes, and the environmental impact of transgenic crops. It covers topics such as mode of action, plant-insect interactions, and the development of insecticide resistance in agricultural pests.",
+        "works_count": 45793,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12414",
+        "name": "Coastal and Marine Management",
+        "description": "This cluster of papers focuses on the importance of marine spatial planning and ecosystem-based management in achieving sustainable use of marine resources. It addresses topics such as integrated coastal management, ocean governance, the blue economy, cumulative impacts, stakeholder engagement, and the assessment of ecosystem health. The cluster emphasizes the need for a holistic approach to managing marine environments while considering the socioeconomic aspects and aligning with sustainable development goals.",
+        "works_count": 101754,
+        "field": "Environmental Science",
+        "subfield": "Management, Monitoring, Policy and Law",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13024",
+        "name": "Literary Theory and Cultural Hermeneutics",
+        "description": "This cluster of papers covers a wide range of topics related to literary theory, cultural hermeneutics, and critical analysis. It includes discussions on semiotics, post-colonial transformation, feminism, Marxism, narratology, intersectionality, and psychoanalysis. The papers explore the concepts of self and the other, power dynamics, gendered subjectivities, and the impact of colonialism on literature and culture.",
+        "works_count": 153708,
         "field": "Arts and Humanities",
-        "subfield": "Museology",
+        "subfield": "Literature and Literary Theory",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,310 +4069,254 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10795",
-            "name": "Healthcare professionals’ stress and burnout",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12869",
-            "name": "Occupational Health and Burnout",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 6,
-        "example_work_ids": [
-          "https://openalex.org/W2488757378",
-          "https://openalex.org/W2119200560",
-          "https://openalex.org/W2161424516",
-          "https://openalex.org/W2789303506",
-          "https://openalex.org/W2181417294"
-        ],
-        "research_question": "How are Healthcare professionals’ stress and burnout and Occupational Health and Burnout connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Healthcare professionals’ stress and burnout and Occupational Health and Burnout will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10966",
-            "name": "Liver physiology and pathology",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11177",
+            "name": "Spectroscopy and Quantum Chemical Studies",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 7,
         "example_work_ids": [
-          "https://openalex.org/W2073092594",
-          "https://openalex.org/W2116342732",
-          "https://openalex.org/W3021092633",
-          "https://openalex.org/W2107947237",
-          "https://openalex.org/W2073976519"
+          "https://openalex.org/W1992045220",
+          "https://openalex.org/W1572819095",
+          "https://openalex.org/W15668222",
+          "https://openalex.org/W2072443063",
+          "https://openalex.org/W2107735396"
         ],
-        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10795",
-            "name": "Healthcare professionals’ stress and burnout",
-            "field": "Health Professions",
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10640",
+            "name": "Spectroscopy and Chemometric Analyses",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W1572819095",
+          "https://openalex.org/W15668222",
+          "https://openalex.org/W639767525",
+          "https://openalex.org/W2953361421"
+        ],
+        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10157",
+            "name": "Sports Performance and Training",
+            "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12704",
-            "name": "Stress and Burnout Research",
+            "id": "https://openalex.org/T10813",
+            "name": "Sport Psychology and Performance",
             "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W2488757378",
-          "https://openalex.org/W2789303506",
-          "https://openalex.org/W2181417294",
-          "https://openalex.org/W2525395119"
+          "https://openalex.org/W4206651290",
+          "https://openalex.org/W1995086071",
+          "https://openalex.org/W2020287812",
+          "https://openalex.org/W2001840036"
         ],
-        "research_question": "How are Healthcare professionals’ stress and burnout and Stress and Burnout Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Healthcare professionals’ stress and burnout and Stress and Burnout Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Sports Performance and Training and Sport Psychology and Performance connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Sports Performance and Training and Sport Psychology and Performance will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10164",
-            "name": "Quality and Supply Management",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10346",
+            "name": "Magnetic confinement fusion research",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10539",
-            "name": "Sustainable Supply Chain Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2070854196",
-          "https://openalex.org/W2113348250",
-          "https://openalex.org/W2059663374",
-          "https://openalex.org/W1998854584"
-        ],
-        "research_question": "How are Quality and Supply Management and Sustainable Supply Chain Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Quality and Supply Management and Sustainable Supply Chain Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10164",
-            "name": "Quality and Supply Management",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10592",
+            "name": "Fusion materials and technologies",
+            "field": "Materials Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10328",
-            "name": "Supply Chain and Inventory Management",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2070854196",
-          "https://openalex.org/W2113348250",
-          "https://openalex.org/W2059663374"
+          "https://openalex.org/W2149361417",
+          "https://openalex.org/W1974760079",
+          "https://openalex.org/W639796727"
         ],
-        "research_question": "How are Quality and Supply Management and Supply Chain and Inventory Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Quality and Supply Management and Supply Chain and Inventory Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Magnetic confinement fusion research and Fusion materials and technologies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Magnetic confinement fusion research and Fusion materials and technologies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10164",
-            "name": "Quality and Supply Management",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10346",
+            "name": "Magnetic confinement fusion research",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13706",
-            "name": "Management and Optimization Techniques",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W1532916860",
-          "https://openalex.org/W1984103729",
-          "https://openalex.org/W2127160769"
-        ],
-        "research_question": "How are Quality and Supply Management and Management and Optimization Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Quality and Supply Management and Management and Optimization Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10337",
-            "name": "Liver Disease and Transplantation",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10781",
+            "name": "Low-Pressure Plasma Processing and Diagnostics",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2150256003",
-          "https://openalex.org/W2163790438"
+          "https://openalex.org/W1663026269",
+          "https://openalex.org/W2081965316"
         ],
-        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Magnetic confinement fusion research and Low-Pressure Plasma Processing and Diagnostics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Magnetic confinement fusion research and Low-Pressure Plasma Processing and Diagnostics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11635",
-            "name": "Poisoning and overdose treatments",
+            "id": "https://openalex.org/T10157",
+            "name": "Sports Performance and Training",
             "field": "Medicine",
             "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2150256003",
-          "https://openalex.org/W2163790438"
-        ],
-        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Poisoning and overdose treatments connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Poisoning and overdose treatments will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
+          },
           {
-            "id": "https://openalex.org/T10795",
-            "name": "Healthcare professionals’ stress and burnout",
+            "id": "https://openalex.org/T13189",
+            "name": "Physical Education and Training Studies",
             "field": "Health Professions",
             "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10843",
-            "name": "Diversity and Career in Medicine",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2119200560",
-          "https://openalex.org/W2046920446"
+          "https://openalex.org/W2001840036",
+          "https://openalex.org/W2097198989"
         ],
-        "research_question": "How are Healthcare professionals’ stress and burnout and Diversity and Career in Medicine connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Healthcare professionals’ stress and burnout and Diversity and Career in Medicine will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Sports Performance and Training and Physical Education and Training Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Sports Performance and Training and Physical Education and Training Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10446",
-            "name": "Income, Poverty, and Inequality",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T12324",
+            "name": "History of Medicine Studies",
+            "field": "Arts and Humanities",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11742",
-            "name": "Economic Theory and Policy",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2752384816",
-          "https://openalex.org/W2148501506"
-        ],
-        "research_question": "How are Income, Poverty, and Inequality and Economic Theory and Policy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Income, Poverty, and Inequality and Economic Theory and Policy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11481",
-            "name": "Sulfur Compounds in Biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2222772859"
+          "https://openalex.org/W2016710541"
         ],
-        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Sulfur Compounds in Biology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Sulfur Compounds in Biology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are History of Medicine Studies and Ethics and bioethics in healthcare connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between History of Medicine Studies and Ethics and bioethics in healthcare will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T12324",
+            "name": "History of Medicine Studies",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10294",
-            "name": "Cell death mechanisms and regulation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T14134",
+            "name": "Classical Anatomy and Histology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2073976519"
+          "https://openalex.org/W3211395341"
         ],
-        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Cell death mechanisms and regulation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Cell death mechanisms and regulation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are History of Medicine Studies and Classical Anatomy and Histology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between History of Medicine Studies and Classical Anatomy and Histology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13126",
+            "name": "Scientific Research and Discoveries",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2072443063"
+        ],
+        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11111",
+            "name": "Spectroscopy and Laser Applications",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W639767525"
+        ],
+        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4394,46 +4338,46 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 22,
-    "new_candidate_leads": 12,
+    "candidate_leads_generated": 20,
+    "new_candidate_leads": 10,
     "selected_next_investigation": {
-      "id": "lead-ea31e12810a50909",
-      "key": "https://openalex.org/T10966|https://openalex.org/T11465",
+      "id": "lead-739a5fa89c23644f",
+      "key": "https://openalex.org/T11177|https://openalex.org/T11324",
       "topics": [
         {
-          "id": "https://openalex.org/T11465",
-          "name": "Drug-Induced Hepatotoxicity and Protection",
-          "field": "Pharmacology, Toxicology and Pharmaceutics",
+          "id": "https://openalex.org/T11324",
+          "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+          "field": "Biochemistry, Genetics and Molecular Biology",
           "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T10966",
-          "name": "Liver physiology and pathology",
-          "field": "Medicine",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T11177",
+          "name": "Spectroscopy and Quantum Chemical Studies",
+          "field": "Physics and Astronomy",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 7,
         "example_work_ids": [
-          "https://openalex.org/W2073092594",
-          "https://openalex.org/W2116342732",
-          "https://openalex.org/W3021092633",
-          "https://openalex.org/W2107947237",
-          "https://openalex.org/W2073976519"
+          "https://openalex.org/W1992045220",
+          "https://openalex.org/W1572819095",
+          "https://openalex.org/W15668222",
+          "https://openalex.org/W2072443063",
+          "https://openalex.org/W2107735396"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7677,
+      "priority_score": 0.7866,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.683,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4472,179 +4416,106 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-ea31e12810a50909",
-        "key": "https://openalex.org/T10966|https://openalex.org/T11465",
+        "id": "lead-739a5fa89c23644f",
+        "key": "https://openalex.org/T11177|https://openalex.org/T11324",
         "topics": [
           {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10966",
-            "name": "Liver physiology and pathology",
+            "id": "https://openalex.org/T11177",
+            "name": "Spectroscopy and Quantum Chemical Studies",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 7,
+          "example_work_ids": [
+            "https://openalex.org/W1992045220",
+            "https://openalex.org/W1572819095",
+            "https://openalex.org/W15668222",
+            "https://openalex.org/W2072443063",
+            "https://openalex.org/W2107735396"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7866,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.683,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-105899a40b295641",
+        "key": "https://openalex.org/T10157|https://openalex.org/T10813",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10157",
+            "name": "Sports Performance and Training",
             "field": "Medicine",
             "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 5,
-          "example_work_ids": [
-            "https://openalex.org/W2073092594",
-            "https://openalex.org/W2116342732",
-            "https://openalex.org/W3021092633",
-            "https://openalex.org/W2107947237",
-            "https://openalex.org/W2073976519"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7677,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.589,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-bca7fe835a4bfec5",
-        "key": "https://openalex.org/T10164|https://openalex.org/T10539",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10164",
-            "name": "Quality and Supply Management",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10539",
-            "name": "Sustainable Supply Chain Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Quality and Supply Management and Sustainable Supply Chain Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Quality and Supply Management and Sustainable Supply Chain Management; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W2070854196",
-            "https://openalex.org/W2113348250",
-            "https://openalex.org/W2059663374",
-            "https://openalex.org/W1998854584"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-c2c6ab963804c657",
-        "key": "https://openalex.org/T10795|https://openalex.org/T12704",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10795",
-            "name": "Healthcare professionals’ stress and burnout",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12704",
-            "name": "Stress and Burnout Research",
+            "id": "https://openalex.org/T10813",
+            "name": "Sport Psychology and Performance",
             "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Healthcare professionals’ stress and burnout and Stress and Burnout Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare professionals’ stress and burnout and Stress and Burnout Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Sports Performance and Training and Sport Psychology and Performance associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Sports Performance and Training and Sport Psychology and Performance; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W2488757378",
-            "https://openalex.org/W2789303506",
-            "https://openalex.org/W2181417294",
-            "https://openalex.org/W2525395119"
+            "https://openalex.org/W4206651290",
+            "https://openalex.org/W1995086071",
+            "https://openalex.org/W2020287812",
+            "https://openalex.org/W2001840036"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4692,41 +4563,42 @@
         }
       },
       {
-        "id": "lead-8c263e4aa32c1f29",
-        "key": "https://openalex.org/T10164|https://openalex.org/T10328",
+        "id": "lead-a98f2ec737ece0b5",
+        "key": "https://openalex.org/T10640|https://openalex.org/T11324",
         "topics": [
           {
-            "id": "https://openalex.org/T10164",
-            "name": "Quality and Supply Management",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10328",
-            "name": "Supply Chain and Inventory Management",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10640",
+            "name": "Spectroscopy and Chemometric Analyses",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Quality and Supply Management and Supply Chain and Inventory Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Quality and Supply Management and Supply Chain and Inventory Management; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W2070854196",
-            "https://openalex.org/W2113348250",
-            "https://openalex.org/W2059663374"
+            "https://openalex.org/W1572819095",
+            "https://openalex.org/W15668222",
+            "https://openalex.org/W639767525",
+            "https://openalex.org/W2953361421"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
+        "priority_score": 0.7557,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.529,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4764,115 +4636,41 @@
         }
       },
       {
-        "id": "lead-c2008f5b3a5abaa4",
-        "key": "https://openalex.org/T10164|https://openalex.org/T13706",
+        "id": "lead-1e475d05901cfd63",
+        "key": "https://openalex.org/T10346|https://openalex.org/T10592",
         "topics": [
           {
-            "id": "https://openalex.org/T10164",
-            "name": "Quality and Supply Management",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10346",
+            "name": "Magnetic confinement fusion research",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13706",
-            "name": "Management and Optimization Techniques",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10592",
+            "name": "Fusion materials and technologies",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Quality and Supply Management and Management and Optimization Techniques associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Quality and Supply Management and Management and Optimization Techniques; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Magnetic confinement fusion research and Fusion materials and technologies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Magnetic confinement fusion research and Fusion materials and technologies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1532916860",
-            "https://openalex.org/W1984103729",
-            "https://openalex.org/W2127160769"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-2829e52e1350a650",
-        "key": "https://openalex.org/T10795|https://openalex.org/T12869",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10795",
-            "name": "Healthcare professionals’ stress and burnout",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12869",
-            "name": "Occupational Health and Burnout",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Healthcare professionals’ stress and burnout and Occupational Health and Burnout associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare professionals’ stress and burnout and Occupational Health and Burnout; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 6,
-          "example_work_ids": [
-            "https://openalex.org/W2488757378",
-            "https://openalex.org/W2119200560",
-            "https://openalex.org/W2161424516",
-            "https://openalex.org/W2789303506",
-            "https://openalex.org/W2181417294"
+            "https://openalex.org/W2149361417",
+            "https://openalex.org/W1974760079",
+            "https://openalex.org/W639796727"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7328,
+        "priority_score": 0.6961,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.639,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4910,40 +4708,39 @@
         }
       },
       {
-        "id": "lead-dfacbdc83061ba6e",
-        "key": "https://openalex.org/T10337|https://openalex.org/T11465",
+        "id": "lead-d1ffc89e64e8a806",
+        "key": "https://openalex.org/T11111|https://openalex.org/T11324",
         "topics": [
           {
-            "id": "https://openalex.org/T11465",
-            "name": "Drug-Induced Hepatotoxicity and Protection",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10337",
-            "name": "Liver Disease and Transplantation",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11111",
+            "name": "Spectroscopy and Laser Applications",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2150256003",
-            "https://openalex.org/W2163790438"
+            "https://openalex.org/W639767525"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4981,40 +4778,179 @@
         }
       },
       {
-        "id": "lead-556bbb0fe79b8f20",
-        "key": "https://openalex.org/T10795|https://openalex.org/T10843",
+        "id": "lead-2e9c76d552a0cb81",
+        "key": "https://openalex.org/T11324|https://openalex.org/T13126",
         "topics": [
           {
-            "id": "https://openalex.org/T10795",
-            "name": "Healthcare professionals’ stress and burnout",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11324",
+            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10843",
-            "name": "Diversity and Career in Medicine",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13126",
+            "name": "Scientific Research and Discoveries",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Healthcare professionals’ stress and burnout and Diversity and Career in Medicine associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare professionals’ stress and burnout and Diversity and Career in Medicine; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2119200560",
-            "https://openalex.org/W2046920446"
+            "https://openalex.org/W2072443063"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-9b8393436b82e36e",
+        "key": "https://openalex.org/T12324|https://openalex.org/T13147",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12324",
+            "name": "History of Medicine Studies",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13147",
+            "name": "Ethics and bioethics in healthcare",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are History of Medicine Studies and Ethics and bioethics in healthcare associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between History of Medicine Studies and Ethics and bioethics in healthcare; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2016710541"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d0023a680f35bced",
+        "key": "https://openalex.org/T12324|https://openalex.org/T14134",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12324",
+            "name": "History of Medicine Studies",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14134",
+            "name": "Classical Anatomy and Histology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are History of Medicine Studies and Classical Anatomy and Histology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between History of Medicine Studies and Classical Anatomy and Histology; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W3211395341"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -5053,8 +4989,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 50,
-      "distinct_hypothesis_keys_seen": 575,
+      "cycles_completed": 51,
+      "distinct_hypothesis_keys_seen": 585,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -5246,7 +5182,7 @@
       ]
     },
     {
-      "indexed_work_count": 104,
+      "indexed_work_count": 105,
       "results": [
         {
           "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
@@ -5547,7 +5483,7 @@
           "n": 231,
           "pearson_r": 0.8657,
           "spearman_r": 0.9568,
-          "absolute_method_gap": 0.0911,
+          "absolute_method_gap": 0.0912,
           "direction_agrees": true
         },
         {
@@ -5743,228 +5679,228 @@
         "literacy"
       ],
       "years_compared": 24,
-      "median_spearman_r": -0.8606,
-      "median_partial_pearson_controlled_for_gdp": -0.8639,
+      "median_spearman_r": -0.8704,
+      "median_partial_pearson_controlled_for_gdp": -0.8619,
       "partial_control_variable": "gdp_per_capita",
-      "median_absolute_pearson_spearman_gap": 0.0217,
+      "median_absolute_pearson_spearman_gap": 0.0224,
       "direction_agreement_fraction": 1.0,
       "warning_flags": [],
       "yearly_sensitivity": [
         {
           "year": 2000,
-          "n": 80,
-          "pearson_r": -0.7844,
-          "spearman_r": -0.7824,
-          "absolute_method_gap": 0.002,
+          "n": 84,
+          "pearson_r": -0.7863,
+          "spearman_r": -0.7847,
+          "absolute_method_gap": 0.0016,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.7382
+          "partial_pearson_controlled_for_gdp": -0.7353
         },
         {
           "year": 2001,
-          "n": 65,
-          "pearson_r": -0.8772,
+          "n": 70,
+          "pearson_r": -0.8811,
           "spearman_r": -0.8901,
-          "absolute_method_gap": 0.0128,
+          "absolute_method_gap": 0.009,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.845
+          "partial_pearson_controlled_for_gdp": -0.8432
         },
         {
           "year": 2002,
-          "n": 56,
-          "pearson_r": -0.8778,
-          "spearman_r": -0.8919,
-          "absolute_method_gap": 0.014,
+          "n": 58,
+          "pearson_r": -0.8739,
+          "spearman_r": -0.8853,
+          "absolute_method_gap": 0.0114,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8029
+          "partial_pearson_controlled_for_gdp": -0.7927
         },
         {
           "year": 2003,
-          "n": 51,
-          "pearson_r": -0.8955,
-          "spearman_r": -0.9154,
-          "absolute_method_gap": 0.0199,
+          "n": 52,
+          "pearson_r": -0.902,
+          "spearman_r": -0.9373,
+          "absolute_method_gap": 0.0353,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8817
+          "partial_pearson_controlled_for_gdp": -0.8844
         },
         {
           "year": 2004,
-          "n": 56,
-          "pearson_r": -0.9127,
-          "spearman_r": -0.8481,
-          "absolute_method_gap": 0.0646,
+          "n": 58,
+          "pearson_r": -0.9092,
+          "spearman_r": -0.8627,
+          "absolute_method_gap": 0.0465,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8962
+          "partial_pearson_controlled_for_gdp": -0.891
         },
         {
           "year": 2005,
-          "n": 58,
-          "pearson_r": -0.9142,
-          "spearman_r": -0.9171,
-          "absolute_method_gap": 0.0029,
+          "n": 60,
+          "pearson_r": -0.9102,
+          "spearman_r": -0.9183,
+          "absolute_method_gap": 0.0082,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8925
+          "partial_pearson_controlled_for_gdp": -0.8861
         },
         {
           "year": 2006,
-          "n": 65,
-          "pearson_r": -0.8988,
-          "spearman_r": -0.8997,
-          "absolute_method_gap": 0.0009,
+          "n": 68,
+          "pearson_r": -0.8963,
+          "spearman_r": -0.8923,
+          "absolute_method_gap": 0.0041,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8676
+          "partial_pearson_controlled_for_gdp": -0.863
         },
         {
           "year": 2007,
-          "n": 66,
-          "pearson_r": -0.9068,
-          "spearman_r": -0.8327,
-          "absolute_method_gap": 0.0741,
+          "n": 68,
+          "pearson_r": -0.8916,
+          "spearman_r": -0.8594,
+          "absolute_method_gap": 0.0321,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.89
+          "partial_pearson_controlled_for_gdp": -0.8675
         },
         {
           "year": 2008,
-          "n": 69,
-          "pearson_r": -0.9168,
-          "spearman_r": -0.8635,
-          "absolute_method_gap": 0.0532,
+          "n": 73,
+          "pearson_r": -0.9163,
+          "spearman_r": -0.8754,
+          "absolute_method_gap": 0.0408,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8966
+          "partial_pearson_controlled_for_gdp": -0.8941
         },
         {
           "year": 2009,
-          "n": 67,
-          "pearson_r": -0.8904,
-          "spearman_r": -0.813,
-          "absolute_method_gap": 0.0774,
+          "n": 70,
+          "pearson_r": -0.905,
+          "spearman_r": -0.8512,
+          "absolute_method_gap": 0.0538,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8717
+          "partial_pearson_controlled_for_gdp": -0.8856
         },
         {
           "year": 2010,
-          "n": 82,
-          "pearson_r": -0.916,
-          "spearman_r": -0.8507,
-          "absolute_method_gap": 0.0653,
+          "n": 87,
+          "pearson_r": -0.9001,
+          "spearman_r": -0.8286,
+          "absolute_method_gap": 0.0715,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.9017
+          "partial_pearson_controlled_for_gdp": -0.8847
         },
         {
           "year": 2011,
-          "n": 88,
-          "pearson_r": -0.908,
-          "spearman_r": -0.8647,
-          "absolute_method_gap": 0.0433,
+          "n": 92,
+          "pearson_r": -0.9096,
+          "spearman_r": -0.8744,
+          "absolute_method_gap": 0.0352,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8899
+          "partial_pearson_controlled_for_gdp": -0.8905
         },
         {
           "year": 2012,
-          "n": 80,
-          "pearson_r": -0.8764,
-          "spearman_r": -0.8661,
-          "absolute_method_gap": 0.0103,
+          "n": 83,
+          "pearson_r": -0.8783,
+          "spearman_r": -0.8713,
+          "absolute_method_gap": 0.0071,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8504
+          "partial_pearson_controlled_for_gdp": -0.8518
         },
         {
           "year": 2013,
-          "n": 69,
-          "pearson_r": -0.8993,
-          "spearman_r": -0.8577,
-          "absolute_method_gap": 0.0415,
+          "n": 73,
+          "pearson_r": -0.9014,
+          "spearman_r": -0.8676,
+          "absolute_method_gap": 0.0338,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8729
+          "partial_pearson_controlled_for_gdp": -0.8741
         },
         {
           "year": 2014,
-          "n": 82,
-          "pearson_r": -0.902,
-          "spearman_r": -0.8785,
-          "absolute_method_gap": 0.0235,
+          "n": 84,
+          "pearson_r": -0.8962,
+          "spearman_r": -0.8805,
+          "absolute_method_gap": 0.0157,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8822
+          "partial_pearson_controlled_for_gdp": -0.8745
         },
         {
           "year": 2015,
-          "n": 84,
-          "pearson_r": -0.8959,
-          "spearman_r": -0.8577,
-          "absolute_method_gap": 0.0382,
+          "n": 86,
+          "pearson_r": -0.8971,
+          "spearman_r": -0.8646,
+          "absolute_method_gap": 0.0325,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8602
+          "partial_pearson_controlled_for_gdp": -0.8607
         },
         {
           "year": 2016,
-          "n": 81,
-          "pearson_r": -0.8237,
-          "spearman_r": -0.8125,
-          "absolute_method_gap": 0.0112,
+          "n": 87,
+          "pearson_r": -0.8308,
+          "spearman_r": -0.8288,
+          "absolute_method_gap": 0.002,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.7747
+          "partial_pearson_controlled_for_gdp": -0.7919
         },
         {
           "year": 2017,
-          "n": 80,
-          "pearson_r": -0.9066,
-          "spearman_r": -0.8781,
-          "absolute_method_gap": 0.0286,
+          "n": 83,
+          "pearson_r": -0.908,
+          "spearman_r": -0.8925,
+          "absolute_method_gap": 0.0155,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.875
+          "partial_pearson_controlled_for_gdp": -0.8774
         },
         {
           "year": 2018,
-          "n": 87,
-          "pearson_r": -0.8391,
-          "spearman_r": -0.8479,
-          "absolute_method_gap": 0.0088,
+          "n": 88,
+          "pearson_r": -0.8494,
+          "spearman_r": -0.8695,
+          "absolute_method_gap": 0.0201,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.7951
+          "partial_pearson_controlled_for_gdp": -0.8035
         },
         {
           "year": 2019,
           "n": 94,
-          "pearson_r": -0.8087,
-          "spearman_r": -0.8283,
-          "absolute_method_gap": 0.0197,
+          "pearson_r": -0.8265,
+          "spearman_r": -0.8461,
+          "absolute_method_gap": 0.0196,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.7652
+          "partial_pearson_controlled_for_gdp": -0.784
         },
         {
           "year": 2020,
-          "n": 82,
-          "pearson_r": -0.8725,
-          "spearman_r": -0.8473,
-          "absolute_method_gap": 0.0252,
+          "n": 80,
+          "pearson_r": -0.8749,
+          "spearman_r": -0.8502,
+          "absolute_method_gap": 0.0246,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8327
+          "partial_pearson_controlled_for_gdp": -0.8396
         },
         {
           "year": 2021,
-          "n": 82,
-          "pearson_r": -0.8734,
-          "spearman_r": -0.9014,
-          "absolute_method_gap": 0.0279,
+          "n": 84,
+          "pearson_r": -0.8812,
+          "spearman_r": -0.9146,
+          "absolute_method_gap": 0.0333,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8368
+          "partial_pearson_controlled_for_gdp": -0.8403
         },
         {
           "year": 2022,
-          "n": 83,
-          "pearson_r": -0.8631,
-          "spearman_r": -0.8493,
-          "absolute_method_gap": 0.0137,
+          "n": 88,
+          "pearson_r": -0.8736,
+          "spearman_r": -0.8628,
+          "absolute_method_gap": 0.0108,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8191
+          "partial_pearson_controlled_for_gdp": -0.8339
         },
         {
           "year": 2023,
-          "n": 70,
-          "pearson_r": -0.8656,
-          "spearman_r": -0.881,
-          "absolute_method_gap": 0.0153,
+          "n": 77,
+          "pearson_r": -0.8545,
+          "spearman_r": -0.88,
+          "absolute_method_gap": 0.0255,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": -0.8023
+          "partial_pearson_controlled_for_gdp": -0.8068
         }
       ],
       "interpretation": "A sensitivity diagnostic, not a causal test or independent replication."
@@ -5975,228 +5911,228 @@
         "literacy"
       ],
       "years_compared": 24,
-      "median_spearman_r": 0.8079,
-      "median_partial_pearson_controlled_for_gdp": 0.7583,
+      "median_spearman_r": 0.8168,
+      "median_partial_pearson_controlled_for_gdp": 0.7517,
       "partial_control_variable": "gdp_per_capita",
-      "median_absolute_pearson_spearman_gap": 0.027,
+      "median_absolute_pearson_spearman_gap": 0.0265,
       "direction_agreement_fraction": 1.0,
       "warning_flags": [],
       "yearly_sensitivity": [
         {
           "year": 2000,
-          "n": 81,
-          "pearson_r": 0.7557,
-          "spearman_r": 0.7555,
-          "absolute_method_gap": 0.0002,
+          "n": 85,
+          "pearson_r": 0.7417,
+          "spearman_r": 0.743,
+          "absolute_method_gap": 0.0013,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6933
+          "partial_pearson_controlled_for_gdp": 0.6702
         },
         {
           "year": 2001,
-          "n": 66,
-          "pearson_r": 0.802,
-          "spearman_r": 0.8451,
-          "absolute_method_gap": 0.0431,
+          "n": 71,
+          "pearson_r": 0.7947,
+          "spearman_r": 0.8393,
+          "absolute_method_gap": 0.0445,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7442
+          "partial_pearson_controlled_for_gdp": 0.7234
         },
         {
           "year": 2002,
-          "n": 56,
-          "pearson_r": 0.8087,
-          "spearman_r": 0.8027,
-          "absolute_method_gap": 0.006,
+          "n": 58,
+          "pearson_r": 0.7899,
+          "spearman_r": 0.7957,
+          "absolute_method_gap": 0.0059,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7001
+          "partial_pearson_controlled_for_gdp": 0.6652
         },
         {
           "year": 2003,
-          "n": 51,
-          "pearson_r": 0.8367,
-          "spearman_r": 0.8579,
-          "absolute_method_gap": 0.0212,
+          "n": 52,
+          "pearson_r": 0.8297,
+          "spearman_r": 0.8842,
+          "absolute_method_gap": 0.0546,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8035
+          "partial_pearson_controlled_for_gdp": 0.7895
         },
         {
           "year": 2004,
-          "n": 56,
-          "pearson_r": 0.8845,
-          "spearman_r": 0.8196,
-          "absolute_method_gap": 0.0649,
+          "n": 58,
+          "pearson_r": 0.8726,
+          "spearman_r": 0.8248,
+          "absolute_method_gap": 0.0478,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8597
+          "partial_pearson_controlled_for_gdp": 0.8437
         },
         {
           "year": 2005,
-          "n": 58,
-          "pearson_r": 0.8719,
-          "spearman_r": 0.8947,
-          "absolute_method_gap": 0.0229,
+          "n": 60,
+          "pearson_r": 0.8633,
+          "spearman_r": 0.8997,
+          "absolute_method_gap": 0.0365,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8368
+          "partial_pearson_controlled_for_gdp": 0.8234
         },
         {
           "year": 2006,
-          "n": 66,
-          "pearson_r": 0.8149,
-          "spearman_r": 0.8594,
-          "absolute_method_gap": 0.0445,
+          "n": 69,
+          "pearson_r": 0.8081,
+          "spearman_r": 0.86,
+          "absolute_method_gap": 0.0519,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7595
+          "partial_pearson_controlled_for_gdp": 0.7481
         },
         {
           "year": 2007,
-          "n": 67,
-          "pearson_r": 0.8402,
-          "spearman_r": 0.7918,
-          "absolute_method_gap": 0.0484,
+          "n": 69,
+          "pearson_r": 0.7629,
+          "spearman_r": 0.81,
+          "absolute_method_gap": 0.0471,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8092
+          "partial_pearson_controlled_for_gdp": 0.7135
         },
         {
           "year": 2008,
-          "n": 69,
-          "pearson_r": 0.8606,
-          "spearman_r": 0.8136,
-          "absolute_method_gap": 0.047,
+          "n": 73,
+          "pearson_r": 0.8547,
+          "spearman_r": 0.8279,
+          "absolute_method_gap": 0.0269,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8246
+          "partial_pearson_controlled_for_gdp": 0.8135
         },
         {
           "year": 2009,
-          "n": 67,
-          "pearson_r": 0.7973,
-          "spearman_r": 0.7026,
-          "absolute_method_gap": 0.0947,
+          "n": 70,
+          "pearson_r": 0.8099,
+          "spearman_r": 0.756,
+          "absolute_method_gap": 0.0539,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7572
+          "partial_pearson_controlled_for_gdp": 0.7659
         },
         {
           "year": 2010,
-          "n": 84,
-          "pearson_r": 0.823,
-          "spearman_r": 0.7492,
-          "absolute_method_gap": 0.0737,
+          "n": 89,
+          "pearson_r": 0.8034,
+          "spearman_r": 0.7203,
+          "absolute_method_gap": 0.0831,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7847
+          "partial_pearson_controlled_for_gdp": 0.7634
         },
         {
           "year": 2011,
-          "n": 89,
-          "pearson_r": 0.7913,
-          "spearman_r": 0.7487,
-          "absolute_method_gap": 0.0427,
+          "n": 93,
+          "pearson_r": 0.7928,
+          "spearman_r": 0.7643,
+          "absolute_method_gap": 0.0285,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7564
+          "partial_pearson_controlled_for_gdp": 0.7553
         },
         {
           "year": 2012,
-          "n": 80,
-          "pearson_r": 0.7929,
-          "spearman_r": 0.8132,
-          "absolute_method_gap": 0.0203,
+          "n": 83,
+          "pearson_r": 0.7911,
+          "spearman_r": 0.8171,
+          "absolute_method_gap": 0.026,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7469
+          "partial_pearson_controlled_for_gdp": 0.7423
         },
         {
           "year": 2013,
-          "n": 69,
-          "pearson_r": 0.8564,
-          "spearman_r": 0.8145,
-          "absolute_method_gap": 0.0419,
+          "n": 73,
+          "pearson_r": 0.8559,
+          "spearman_r": 0.8306,
+          "absolute_method_gap": 0.0253,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.821
+          "partial_pearson_controlled_for_gdp": 0.8172
         },
         {
           "year": 2014,
-          "n": 82,
-          "pearson_r": 0.8444,
-          "spearman_r": 0.8229,
-          "absolute_method_gap": 0.0216,
+          "n": 84,
+          "pearson_r": 0.8323,
+          "spearman_r": 0.8265,
+          "absolute_method_gap": 0.0058,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8165
+          "partial_pearson_controlled_for_gdp": 0.7994
         },
         {
           "year": 2015,
-          "n": 84,
-          "pearson_r": 0.8334,
-          "spearman_r": 0.8142,
-          "absolute_method_gap": 0.0193,
+          "n": 86,
+          "pearson_r": 0.828,
+          "spearman_r": 0.8191,
+          "absolute_method_gap": 0.0089,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7745
+          "partial_pearson_controlled_for_gdp": 0.7641
         },
         {
           "year": 2016,
-          "n": 82,
-          "pearson_r": 0.7744,
-          "spearman_r": 0.7667,
-          "absolute_method_gap": 0.0077,
+          "n": 89,
+          "pearson_r": 0.7707,
+          "spearman_r": 0.7835,
+          "absolute_method_gap": 0.0128,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7311
+          "partial_pearson_controlled_for_gdp": 0.7269
         },
         {
           "year": 2017,
-          "n": 82,
-          "pearson_r": 0.8896,
-          "spearman_r": 0.8451,
-          "absolute_method_gap": 0.0445,
+          "n": 85,
+          "pearson_r": 0.8892,
+          "spearman_r": 0.8741,
+          "absolute_method_gap": 0.015,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.8591
+          "partial_pearson_controlled_for_gdp": 0.8559
         },
         {
           "year": 2018,
-          "n": 87,
-          "pearson_r": 0.7835,
-          "spearman_r": 0.7925,
-          "absolute_method_gap": 0.009,
+          "n": 88,
+          "pearson_r": 0.789,
+          "spearman_r": 0.8165,
+          "absolute_method_gap": 0.0276,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7223
+          "partial_pearson_controlled_for_gdp": 0.721
         },
         {
           "year": 2019,
           "n": 94,
-          "pearson_r": 0.7654,
-          "spearman_r": 0.757,
-          "absolute_method_gap": 0.0084,
+          "pearson_r": 0.7837,
+          "spearman_r": 0.7829,
+          "absolute_method_gap": 0.0008,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7064
+          "partial_pearson_controlled_for_gdp": 0.7242
         },
         {
           "year": 2020,
-          "n": 82,
-          "pearson_r": 0.7893,
-          "spearman_r": 0.7771,
-          "absolute_method_gap": 0.0122,
+          "n": 80,
+          "pearson_r": 0.7815,
+          "spearman_r": 0.7747,
+          "absolute_method_gap": 0.0068,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7221
+          "partial_pearson_controlled_for_gdp": 0.7179
         },
         {
           "year": 2021,
-          "n": 82,
-          "pearson_r": 0.7858,
-          "spearman_r": 0.817,
-          "absolute_method_gap": 0.0312,
+          "n": 87,
+          "pearson_r": 0.803,
+          "spearman_r": 0.8495,
+          "absolute_method_gap": 0.0465,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7194
+          "partial_pearson_controlled_for_gdp": 0.7386
         },
         {
           "year": 2022,
-          "n": 83,
-          "pearson_r": 0.8238,
-          "spearman_r": 0.7884,
-          "absolute_method_gap": 0.0354,
+          "n": 88,
+          "pearson_r": 0.8254,
+          "spearman_r": 0.8008,
+          "absolute_method_gap": 0.0246,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7623
+          "partial_pearson_controlled_for_gdp": 0.7656
         },
         {
           "year": 2023,
-          "n": 70,
-          "pearson_r": 0.804,
-          "spearman_r": 0.7857,
-          "absolute_method_gap": 0.0183,
+          "n": 77,
+          "pearson_r": 0.7815,
+          "spearman_r": 0.8001,
+          "absolute_method_gap": 0.0186,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6936
+          "partial_pearson_controlled_for_gdp": 0.696
         }
       ],
       "interpretation": "A sensitivity diagnostic, not a causal test or independent replication."
@@ -6207,228 +6143,228 @@
         "urban_population"
       ],
       "years_compared": 24,
-      "median_spearman_r": 0.7036,
-      "median_partial_pearson_controlled_for_gdp": 0.5563,
+      "median_spearman_r": 0.7032,
+      "median_partial_pearson_controlled_for_gdp": 0.5549,
       "partial_control_variable": "gdp_per_capita",
-      "median_absolute_pearson_spearman_gap": 0.0304,
+      "median_absolute_pearson_spearman_gap": 0.0268,
       "direction_agreement_fraction": 1.0,
       "warning_flags": [],
       "yearly_sensitivity": [
         {
           "year": 2000,
-          "n": 81,
-          "pearson_r": 0.4707,
-          "spearman_r": 0.4482,
-          "absolute_method_gap": 0.0225,
+          "n": 85,
+          "pearson_r": 0.4653,
+          "spearman_r": 0.4443,
+          "absolute_method_gap": 0.021,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.2717
+          "partial_pearson_controlled_for_gdp": 0.2525
         },
         {
           "year": 2001,
-          "n": 66,
-          "pearson_r": 0.6834,
-          "spearman_r": 0.7103,
-          "absolute_method_gap": 0.0269,
+          "n": 71,
+          "pearson_r": 0.6855,
+          "spearman_r": 0.713,
+          "absolute_method_gap": 0.0274,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5772
+          "partial_pearson_controlled_for_gdp": 0.5655
         },
         {
           "year": 2002,
-          "n": 56,
-          "pearson_r": 0.6808,
-          "spearman_r": 0.7184,
-          "absolute_method_gap": 0.0377,
+          "n": 58,
+          "pearson_r": 0.6721,
+          "spearman_r": 0.7086,
+          "absolute_method_gap": 0.0366,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.4794
+          "partial_pearson_controlled_for_gdp": 0.4495
         },
         {
           "year": 2003,
-          "n": 51,
-          "pearson_r": 0.6818,
-          "spearman_r": 0.6842,
-          "absolute_method_gap": 0.0024,
+          "n": 52,
+          "pearson_r": 0.7275,
+          "spearman_r": 0.7668,
+          "absolute_method_gap": 0.0393,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6059
+          "partial_pearson_controlled_for_gdp": 0.6577
         },
         {
           "year": 2004,
-          "n": 56,
-          "pearson_r": 0.7251,
-          "spearman_r": 0.7264,
-          "absolute_method_gap": 0.0013,
+          "n": 58,
+          "pearson_r": 0.726,
+          "spearman_r": 0.7348,
+          "absolute_method_gap": 0.0088,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6562
+          "partial_pearson_controlled_for_gdp": 0.6554
         },
         {
           "year": 2005,
-          "n": 58,
-          "pearson_r": 0.7712,
-          "spearman_r": 0.7944,
-          "absolute_method_gap": 0.0233,
+          "n": 60,
+          "pearson_r": 0.7713,
+          "spearman_r": 0.7977,
+          "absolute_method_gap": 0.0263,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6973
+          "partial_pearson_controlled_for_gdp": 0.6956
         },
         {
           "year": 2006,
-          "n": 66,
-          "pearson_r": 0.6507,
-          "spearman_r": 0.6661,
-          "absolute_method_gap": 0.0154,
+          "n": 69,
+          "pearson_r": 0.6494,
+          "spearman_r": 0.666,
+          "absolute_method_gap": 0.0167,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5277
+          "partial_pearson_controlled_for_gdp": 0.5213
         },
         {
           "year": 2007,
-          "n": 67,
-          "pearson_r": 0.7562,
-          "spearman_r": 0.7245,
-          "absolute_method_gap": 0.0318,
+          "n": 69,
+          "pearson_r": 0.7713,
+          "spearman_r": 0.7966,
+          "absolute_method_gap": 0.0253,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7095
+          "partial_pearson_controlled_for_gdp": 0.7235
         },
         {
           "year": 2008,
-          "n": 69,
-          "pearson_r": 0.7012,
-          "spearman_r": 0.7086,
-          "absolute_method_gap": 0.0074,
+          "n": 73,
+          "pearson_r": 0.6996,
+          "spearman_r": 0.7174,
+          "absolute_method_gap": 0.0178,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6075
+          "partial_pearson_controlled_for_gdp": 0.5985
         },
         {
           "year": 2009,
-          "n": 67,
-          "pearson_r": 0.6389,
-          "spearman_r": 0.5851,
-          "absolute_method_gap": 0.0538,
+          "n": 70,
+          "pearson_r": 0.6964,
+          "spearman_r": 0.6833,
+          "absolute_method_gap": 0.0131,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5523
+          "partial_pearson_controlled_for_gdp": 0.6171
         },
         {
           "year": 2010,
-          "n": 84,
-          "pearson_r": 0.6752,
-          "spearman_r": 0.7041,
-          "absolute_method_gap": 0.029,
+          "n": 89,
+          "pearson_r": 0.6385,
+          "spearman_r": 0.6462,
+          "absolute_method_gap": 0.0077,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5862
+          "partial_pearson_controlled_for_gdp": 0.5423
         },
         {
           "year": 2011,
-          "n": 89,
-          "pearson_r": 0.6672,
-          "spearman_r": 0.6163,
-          "absolute_method_gap": 0.0509,
+          "n": 93,
+          "pearson_r": 0.6654,
+          "spearman_r": 0.6252,
+          "absolute_method_gap": 0.0402,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5967
+          "partial_pearson_controlled_for_gdp": 0.5901
         },
         {
           "year": 2012,
-          "n": 80,
-          "pearson_r": 0.7775,
-          "spearman_r": 0.8012,
-          "absolute_method_gap": 0.0237,
+          "n": 83,
+          "pearson_r": 0.7751,
+          "spearman_r": 0.8058,
+          "absolute_method_gap": 0.0307,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.7302
+          "partial_pearson_controlled_for_gdp": 0.7242
         },
         {
           "year": 2013,
-          "n": 69,
-          "pearson_r": 0.7098,
-          "spearman_r": 0.7554,
-          "absolute_method_gap": 0.0456,
+          "n": 73,
+          "pearson_r": 0.7078,
+          "spearman_r": 0.7552,
+          "absolute_method_gap": 0.0474,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.6204
+          "partial_pearson_controlled_for_gdp": 0.611
         },
         {
           "year": 2014,
-          "n": 82,
-          "pearson_r": 0.6258,
-          "spearman_r": 0.6393,
-          "absolute_method_gap": 0.0135,
+          "n": 84,
+          "pearson_r": 0.6272,
+          "spearman_r": 0.6416,
+          "absolute_method_gap": 0.0144,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.525
+          "partial_pearson_controlled_for_gdp": 0.5243
         },
         {
           "year": 2015,
-          "n": 84,
-          "pearson_r": 0.6527,
-          "spearman_r": 0.7032,
-          "absolute_method_gap": 0.0505,
+          "n": 86,
+          "pearson_r": 0.6577,
+          "spearman_r": 0.7158,
+          "absolute_method_gap": 0.0581,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5029
+          "partial_pearson_controlled_for_gdp": 0.5068
         },
         {
           "year": 2016,
-          "n": 82,
-          "pearson_r": 0.5578,
-          "spearman_r": 0.5464,
-          "absolute_method_gap": 0.0114,
+          "n": 89,
+          "pearson_r": 0.5423,
+          "spearman_r": 0.5549,
+          "absolute_method_gap": 0.0126,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.4458
+          "partial_pearson_controlled_for_gdp": 0.4154
         },
         {
           "year": 2017,
-          "n": 82,
-          "pearson_r": 0.6412,
-          "spearman_r": 0.6629,
-          "absolute_method_gap": 0.0217,
+          "n": 85,
+          "pearson_r": 0.6885,
+          "spearman_r": 0.7267,
+          "absolute_method_gap": 0.0382,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5145
+          "partial_pearson_controlled_for_gdp": 0.5699
         },
         {
           "year": 2018,
-          "n": 87,
-          "pearson_r": 0.6665,
-          "spearman_r": 0.7041,
-          "absolute_method_gap": 0.0376,
+          "n": 88,
+          "pearson_r": 0.6871,
+          "spearman_r": 0.7358,
+          "absolute_method_gap": 0.0487,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5603
+          "partial_pearson_controlled_for_gdp": 0.5782
         },
         {
           "year": 2019,
           "n": 94,
-          "pearson_r": 0.5524,
-          "spearman_r": 0.5852,
-          "absolute_method_gap": 0.0328,
+          "pearson_r": 0.5637,
+          "spearman_r": 0.5945,
+          "absolute_method_gap": 0.0308,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.428
+          "partial_pearson_controlled_for_gdp": 0.4333
         },
         {
           "year": 2020,
-          "n": 82,
-          "pearson_r": 0.6902,
-          "spearman_r": 0.7328,
-          "absolute_method_gap": 0.0426,
+          "n": 80,
+          "pearson_r": 0.6453,
+          "spearman_r": 0.6714,
+          "absolute_method_gap": 0.0261,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5768
+          "partial_pearson_controlled_for_gdp": 0.522
         },
         {
           "year": 2021,
-          "n": 82,
-          "pearson_r": 0.6573,
-          "spearman_r": 0.6907,
-          "absolute_method_gap": 0.0335,
+          "n": 87,
+          "pearson_r": 0.611,
+          "spearman_r": 0.6535,
+          "absolute_method_gap": 0.0426,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5509
+          "partial_pearson_controlled_for_gdp": 0.4532
         },
         {
           "year": 2022,
-          "n": 83,
-          "pearson_r": 0.6623,
-          "spearman_r": 0.7039,
-          "absolute_method_gap": 0.0416,
+          "n": 88,
+          "pearson_r": 0.6739,
+          "spearman_r": 0.6978,
+          "absolute_method_gap": 0.0239,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.5295
+          "partial_pearson_controlled_for_gdp": 0.5443
         },
         {
           "year": 2023,
-          "n": 70,
-          "pearson_r": 0.5683,
-          "spearman_r": 0.6205,
-          "absolute_method_gap": 0.0522,
+          "n": 77,
+          "pearson_r": 0.5989,
+          "spearman_r": 0.6437,
+          "absolute_method_gap": 0.0448,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.3637
+          "partial_pearson_controlled_for_gdp": 0.44
         }
       ],
       "interpretation": "A sensitivity diagnostic, not a causal test or independent replication."
@@ -6649,7 +6585,7 @@
           "n": 256,
           "pearson_r": 0.5714,
           "spearman_r": 0.6493,
-          "absolute_method_gap": 0.0779,
+          "absolute_method_gap": 0.0778,
           "direction_agrees": true,
           "partial_pearson_controlled_for_gdp": 0.3875
         },
@@ -7127,8 +7063,8 @@
           "year": 2000,
           "n": 231,
           "pearson_r": 0.5652,
-          "spearman_r": 0.8411,
-          "absolute_method_gap": 0.2759,
+          "spearman_r": 0.8412,
+          "absolute_method_gap": 0.276,
           "direction_agrees": true,
           "partial_pearson_controlled_for_gdp": 0.1167
         },
@@ -7256,7 +7192,7 @@
           "spearman_r": 0.8669,
           "absolute_method_gap": 0.2559,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.1532
+          "partial_pearson_controlled_for_gdp": 0.1533
         },
         {
           "year": 2015,
@@ -7504,7 +7440,7 @@
           "n": 257,
           "pearson_r": 0.5487,
           "spearman_r": 0.7086,
-          "absolute_method_gap": 0.1598,
+          "absolute_method_gap": 0.1599,
           "direction_agrees": true
         },
         {
@@ -7659,7 +7595,7 @@
         {
           "year": 2010,
           "n": 235,
-          "pearson_r": 0.55,
+          "pearson_r": 0.5499,
           "spearman_r": 0.7743,
           "absolute_method_gap": 0.2244,
           "direction_agrees": true,
@@ -7768,7 +7704,7 @@
           "year": 2022,
           "n": 235,
           "pearson_r": 0.5289,
-          "spearman_r": 0.6982,
+          "spearman_r": 0.6981,
           "absolute_method_gap": 0.1693,
           "direction_agrees": true,
           "partial_pearson_controlled_for_gdp": 0.1806
@@ -7780,7 +7716,7 @@
           "spearman_r": 0.6999,
           "absolute_method_gap": 0.1746,
           "direction_agrees": true,
-          "partial_pearson_controlled_for_gdp": 0.1911
+          "partial_pearson_controlled_for_gdp": 0.191
         }
       ],
       "interpretation": "A sensitivity diagnostic, not a causal test or independent replication."
@@ -8015,8 +7951,8 @@
           "year": 2000,
           "n": 231,
           "pearson_r": -0.5047,
-          "spearman_r": -0.8587,
-          "absolute_method_gap": 0.354,
+          "spearman_r": -0.8588,
+          "absolute_method_gap": 0.3541,
           "direction_agrees": true,
           "partial_pearson_controlled_for_gdp": -0.0919
         },
@@ -8052,7 +7988,7 @@
           "n": 234,
           "pearson_r": -0.4981,
           "spearman_r": -0.8656,
-          "absolute_method_gap": 0.3676,
+          "absolute_method_gap": 0.3675,
           "direction_agrees": true,
           "partial_pearson_controlled_for_gdp": -0.042
         },
@@ -8214,7 +8150,7 @@
           "n": 235,
           "pearson_r": -0.4304,
           "spearman_r": -0.857,
-          "absolute_method_gap": 0.4266,
+          "absolute_method_gap": 0.4265,
           "direction_agrees": true,
           "partial_pearson_controlled_for_gdp": -0.1522
         },
@@ -8236,10 +8172,10 @@
         "literacy"
       ],
       "years_compared": 24,
-      "median_spearman_r": 0.7506,
+      "median_spearman_r": 0.7854,
       "median_partial_pearson_controlled_for_gdp": null,
       "partial_control_variable": null,
-      "median_absolute_pearson_spearman_gap": 0.3103,
+      "median_absolute_pearson_spearman_gap": 0.3278,
       "direction_agreement_fraction": 1.0,
       "warning_flags": [
         "Association strength is sensitive to the choice of estimator."
@@ -8247,194 +8183,194 @@
       "yearly_sensitivity": [
         {
           "year": 2000,
-          "n": 81,
-          "pearson_r": 0.4174,
-          "spearman_r": 0.5998,
-          "absolute_method_gap": 0.1824,
+          "n": 85,
+          "pearson_r": 0.4292,
+          "spearman_r": 0.6049,
+          "absolute_method_gap": 0.1757,
           "direction_agrees": true
         },
         {
           "year": 2001,
-          "n": 66,
-          "pearson_r": 0.4517,
-          "spearman_r": 0.7353,
-          "absolute_method_gap": 0.2836,
+          "n": 71,
+          "pearson_r": 0.477,
+          "spearman_r": 0.745,
+          "absolute_method_gap": 0.2679,
           "direction_agrees": true
         },
         {
           "year": 2002,
-          "n": 56,
-          "pearson_r": 0.6016,
-          "spearman_r": 0.7251,
-          "absolute_method_gap": 0.1235,
+          "n": 58,
+          "pearson_r": 0.6141,
+          "spearman_r": 0.745,
+          "absolute_method_gap": 0.131,
           "direction_agrees": true
         },
         {
           "year": 2003,
-          "n": 51,
-          "pearson_r": 0.3952,
-          "spearman_r": 0.7001,
-          "absolute_method_gap": 0.3049,
+          "n": 52,
+          "pearson_r": 0.4157,
+          "spearman_r": 0.8202,
+          "absolute_method_gap": 0.4045,
           "direction_agrees": true
         },
         {
           "year": 2004,
-          "n": 56,
-          "pearson_r": 0.4129,
-          "spearman_r": 0.7575,
-          "absolute_method_gap": 0.3446,
+          "n": 58,
+          "pearson_r": 0.4171,
+          "spearman_r": 0.7833,
+          "absolute_method_gap": 0.3662,
           "direction_agrees": true
         },
         {
           "year": 2005,
-          "n": 58,
-          "pearson_r": 0.4603,
-          "spearman_r": 0.816,
-          "absolute_method_gap": 0.3556,
+          "n": 60,
+          "pearson_r": 0.4647,
+          "spearman_r": 0.8441,
+          "absolute_method_gap": 0.3794,
           "direction_agrees": true
         },
         {
           "year": 2006,
-          "n": 66,
-          "pearson_r": 0.4543,
-          "spearman_r": 0.7902,
-          "absolute_method_gap": 0.336,
+          "n": 69,
+          "pearson_r": 0.461,
+          "spearman_r": 0.8078,
+          "absolute_method_gap": 0.3468,
           "direction_agrees": true
         },
         {
           "year": 2007,
-          "n": 67,
-          "pearson_r": 0.3848,
-          "spearman_r": 0.6981,
-          "absolute_method_gap": 0.3134,
+          "n": 69,
+          "pearson_r": 0.3985,
+          "spearman_r": 0.8023,
+          "absolute_method_gap": 0.4038,
           "direction_agrees": true
         },
         {
           "year": 2008,
-          "n": 69,
-          "pearson_r": 0.4411,
-          "spearman_r": 0.747,
-          "absolute_method_gap": 0.3059,
+          "n": 73,
+          "pearson_r": 0.4531,
+          "spearman_r": 0.7798,
+          "absolute_method_gap": 0.3267,
           "direction_agrees": true
         },
         {
           "year": 2009,
-          "n": 67,
-          "pearson_r": 0.3858,
-          "spearman_r": 0.6202,
-          "absolute_method_gap": 0.2344,
+          "n": 70,
+          "pearson_r": 0.4101,
+          "spearman_r": 0.729,
+          "absolute_method_gap": 0.3189,
           "direction_agrees": true
         },
         {
           "year": 2010,
-          "n": 84,
-          "pearson_r": 0.4138,
-          "spearman_r": 0.7404,
-          "absolute_method_gap": 0.3266,
+          "n": 89,
+          "pearson_r": 0.4011,
+          "spearman_r": 0.6766,
+          "absolute_method_gap": 0.2755,
           "direction_agrees": true
         },
         {
           "year": 2011,
-          "n": 89,
-          "pearson_r": 0.3729,
-          "spearman_r": 0.735,
-          "absolute_method_gap": 0.3621,
+          "n": 93,
+          "pearson_r": 0.381,
+          "spearman_r": 0.763,
+          "absolute_method_gap": 0.382,
           "direction_agrees": true
         },
         {
           "year": 2012,
-          "n": 80,
-          "pearson_r": 0.4025,
-          "spearman_r": 0.7651,
-          "absolute_method_gap": 0.3626,
+          "n": 83,
+          "pearson_r": 0.4092,
+          "spearman_r": 0.7818,
+          "absolute_method_gap": 0.3726,
           "direction_agrees": true
         },
         {
           "year": 2013,
-          "n": 69,
-          "pearson_r": 0.4445,
-          "spearman_r": 0.7798,
-          "absolute_method_gap": 0.3353,
+          "n": 73,
+          "pearson_r": 0.454,
+          "spearman_r": 0.8068,
+          "absolute_method_gap": 0.3529,
           "direction_agrees": true
         },
         {
           "year": 2014,
-          "n": 82,
-          "pearson_r": 0.4018,
-          "spearman_r": 0.7591,
-          "absolute_method_gap": 0.3573,
+          "n": 84,
+          "pearson_r": 0.4065,
+          "spearman_r": 0.7673,
+          "absolute_method_gap": 0.3608,
           "direction_agrees": true
         },
         {
           "year": 2015,
-          "n": 84,
-          "pearson_r": 0.4929,
-          "spearman_r": 0.7873,
-          "absolute_method_gap": 0.2944,
+          "n": 86,
+          "pearson_r": 0.4978,
+          "spearman_r": 0.805,
+          "absolute_method_gap": 0.3072,
           "direction_agrees": true
         },
         {
           "year": 2016,
-          "n": 82,
-          "pearson_r": 0.3851,
-          "spearman_r": 0.6826,
-          "absolute_method_gap": 0.2975,
+          "n": 89,
+          "pearson_r": 0.3921,
+          "spearman_r": 0.7072,
+          "absolute_method_gap": 0.3151,
           "direction_agrees": true
         },
         {
           "year": 2017,
-          "n": 82,
-          "pearson_r": 0.4602,
-          "spearman_r": 0.7695,
-          "absolute_method_gap": 0.3093,
+          "n": 85,
+          "pearson_r": 0.4756,
+          "spearman_r": 0.8026,
+          "absolute_method_gap": 0.3271,
           "direction_agrees": true
         },
         {
           "year": 2018,
-          "n": 87,
-          "pearson_r": 0.4422,
-          "spearman_r": 0.7417,
-          "absolute_method_gap": 0.2995,
+          "n": 88,
+          "pearson_r": 0.4631,
+          "spearman_r": 0.7875,
+          "absolute_method_gap": 0.3244,
           "direction_agrees": true
         },
         {
           "year": 2019,
           "n": 94,
-          "pearson_r": 0.4164,
-          "spearman_r": 0.7434,
-          "absolute_method_gap": 0.327,
+          "pearson_r": 0.4346,
+          "spearman_r": 0.7921,
+          "absolute_method_gap": 0.3575,
           "direction_agrees": true
         },
         {
           "year": 2020,
-          "n": 82,
-          "pearson_r": 0.4718,
-          "spearman_r": 0.7542,
-          "absolute_method_gap": 0.2824,
+          "n": 80,
+          "pearson_r": 0.458,
+          "spearman_r": 0.7124,
+          "absolute_method_gap": 0.2544,
           "direction_agrees": true
         },
         {
           "year": 2021,
-          "n": 82,
-          "pearson_r": 0.4577,
-          "spearman_r": 0.8028,
-          "absolute_method_gap": 0.3451,
+          "n": 87,
+          "pearson_r": 0.4813,
+          "spearman_r": 0.8345,
+          "absolute_method_gap": 0.3532,
           "direction_agrees": true
         },
         {
           "year": 2022,
-          "n": 83,
-          "pearson_r": 0.484,
-          "spearman_r": 0.7952,
-          "absolute_method_gap": 0.3112,
+          "n": 88,
+          "pearson_r": 0.4814,
+          "spearman_r": 0.8099,
+          "absolute_method_gap": 0.3285,
           "direction_agrees": true
         },
         {
           "year": 2023,
-          "n": 70,
-          "pearson_r": 0.5683,
-          "spearman_r": 0.7748,
-          "absolute_method_gap": 0.2065,
+          "n": 77,
+          "pearson_r": 0.4961,
+          "spearman_r": 0.8156,
+          "absolute_method_gap": 0.3195,
           "direction_agrees": true
         }
       ],
@@ -8443,14 +8379,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8586,8 +8522,49 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": null,
-    "results": [],
+    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "results": [
+      {
+        "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
+        "year": 2006,
+        "type": "article",
+        "doi": "https://doi.org/10.3390/ijerph2006030026",
+        "openalex_id": "https://openalex.org/W2151580544",
+        "cited_by_count": 31
+      },
+      {
+        "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
+        "year": 2026,
+        "type": "preprint",
+        "doi": "https://doi.org/10.2139/ssrn.7297638",
+        "openalex_id": "https://openalex.org/W7203551086",
+        "cited_by_count": 0
+      },
+      {
+        "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
+        "year": 2003,
+        "type": "book",
+        "doi": "https://doi.org/10.1596/0-8213-5669-0",
+        "openalex_id": "https://openalex.org/W2504057722",
+        "cited_by_count": 27
+      },
+      {
+        "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
+        "year": 2023,
+        "type": "conference-paper",
+        "doi": "https://doi.org/10.1051/e3sconf/202345101016",
+        "openalex_id": "https://openalex.org/W4388936344",
+        "cited_by_count": 2
+      },
+      {
+        "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
+        "year": 2017,
+        "type": "article",
+        "doi": "https://doi.org/10.1080/13696998.2016.1277228",
+        "openalex_id": "https://openalex.org/W2562498195",
+        "cited_by_count": 43
+      }
+    ],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8595,17 +8572,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "life_expectancy",
-        "unemployment"
+        "infant_mortality",
+        "life_expectancy"
       ],
-      "priority_score": 0.6499,
+      "priority_score": 0.9969,
       "selected_labels": [
-        "Life expectancy at birth (years)",
-        "Unemployment (% of labor force)"
+        "Infant mortality (per 1,000 live births)",
+        "Life expectancy at birth (years)"
       ],
-      "selection_score": 0.216633,
+      "selection_score": 0.19938,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8614,8 +8591,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 74,
-    "next_question": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 75,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
