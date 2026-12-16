@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261215T124343Z",
-  "started_at": "2026-12-15T12:43:04.765946+00:00",
-  "completed_at": "2026-12-15T12:43:43.537410+00:00",
+  "run_id": "20261216T063616Z",
+  "started_at": "2026-12-16T06:35:59.242192+00:00",
+  "completed_at": "2026-12-16T06:36:16.947304+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-15T12:43:04.765946+00:00",
+      "retrieved_at": "2026-12-16T06:35:59.242192+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289969446,
-      "2022": 253867465,
-      "2021": 241917069,
-      "2020": 214912107,
-      "2019": 187066792,
-      "2018": 161072202,
-      "2017": 154178982,
-      "2016": 141205279,
-      "2015": 114192221,
-      "2014": 106965871,
-      "2013": 91832329,
-      "2012": 83573618,
-      "2011": 71353245,
-      "2010": 65492548,
-      "2009": 56719454,
-      "2008": 49348515,
-      "2007": 45526270,
-      "2006": 40597305,
-      "2005": 38089756,
-      "2004": 34090565,
-      "2003": 30681425,
-      "2002": 28832526,
-      "2001": 26213258,
-      "2000": 25618618
+      "2023": 289972617,
+      "2022": 253869223,
+      "2021": 241918272,
+      "2020": 214913036,
+      "2019": 187067504,
+      "2018": 161072872,
+      "2017": 154179264,
+      "2016": 141205675,
+      "2015": 114192630,
+      "2014": 106966116,
+      "2013": 91832443,
+      "2012": 83573851,
+      "2011": 71353395,
+      "2010": 65492639,
+      "2009": 56719872,
+      "2008": 49348623,
+      "2007": 45526507,
+      "2006": 40597721,
+      "2005": 38089926,
+      "2004": 34090799,
+      "2003": 30681406,
+      "2002": 28832539,
+      "2001": 26213561,
+      "2000": 25618727
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 67,
+    "new_topics_in_sample": 68,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10170",
-        "name": "Retinal Diseases and Treatments",
-        "description": "This cluster of papers focuses on research related to age-related macular degeneration (AMD) and diabetic retinopathy. It covers topics such as the role of oxidative stress, vascular endothelial growth factor, complement factor H polymorphism, and choroidal thickness in the pathogenesis and treatment of these diseases. Additionally, it explores the use of intravitreal injections and optical coherence tomography angiography in understanding and managing AMD and diabetic retinopathy.",
-        "works_count": 170937,
-        "field": "Medicine",
-        "subfield": "Ophthalmology",
+        "id": "https://openalex.org/T10795",
+        "name": "Healthcare professionals’ stress and burnout",
+        "description": "This cluster of papers explores the prevalence, causes, and consequences of burnout among healthcare professionals and students, with a focus on physicians. It also delves into the impact of burnout on work-life balance, patient care, job satisfaction, mental health, and interventions to address burnout.",
+        "works_count": 57801,
+        "field": "Health Professions",
+        "subfield": "General Health Professions",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T13478",
-        "name": "Agricultural Extension and Farmer Empowerment",
-        "description": "This cluster of papers covers a wide range of topics related to sustainable agricultural development, including agricultural entrepreneurship, technology adoption, sustainable farming practices, climate change impact on agriculture, rural community empowerment, extension services, food security, small-scale farming, youth participation in agriculture, and gender equality in the agricultural sector.",
-        "works_count": 107509,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "General Agricultural and Biological Sciences",
+        "id": "https://openalex.org/T11465",
+        "name": "Drug-Induced Hepatotoxicity and Protection",
+        "description": "This cluster of papers focuses on the mechanisms, risk factors, biomarkers, and management of drug-induced hepatotoxicity, with a specific emphasis on acetaminophen-induced liver injury. It covers topics such as oxidative stress, mitochondrial dysfunction, HLA genotype associations, idiosyncratic reactions, and the role of liver transplantation in severe cases.",
+        "works_count": 89488,
+        "field": "Pharmacology, Toxicology and Pharmaceutics",
+        "subfield": "Pharmacology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10101",
-        "name": "Cloud Computing and Resource Management",
-        "description": "This cluster of papers covers a wide range of topics related to cloud computing, big data technologies, and data center management. It includes discussions on MapReduce, virtualization, Hadoop, resource management, energy efficiency, scalability, and distributed systems. The papers also address challenges and opportunities in the field of cloud computing and big data.",
-        "works_count": 155411,
-        "field": "Computer Science",
-        "subfield": "Information Systems",
+        "id": "https://openalex.org/T10164",
+        "name": "Quality and Supply Management",
+        "description": "This cluster of papers focuses on developing evidence-informed knowledge in the field of supply chain management. It covers topics such as lean manufacturing, performance measurement, collaborative relationships, total quality management, agile supply chains, information sharing, supplier development, integration strategies, and continuous improvement.",
+        "works_count": 143746,
+        "field": "Engineering",
+        "subfield": "Industrial and Manufacturing Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13474",
-        "name": "Autobiographical and Biographical Writing",
-        "description": "This cluster of papers focuses on the study of life writing, correspondence, and autobiographical practices, including diaries, letters, and digital forms of self-narration. It explores the intersection of identity, narrative methods, and feminist practice within the context of autotheory and ethnography.",
-        "works_count": 645191,
-        "field": "Arts and Humanities",
-        "subfield": "Literature and Literary Theory",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10455",
-        "name": "Foot and Ankle Surgery",
-        "description": "This cluster of papers focuses on the epidemiology, assessment, treatment, and long-term outcomes of ankle injuries and disorders in sports medicine. It covers topics such as ankle sprains, balance tests for injury prediction, ankle arthroplasty, chronic instability, osteochondral lesions, and rehabilitation methods. The papers provide evidence-based insights into the prevalence, risk factors, clinical course, and management strategies for various ankle-related conditions.",
-        "works_count": 134475,
-        "field": "Medicine",
-        "subfield": "Orthopedics and Sports Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11027",
-        "name": "Metabolism and Genetic Disorders",
-        "description": "This cluster of papers covers a wide range of topics related to metabolic disorders and biochemical genetics, including newborn screening, mitochondrial function, carnitine metabolism, phenylketonuria, tandem mass spectrometry, inborn errors of metabolism, tyrosine hydroxylase activity, and tetrahydrobiopterin biosynthesis. The papers discuss various aspects of diagnosis, management, and treatment of these disorders.",
-        "works_count": 95297,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Clinical Biochemistry",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10215",
-        "name": "Semantic Web and Ontologies",
-        "description": "This cluster of papers focuses on the Semantic Web, ontology development, and related technologies such as Linked Data, RDF, OWL, schema matching, SPARQL, and knowledge representation. It covers topics like data integration, description logics, and the use of ontologies for information retrieval and knowledge management.",
-        "works_count": 140099,
-        "field": "Computer Science",
-        "subfield": "Artificial Intelligence",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12345",
-        "name": "Adult and Continuing Education Topics",
-        "description": "This cluster of papers explores the theory and practice of transformative learning in adult education, emphasizing critical perspectives, emotional and cognitive aspects, identity development, and its role in fostering social change. It encompasses a wide range of topics such as reflective practice, professional development, experiential learning, and the intersection with critical theory.",
-        "works_count": 346970,
+        "id": "https://openalex.org/T10446",
+        "name": "Income, Poverty, and Inequality",
+        "description": "This cluster of papers explores the complex relationship between income inequality, poverty dynamics, and human development. It delves into various measurement approaches, including the capability approach, and examines the impact of economic growth, globalization, and social justice on wealth distribution. Additionally, it addresses multidimensional poverty and gender inequality.",
+        "works_count": 175390,
         "field": "Social Sciences",
-        "subfield": "Education",
+        "subfield": "Sociology and Political Science",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10335",
-        "name": "Colorectal Cancer Surgical Treatments",
-        "description": "This cluster of papers represents advancements in the research and treatment of colorectal cancer, focusing on topics such as preoperative and postoperative therapies, laparoscopic surgery, tumor markers, neoadjuvant therapy, and clinical practice guidelines. It covers a wide range of studies related to treatment strategies, surgical techniques, adjuvant therapies, and prognostic factors for colorectal cancer patients.",
-        "works_count": 131950,
+        "id": "https://openalex.org/T10727",
+        "name": "Ultrasound Imaging and Elastography",
+        "description": "This cluster of papers focuses on the advancements in ultrasound elastography techniques for imaging tissue elasticity, including shear wave imaging and acoustic radiation force impulse imaging. The clinical applications of these techniques, particularly in breast lesion diagnosis and muscle stiffness measurement, are extensively explored. Additionally, the cluster covers the use of magnetic resonance elastography for non-invasive mapping of tissue elasticity.",
+        "works_count": 50540,
         "field": "Medicine",
-        "subfield": "Oncology",
+        "subfield": "Radiology, Nuclear Medicine and Imaging",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11760",
-        "name": "Plant responses to elevated CO2",
-        "description": "This cluster of papers explores the impacts of elevated carbon dioxide (CO2) and ozone on plant physiology, including effects on photosynthesis, stomatal conductance, crop yield, nitrogen assimilation, and responses to particulate pollution. The research also addresses the implications for food security and the broader effects of climate change on plant responses.",
-        "works_count": 32638,
+        "id": "https://openalex.org/T11426",
+        "name": "Genetically Modified Organisms Research",
+        "description": "This cluster of papers explores the impact of genetically modified crops in agriculture, covering topics such as food safety, environmental risk assessment, consumer attitudes, pollen-mediated gene flow, and the adoption of biotechnology in developing countries. It also delves into the economic, health, and societal implications of transgenic plants and examines public perceptions of genetically modified foods.",
+        "works_count": 75057,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10402",
-        "name": "Phase Equilibria and Thermodynamics",
-        "description": "This cluster of papers focuses on the use of supercritical fluids for extraction, processing, and thermodynamic property prediction. It covers topics such as equation of state modeling, phase equilibrium determination, polymer synthesis, nanoparticle generation, and the application of green solvents.",
-        "works_count": 111957,
-        "field": "Chemistry",
-        "subfield": "Physical and Theoretical Chemistry",
+        "id": "https://openalex.org/T12577",
+        "name": "Geography and Environmental Studies",
+        "description": "This cluster of papers focuses on the management and conservation of water resources, including topics such as hydrographic basins, environmental conservation, geospatial analysis, climatology, land use planning, erosion control, geoinformatics, sustainable development, remote sensing, and biodiversity preservation.",
+        "works_count": 86720,
+        "field": "Environmental Science",
+        "subfield": "Water Science and Technology",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11742",
-        "name": "Economic Theory and Policy",
-        "description": "This cluster of papers explores the causes and macroeconomic implications of various trends, including income distribution, financial crises, aggregate demand, economic growth, monetary policy, inequality, debt, industrialization, balance of payments, and structural change. The papers analyze long-period trends and their impact on different economies, providing insights into the complex interplay of these factors.",
-        "works_count": 139543,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "General Economics, Econometrics and Finance",
+        "id": "https://openalex.org/T12886",
+        "name": "Historical and Cultural Studies of Poland",
+        "description": "This cluster of papers covers a wide range of topics related to the cultural and social history of Poland and Eastern Europe, including the role of the Polish nobility, religious symbolism in art and architecture, urban and rural development, diplomatic relations, and intellectual movements. It provides insights into the historical linguistics, artistic patronage, traditional architecture, and the rural landscape of the region.",
+        "works_count": 165759,
+        "field": "Arts and Humanities",
+        "subfield": "History",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10629",
+        "name": "Health Policy Implementation Science",
+        "description": "This cluster of papers focuses on the advancement of evidence-based practice implementation in healthcare, with a particular emphasis on implementation science, qualitative research methods, healthcare interventions, behavior change, complex interventions, mixed methods research, fidelity of implementation, knowledge translation, and evidence-based practice. The papers cover a wide range of topics related to improving the quality and effectiveness of healthcare delivery through the rigorous study and application of implementation strategies.",
+        "works_count": 50023,
+        "field": "Health Professions",
+        "subfield": "General Health Professions",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10937",
+        "name": "Telomeres, Telomerase, and Senescence",
+        "description": "This cluster of papers explores the mechanisms and implications of cellular senescence, with a focus on telomere dynamics, tumor suppression, inflammation, DNA damage response, and the potential therapeutic role of senolytics in aging-related diseases.",
+        "works_count": 48788,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Cell Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10410",
+        "name": "COVID-19 epidemiological studies",
+        "description": "This cluster of papers focuses on mathematical modeling, analysis, and forecasting of the transmission dynamics, public health interventions, and epidemiological characteristics of the COVID-19 pandemic. It includes studies on the impact of various factors such as temperature, humidity, social distancing, and travel restrictions on the spread of the virus.",
+        "works_count": 79666,
+        "field": "Mathematics",
+        "subfield": "Modeling and Simulation",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13316",
+        "name": "Crafts, Textile, and Design",
+        "description": "This cluster of papers explores the intersection of craft, activism, and well-being, with a focus on topics such as craftivism, feminism, sustainability, and the preservation of cultural heritage. It delves into the role of handcrafts in promoting social change, individual empowerment, and community engagement, while also examining the therapeutic and creative aspects of activities like knitting and textile art. Additionally, it addresses the evolving significance of DIY culture and its impact on contemporary feminist movements.",
+        "works_count": 164601,
+        "field": "Arts and Humanities",
+        "subfield": "Museology",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,244 +4069,310 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 6,
+        "example_work_ids": [
+          "https://openalex.org/W2488757378",
+          "https://openalex.org/W2119200560",
+          "https://openalex.org/W2161424516",
+          "https://openalex.org/W2789303506",
+          "https://openalex.org/W2181417294"
+        ],
+        "research_question": "How are Healthcare professionals’ stress and burnout and Occupational Health and Burnout connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare professionals’ stress and burnout and Occupational Health and Burnout will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12098",
-            "name": "Rural development and sustainability",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T10966",
+            "name": "Liver physiology and pathology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W2073092594",
+          "https://openalex.org/W2116342732",
+          "https://openalex.org/W3021092633",
+          "https://openalex.org/W2107947237",
+          "https://openalex.org/W2073976519"
+        ],
+        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12704",
+            "name": "Stress and Burnout Research",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W2488757378",
+          "https://openalex.org/W2789303506",
+          "https://openalex.org/W2181417294",
+          "https://openalex.org/W2525395119"
+        ],
+        "research_question": "How are Healthcare professionals’ stress and burnout and Stress and Burnout Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare professionals’ stress and burnout and Stress and Burnout Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10164",
+            "name": "Quality and Supply Management",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10539",
+            "name": "Sustainable Supply Chain Management",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W2070854196",
+          "https://openalex.org/W2113348250",
+          "https://openalex.org/W2059663374",
+          "https://openalex.org/W1998854584"
+        ],
+        "research_question": "How are Quality and Supply Management and Sustainable Supply Chain Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Quality and Supply Management and Sustainable Supply Chain Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10164",
+            "name": "Quality and Supply Management",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10328",
+            "name": "Supply Chain and Inventory Management",
+            "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2169565147",
-          "https://openalex.org/W2491006585",
-          "https://openalex.org/W1984911950"
+          "https://openalex.org/W2070854196",
+          "https://openalex.org/W2113348250",
+          "https://openalex.org/W2059663374"
         ],
-        "research_question": "How are Agricultural Extension and Farmer Empowerment and Rural development and sustainability connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Agricultural Extension and Farmer Empowerment and Rural development and sustainability will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Quality and Supply Management and Supply Chain and Inventory Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Quality and Supply Management and Supply Chain and Inventory Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T10164",
+            "name": "Quality and Supply Management",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13706",
+            "name": "Management and Optimization Techniques",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W1532916860",
+          "https://openalex.org/W1984103729",
+          "https://openalex.org/W2127160769"
+        ],
+        "research_question": "How are Quality and Supply Management and Management and Optimization Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Quality and Supply Management and Management and Optimization Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11805",
-            "name": "Farm Economics and Agricultural Markets",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T10337",
+            "name": "Liver Disease and Transplantation",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2150256003",
+          "https://openalex.org/W2163790438"
+        ],
+        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11635",
+            "name": "Poisoning and overdose treatments",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2150256003",
+          "https://openalex.org/W2163790438"
+        ],
+        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Poisoning and overdose treatments connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Poisoning and overdose treatments will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10843",
+            "name": "Diversity and Career in Medicine",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2153537098",
-          "https://openalex.org/W1971053919"
+          "https://openalex.org/W2119200560",
+          "https://openalex.org/W2046920446"
         ],
-        "research_question": "How are Agricultural Extension and Farmer Empowerment and Farm Economics and Agricultural Markets connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Agricultural Extension and Farmer Empowerment and Farm Economics and Agricultural Markets will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Healthcare professionals’ stress and burnout and Diversity and Career in Medicine connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare professionals’ stress and burnout and Diversity and Career in Medicine will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
-          {
-            "id": "https://openalex.org/T13474",
-            "name": "Autobiographical and Biographical Writing",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11983",
-            "name": "Identity, Memory, and Therapy",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2164559593",
-          "https://openalex.org/W1578993684"
-        ],
-        "research_question": "How are Autobiographical and Biographical Writing and Identity, Memory, and Therapy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Autobiographical and Biographical Writing and Identity, Memory, and Therapy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
           {
             "id": "https://openalex.org/T10446",
             "name": "Income, Poverty, and Inequality",
             "field": "Social Sciences",
             "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1952069475"
-        ],
-        "research_question": "How are Agricultural Extension and Farmer Empowerment and Income, Poverty, and Inequality connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Agricultural Extension and Farmer Empowerment and Income, Poverty, and Inequality will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10987",
-            "name": "Microfinance and Financial Inclusion",
+            "id": "https://openalex.org/T11742",
+            "name": "Economic Theory and Policy",
             "field": "Economics, Econometrics and Finance",
             "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1952069475"
+          "https://openalex.org/W2752384816",
+          "https://openalex.org/W2148501506"
         ],
-        "research_question": "How are Agricultural Extension and Farmer Empowerment and Microfinance and Financial Inclusion connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Agricultural Extension and Farmer Empowerment and Microfinance and Financial Inclusion will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Income, Poverty, and Inequality and Economic Theory and Policy connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Income, Poverty, and Inequality and Economic Theory and Policy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11862",
-            "name": "Agriculture, Land Use, Rural Development",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1984911950"
-        ],
-        "research_question": "How are Agricultural Extension and Farmer Empowerment and Agriculture, Land Use, Rural Development connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Agricultural Extension and Farmer Empowerment and Agriculture, Land Use, Rural Development will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13474",
-            "name": "Autobiographical and Biographical Writing",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13662",
-            "name": "Qualitative research in health",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2164559593"
-        ],
-        "research_question": "How are Autobiographical and Biographical Writing and Qualitative research in health connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Autobiographical and Biographical Writing and Qualitative research in health will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10170",
-            "name": "Retinal Diseases and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10993",
-            "name": "Complement system in diseases",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2113784410"
-        ],
-        "research_question": "How are Retinal Diseases and Treatments and Complement system in diseases connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Retinal Diseases and Treatments and Complement system in diseases will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10170",
-            "name": "Retinal Diseases and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10261",
-            "name": "Genetic Associations and Epidemiology",
+            "id": "https://openalex.org/T11481",
+            "name": "Sulfur Compounds in Biology",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2113784410"
+          "https://openalex.org/W2222772859"
         ],
-        "research_question": "How are Retinal Diseases and Treatments and Genetic Associations and Epidemiology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Retinal Diseases and Treatments and Genetic Associations and Epidemiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Sulfur Compounds in Biology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Sulfur Compounds in Biology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10170",
-            "name": "Retinal Diseases and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10422",
-            "name": "Angiogenesis and VEGF in Cancer",
+            "id": "https://openalex.org/T10294",
+            "name": "Cell death mechanisms and regulation",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2324588265"
+          "https://openalex.org/W2073976519"
         ],
-        "research_question": "How are Retinal Diseases and Treatments and Angiogenesis and VEGF in Cancer connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Retinal Diseases and Treatments and Angiogenesis and VEGF in Cancer will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Drug-Induced Hepatotoxicity and Protection and Cell death mechanisms and regulation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Drug-Induced Hepatotoxicity and Protection and Cell death mechanisms and regulation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4316,16 +4382,7 @@
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
       "topic_links": [],
-      "dataset_search": [
-        {
-          "topic": "Agricultural Extension and Farmer Empowerment",
-          "error": "TimeoutError"
-        },
-        {
-          "topic": "Cloud Computing and Resource Management",
-          "error": "TimeoutError"
-        }
-      ]
+      "dataset_search": []
     }
   },
   "autonomous_research": {
@@ -4337,44 +4394,46 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 20,
-    "new_candidate_leads": 10,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-b03fe6ffa99499e2",
-      "key": "https://openalex.org/T12098|https://openalex.org/T13478",
+      "id": "lead-ea31e12810a50909",
+      "key": "https://openalex.org/T10966|https://openalex.org/T11465",
       "topics": [
         {
-          "id": "https://openalex.org/T13478",
-          "name": "Agricultural Extension and Farmer Empowerment",
-          "field": "Agricultural and Biological Sciences",
+          "id": "https://openalex.org/T11465",
+          "name": "Drug-Induced Hepatotoxicity and Protection",
+          "field": "Pharmacology, Toxicology and Pharmaceutics",
           "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T12098",
-          "name": "Rural development and sustainability",
-          "field": "Social Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T10966",
+          "name": "Liver physiology and pathology",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Agricultural Extension and Farmer Empowerment and Rural development and sustainability associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Extension and Farmer Empowerment and Rural development and sustainability; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W2169565147",
-          "https://openalex.org/W2491006585",
-          "https://openalex.org/W1984911950"
+          "https://openalex.org/W2073092594",
+          "https://openalex.org/W2116342732",
+          "https://openalex.org/W3021092633",
+          "https://openalex.org/W2107947237",
+          "https://openalex.org/W2073976519"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7411,
+      "priority_score": 0.7677,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.589,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4413,31 +4472,251 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-b03fe6ffa99499e2",
-        "key": "https://openalex.org/T12098|https://openalex.org/T13478",
+        "id": "lead-ea31e12810a50909",
+        "key": "https://openalex.org/T10966|https://openalex.org/T11465",
         "topics": [
           {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12098",
-            "name": "Rural development and sustainability",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T10966",
+            "name": "Liver physiology and pathology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Drug-Induced Hepatotoxicity and Protection and Liver physiology and pathology; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 5,
+          "example_work_ids": [
+            "https://openalex.org/W2073092594",
+            "https://openalex.org/W2116342732",
+            "https://openalex.org/W3021092633",
+            "https://openalex.org/W2107947237",
+            "https://openalex.org/W2073976519"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7677,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.589,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-bca7fe835a4bfec5",
+        "key": "https://openalex.org/T10164|https://openalex.org/T10539",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10164",
+            "name": "Quality and Supply Management",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10539",
+            "name": "Sustainable Supply Chain Management",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Agricultural Extension and Farmer Empowerment and Rural development and sustainability associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Extension and Farmer Empowerment and Rural development and sustainability; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Quality and Supply Management and Sustainable Supply Chain Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Quality and Supply Management and Sustainable Supply Chain Management; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W2070854196",
+            "https://openalex.org/W2113348250",
+            "https://openalex.org/W2059663374",
+            "https://openalex.org/W1998854584"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-c2c6ab963804c657",
+        "key": "https://openalex.org/T10795|https://openalex.org/T12704",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12704",
+            "name": "Stress and Burnout Research",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Healthcare professionals’ stress and burnout and Stress and Burnout Research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare professionals’ stress and burnout and Stress and Burnout Research; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W2488757378",
+            "https://openalex.org/W2789303506",
+            "https://openalex.org/W2181417294",
+            "https://openalex.org/W2525395119"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-8c263e4aa32c1f29",
+        "key": "https://openalex.org/T10164|https://openalex.org/T10328",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10164",
+            "name": "Quality and Supply Management",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10328",
+            "name": "Supply Chain and Inventory Management",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Quality and Supply Management and Supply Chain and Inventory Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Quality and Supply Management and Supply Chain and Inventory Management; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2169565147",
-            "https://openalex.org/W2491006585",
-            "https://openalex.org/W1984911950"
+            "https://openalex.org/W2070854196",
+            "https://openalex.org/W2113348250",
+            "https://openalex.org/W2059663374"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4485,30 +4764,176 @@
         }
       },
       {
-        "id": "lead-777e437861333c5b",
-        "key": "https://openalex.org/T11805|https://openalex.org/T13478",
+        "id": "lead-c2008f5b3a5abaa4",
+        "key": "https://openalex.org/T10164|https://openalex.org/T13706",
         "topics": [
           {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10164",
+            "name": "Quality and Supply Management",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11805",
-            "name": "Farm Economics and Agricultural Markets",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T13706",
+            "name": "Management and Optimization Techniques",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Agricultural Extension and Farmer Empowerment and Farm Economics and Agricultural Markets associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Extension and Farmer Empowerment and Farm Economics and Agricultural Markets; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Quality and Supply Management and Management and Optimization Techniques associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Quality and Supply Management and Management and Optimization Techniques; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W1532916860",
+            "https://openalex.org/W1984103729",
+            "https://openalex.org/W2127160769"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-2829e52e1350a650",
+        "key": "https://openalex.org/T10795|https://openalex.org/T12869",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Healthcare professionals’ stress and burnout and Occupational Health and Burnout associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare professionals’ stress and burnout and Occupational Health and Burnout; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 6,
+          "example_work_ids": [
+            "https://openalex.org/W2488757378",
+            "https://openalex.org/W2119200560",
+            "https://openalex.org/W2161424516",
+            "https://openalex.org/W2789303506",
+            "https://openalex.org/W2181417294"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7328,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.639,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-dfacbdc83061ba6e",
+        "key": "https://openalex.org/T10337|https://openalex.org/T11465",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11465",
+            "name": "Drug-Induced Hepatotoxicity and Protection",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10337",
+            "name": "Liver Disease and Transplantation",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Drug-Induced Hepatotoxicity and Protection and Liver Disease and Transplantation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2153537098",
-            "https://openalex.org/W1971053919"
+            "https://openalex.org/W2150256003",
+            "https://openalex.org/W2163790438"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4556,389 +4981,40 @@
         }
       },
       {
-        "id": "lead-24301c06d987c6ee",
-        "key": "https://openalex.org/T10170|https://openalex.org/T10261",
+        "id": "lead-556bbb0fe79b8f20",
+        "key": "https://openalex.org/T10795|https://openalex.org/T10843",
         "topics": [
           {
-            "id": "https://openalex.org/T10170",
-            "name": "Retinal Diseases and Treatments",
-            "field": "Medicine",
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10261",
-            "name": "Genetic Associations and Epidemiology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Retinal Diseases and Treatments and Genetic Associations and Epidemiology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Retinal Diseases and Treatments and Genetic Associations and Epidemiology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2113784410"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-4d7d9eff71e4b42f",
-        "key": "https://openalex.org/T10170|https://openalex.org/T10422",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10170",
-            "name": "Retinal Diseases and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10422",
-            "name": "Angiogenesis and VEGF in Cancer",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Retinal Diseases and Treatments and Angiogenesis and VEGF in Cancer associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Retinal Diseases and Treatments and Angiogenesis and VEGF in Cancer; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2324588265"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-4a901009f86d3a16",
-        "key": "https://openalex.org/T10170|https://openalex.org/T10993",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10170",
-            "name": "Retinal Diseases and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10993",
-            "name": "Complement system in diseases",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Retinal Diseases and Treatments and Complement system in diseases associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Retinal Diseases and Treatments and Complement system in diseases; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2113784410"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-5f4f5fa5d47907a7",
-        "key": "https://openalex.org/T10446|https://openalex.org/T13478",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10446",
-            "name": "Income, Poverty, and Inequality",
+            "id": "https://openalex.org/T10843",
+            "name": "Diversity and Career in Medicine",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Agricultural Extension and Farmer Empowerment and Income, Poverty, and Inequality associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Extension and Farmer Empowerment and Income, Poverty, and Inequality; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Healthcare professionals’ stress and burnout and Diversity and Career in Medicine associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare professionals’ stress and burnout and Diversity and Career in Medicine; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 1,
+          "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1952069475"
+            "https://openalex.org/W2119200560",
+            "https://openalex.org/W2046920446"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.7222,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-268d2376d3c60e34",
-        "key": "https://openalex.org/T10987|https://openalex.org/T13478",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10987",
-            "name": "Microfinance and Financial Inclusion",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Agricultural Extension and Farmer Empowerment and Microfinance and Financial Inclusion associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Extension and Farmer Empowerment and Microfinance and Financial Inclusion; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1952069475"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-190e979356122434",
-        "key": "https://openalex.org/T11862|https://openalex.org/T13478",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13478",
-            "name": "Agricultural Extension and Farmer Empowerment",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11862",
-            "name": "Agriculture, Land Use, Rural Development",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Agricultural Extension and Farmer Empowerment and Agriculture, Land Use, Rural Development associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Extension and Farmer Empowerment and Agriculture, Land Use, Rural Development; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1984911950"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
+          "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4977,8 +5053,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 49,
-      "distinct_hypothesis_keys_seen": 563,
+      "cycles_completed": 50,
+      "distinct_hypothesis_keys_seen": 575,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8367,14 +8443,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8403,6 +8479,57 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "gbif",
+        "name": "Global Biodiversity Information Facility",
+        "domains": [
+          "biology",
+          "ecology",
+          "biodiversity",
+          "environment"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "species",
+          "occurrence",
+          "wildlife",
+          "plants",
+          "animals"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.gbif.org/v1/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
       },
       {
         "id": "openalex",
@@ -8468,17 +8595,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
+        "life_expectancy",
         "unemployment"
       ],
-      "priority_score": 0.6874,
+      "priority_score": 0.6499,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
+        "Life expectancy at birth (years)",
         "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.229133,
+      "selection_score": 0.216633,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8487,8 +8614,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 73,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 74,
+    "next_question": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
