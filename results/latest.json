@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261216T180018Z",
-  "started_at": "2026-12-16T17:59:38.826875+00:00",
-  "completed_at": "2026-12-16T18:00:18.708124+00:00",
+  "run_id": "20261217T001018Z",
+  "started_at": "2026-12-17T00:09:57.160465+00:00",
+  "completed_at": "2026-12-17T00:10:18.011018+00:00",
   "runtime": {
     "python": "3.12.16",
-    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43"
   },
   "research_scope": {
     "start_year": 2000,
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-16T17:59:38.826875+00:00",
+      "retrieved_at": "2026-12-17T00:09:57.160465+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 289973630,
-      "2022": 253870162,
-      "2021": 241919198,
-      "2020": 214913268,
-      "2019": 187067564,
-      "2018": 161073305,
-      "2017": 154179220,
-      "2016": 141205559,
-      "2015": 114192630,
-      "2014": 106920402,
-      "2013": 91832385,
-      "2012": 83573822,
-      "2011": 71353409,
-      "2010": 65492628,
-      "2009": 56719875,
+      "2023": 289973643,
+      "2022": 253870166,
+      "2021": 241919200,
+      "2020": 214913269,
+      "2019": 187067568,
+      "2018": 161073308,
+      "2017": 154179224,
+      "2016": 141205572,
+      "2015": 114192633,
+      "2014": 106920406,
+      "2013": 91832472,
+      "2012": 83573828,
+      "2011": 71353418,
+      "2010": 65492633,
+      "2009": 56719878,
       "2008": 49348625,
-      "2007": 45526519,
-      "2006": 40597734,
-      "2005": 38090076,
-      "2004": 34090802,
-      "2003": 30681405,
-      "2002": 28832553,
-      "2001": 26213562,
-      "2000": 25618731
+      "2007": 45526514,
+      "2006": 40597738,
+      "2005": 38090087,
+      "2004": 34090795,
+      "2003": 30681401,
+      "2002": 28832596,
+      "2001": 26213563,
+      "2000": 25618732
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 69,
+    "new_topics_in_sample": 71,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10157",
-        "name": "Sports Performance and Training",
-        "description": "This cluster of papers covers a wide range of topics in sports science, including training load monitoring, performance analysis, resistance training, physiological demands of soccer, muscle adaptations, high-intensity interval training, neuromuscular fatigue, metabolic responses, and athlete monitoring.",
-        "works_count": 251401,
+        "id": "https://openalex.org/T11033",
+        "name": "Contact Dermatitis and Allergies",
+        "description": "This cluster of papers focuses on skin sensitization and contact allergy research, particularly related to fragrance ingredients, occupational dermatitis, patch testing, allergic contact dermatitis, and the safety assessment of cosmetic products. It covers topics such as risk assessment, epidemiology, and toxicological endpoints in the context of skin sensitization.",
+        "works_count": 82925,
         "field": "Medicine",
-        "subfield": "Orthopedics and Sports Medicine",
+        "subfield": "Dermatology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11324",
-        "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-        "description": "This cluster of papers focuses on the application of Raman spectroscopy, infrared spectroscopy, and related techniques in biomedical research. The papers cover a wide range of topics including protein analysis, tissue diagnosis, glucose monitoring, cancer detection, and chemical imaging for biomedical purposes.",
-        "works_count": 72258,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Biophysics",
+        "id": "https://openalex.org/T12043",
+        "name": "Insect behavior and control techniques",
+        "description": "This cluster of papers focuses on the invasion biology of fruit flies, particularly Drosophila suzukii and Bactrocera species, exploring topics such as their global spread, impact on agriculture, pest management strategies including sterile insect technique and biological control, population dynamics, host plant preferences, and the role of microbiota in their ecology.",
+        "works_count": 69162,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Insect Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10346",
-        "name": "Magnetic confinement fusion research",
-        "description": "This cluster of papers covers a wide range of topics in plasma physics and fusion research, including turbulence, transport, MHD stability, edge localized modes, zonal flows, confinement, neoclassical tearing modes, energetic particles, and diagnostics. The research spans from theoretical modeling to experimental observations in various fusion devices.",
-        "works_count": 179877,
-        "field": "Physics and Astronomy",
-        "subfield": "Nuclear and High Energy Physics",
+        "id": "https://openalex.org/T10447",
+        "name": "Environmental Toxicology and Ecotoxicology",
+        "description": "This cluster of papers focuses on the impact of environmental contaminants, such as pesticides and heavy metals, on aquatic organisms. It explores bioaccumulation, oxidative stress, and the use of biomarkers in assessing the ecological risk and water quality. The research covers a wide range of topics related to aquatic ecotoxicology and the effects of pollutants on marine and freshwater ecosystems.",
+        "works_count": 213771,
+        "field": "Environmental Science",
+        "subfield": "Health, Toxicology and Mutagenesis",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12324",
-        "name": "History of Medicine Studies",
-        "description": "This cluster of papers covers the history of medicine, including ancient medical practices, Islamic medicine, anatomy, Persian medicine, the contributions of historical figures like Galen and Avicenna, neuroscience, surgery, and traditional medicine.",
-        "works_count": 165618,
-        "field": "Arts and Humanities",
-        "subfield": "History",
+        "id": "https://openalex.org/T14508",
+        "name": "Vocational Education and Training",
+        "description": "This cluster of papers focuses on vocational competencies in education and training, covering topics such as workplace-based assessment, digitalization, problem-solving competence, curriculum development, and professional development. It explores various aspects of skill development and competence modeling in vocational and occupational domains.",
+        "works_count": 177144,
+        "field": "Social Sciences",
+        "subfield": "Education",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10459",
-        "name": "Sexual function and dysfunction studies",
-        "description": "This cluster of papers focuses on the epidemiology, risk factors, and management of sexual dysfunction, including erectile dysfunction, female sexual function, hypoactive sexual desire disorder, and the association with cardiovascular disease. It also explores the impact of menopause, psychological interventions, and endothelial function on sexual health. The Global Study of Sexual Attitudes and Behaviors is a prominent research focus.",
-        "works_count": 117304,
-        "field": "Medicine",
-        "subfield": "Psychiatry and Mental health",
+        "id": "https://openalex.org/T12413",
+        "name": "Health and Medical Education",
+        "description": "This cluster of papers covers a wide range of topics related to public health, healthcare systems, epidemiology, social determinants of health, and healthcare quality. It includes discussions on health policy, medical education, health promotion, and global health issues. The papers also address community health, healthcare workforce, and the impact of technology on healthcare delivery.",
+        "works_count": 77089,
+        "field": "Health Professions",
+        "subfield": "General Health Professions",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11872",
-        "name": "Barrier Structure and Function Studies",
-        "description": "This cluster of papers focuses on the structure, function, and dysfunction of the blood-brain barrier, as well as the interactions between astrocytes, endothelial cells, and pericytes in the neurovascular unit. It covers topics such as tight junctions, CNS drug delivery, neurological diseases, and the role of various cell types in maintaining vascular homeostasis.",
-        "works_count": 46203,
-        "field": "Neuroscience",
-        "subfield": "Neurology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11434",
-        "name": "Electrochemical Analysis and Applications",
-        "description": "This cluster of papers focuses on the electrochemical detection of heavy metal ions using various techniques such as anodic stripping voltammetry, bismuth-coated electrodes, and graphene-based sensors. It also explores the use of scanning electrochemical microscopy for nanoscale imaging and the development of sensors for sensitive detection of heavy metal ions in water.",
-        "works_count": 105484,
-        "field": "Chemistry",
-        "subfield": "Electrochemistry",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10547",
-        "name": "Education, Achievement, and Giftedness",
-        "description": "This cluster of papers explores the psychology of achievement motivation and learning, focusing on topics such as self-efficacy, goal orientation, academic emotions, gender differences, interest development, math anxiety, teacher expectations, student engagement, and motivational interventions in educational contexts.",
-        "works_count": 163654,
-        "field": "Psychology",
-        "subfield": "Developmental and Educational Psychology",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11635",
-        "name": "Poisoning and overdose treatments",
-        "description": "This cluster of papers focuses on the management of poisoning and toxic exposures, including surveillance systems for toxic exposures, treatment guidelines for specific poisonings such as methanol and ethylene glycol, pharmacological considerations for substances like bupropion, and the use of interventions like activated charcoal and extracorporeal treatments. It also covers the epidemiology, clinical features, and prognostic signs of various poisonings.",
-        "works_count": 105935,
-        "field": "Medicine",
-        "subfield": "Emergency Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11075",
-        "name": "Insect Resistance and Genetics",
-        "description": "This cluster of papers explores the molecular mechanisms and evolutionary ecology of insect resistance to synthetic and natural xenobiotics, with a focus on Bacillus thuringiensis toxins, RNA interference, P450 enzymes, and the environmental impact of transgenic crops. It covers topics such as mode of action, plant-insect interactions, and the development of insecticide resistance in agricultural pests.",
-        "works_count": 45793,
+        "id": "https://openalex.org/T12412",
+        "name": "Enzyme function and inhibition",
+        "description": "This cluster of papers explores the role of carbonic anhydrases in medicine and biotechnology, focusing on their inhibitors, activators, and their potential therapeutic applications in cancer therapy and CO2 capture. The papers cover a wide range of topics including tumor hypoxia, drug discovery, enzyme structure and function, and the use of carbonic anhydrases as targets for medicinal chemistry.",
+        "works_count": 18325,
         "field": "Biochemistry, Genetics and Molecular Biology",
         "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T12414",
-        "name": "Coastal and Marine Management",
-        "description": "This cluster of papers focuses on the importance of marine spatial planning and ecosystem-based management in achieving sustainable use of marine resources. It addresses topics such as integrated coastal management, ocean governance, the blue economy, cumulative impacts, stakeholder engagement, and the assessment of ecosystem health. The cluster emphasizes the need for a holistic approach to managing marine environments while considering the socioeconomic aspects and aligning with sustainable development goals.",
-        "works_count": 101754,
-        "field": "Environmental Science",
-        "subfield": "Management, Monitoring, Policy and Law",
+        "id": "https://openalex.org/T10132",
+        "name": "Advanced ceramic materials synthesis",
+        "description": "This cluster of papers covers advancements in ceramic materials and processing techniques, with a focus on topics such as spark plasma sintering, high-temperature applications, composite materials, nanocrystalline ceramics, oxidation resistance, porous ceramics, and ultra-high temperature ceramics (UHTCs). The research encompasses the synthesis, consolidation, properties, and applications of ceramic materials for various industrial and aerospace uses.",
+        "works_count": 195782,
+        "field": "Materials Science",
+        "subfield": "Ceramics and Composites",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13024",
-        "name": "Literary Theory and Cultural Hermeneutics",
-        "description": "This cluster of papers covers a wide range of topics related to literary theory, cultural hermeneutics, and critical analysis. It includes discussions on semiotics, post-colonial transformation, feminism, Marxism, narratology, intersectionality, and psychoanalysis. The papers explore the concepts of self and the other, power dynamics, gendered subjectivities, and the impact of colonialism on literature and culture.",
-        "works_count": 153708,
+        "id": "https://openalex.org/T12632",
+        "name": "Visual Culture and Art Theory",
+        "description": "This cluster of papers explores the interdisciplinary study of visual representation and communication, encompassing topics such as visual culture, intermediality, ekphrasis, iconic turn, media studies, sensory studies, cultural studies, art history, semiotics, and photography.",
+        "works_count": 168171,
         "field": "Arts and Humanities",
-        "subfield": "Literature and Literary Theory",
+        "subfield": "Visual Arts and Performing Arts",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11140",
+        "name": "Natural Antidiabetic Agents Studies",
+        "description": "This cluster of papers focuses on the relationship between diabetes and oxidative stress, exploring the mechanisms, potential therapeutic strategies involving antioxidants, and the use of animal models in diabetes research. It also delves into the effects of various medicinal plants and natural compounds on diabetes management.",
+        "works_count": 71519,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13637",
+        "name": "Calpain Protease Function and Regulation",
+        "description": "This cluster of papers explores the role of calpain, a calcium-dependent protease, in regulating various cellular processes such as cell migration, neurodegeneration, apoptosis, and its involvement in diseases including diabetes, cancer, and cardiovascular remodeling. The papers also discuss the structure, activation, and inhibition of calpain as a potential therapeutic target.",
+        "works_count": 5442,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Cell Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10059",
+        "name": "Bone Tissue Engineering Materials",
+        "description": "This cluster of papers focuses on the advances in bone tissue engineering and biomaterials, with a particular emphasis on scaffolds, biomaterials, and tissue engineering techniques for bone regeneration. The research covers topics such as hydroxyapatite, bioceramics, osteoblast adhesion, bioactive glass, polymeric scaffolds, and the role of angiogenesis in bone tissue engineering.",
+        "works_count": 174289,
+        "field": "Engineering",
+        "subfield": "Biomedical Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11734",
+        "name": "Decision Support System Applications",
+        "description": "This cluster of papers covers a wide range of topics related to the management of information systems in business and technology, including information technology, systems analysis and design, accounting information systems, decision support systems, software engineering, artificial intelligence, database management, fuzzy logic, mobile applications, and geographic information systems.",
+        "works_count": 129895,
+        "field": "Business, Management and Accounting",
+        "subfield": "Management Information Systems",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,254 +4069,203 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11177",
-            "name": "Spectroscopy and Quantum Chemical Studies",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13165",
+            "name": "Agricultural safety and regulations",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 7,
+        "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W1992045220",
-          "https://openalex.org/W1572819095",
-          "https://openalex.org/W15668222",
-          "https://openalex.org/W2072443063",
-          "https://openalex.org/W2107735396"
+          "https://openalex.org/W2164320312",
+          "https://openalex.org/W602304841",
+          "https://openalex.org/W314550734",
+          "https://openalex.org/W2066340221",
+          "https://openalex.org/W2594545996"
         ],
-        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Contact Dermatitis and Allergies and Agricultural safety and regulations connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Contact Dermatitis and Allergies and Agricultural safety and regulations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10640",
-            "name": "Spectroscopy and Chemometric Analyses",
-            "field": "Chemistry",
+            "id": "https://openalex.org/T10686",
+            "name": "Effects and risks of endocrine disrupting chemicals",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W1572819095",
-          "https://openalex.org/W15668222",
-          "https://openalex.org/W639767525",
-          "https://openalex.org/W2953361421"
+          "https://openalex.org/W602304841",
+          "https://openalex.org/W314550734",
+          "https://openalex.org/W2594545996",
+          "https://openalex.org/W2618188783"
         ],
-        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Contact Dermatitis and Allergies and Effects and risks of endocrine disrupting chemicals connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Contact Dermatitis and Allergies and Effects and risks of endocrine disrupting chemicals will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10157",
-            "name": "Sports Performance and Training",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T14508",
+            "name": "Vocational Education and Training",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10813",
-            "name": "Sport Psychology and Performance",
-            "field": "Psychology",
+            "id": "https://openalex.org/T12802",
+            "name": "Competency Development and Evaluation",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W4206651290",
-          "https://openalex.org/W1995086071",
-          "https://openalex.org/W2020287812",
-          "https://openalex.org/W2001840036"
+          "https://openalex.org/W2748712201",
+          "https://openalex.org/W1978462441",
+          "https://openalex.org/W2205836760",
+          "https://openalex.org/W2129959732"
         ],
-        "research_question": "How are Sports Performance and Training and Sport Psychology and Performance connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Sports Performance and Training and Sport Psychology and Performance will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Vocational Education and Training and Competency Development and Evaluation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Vocational Education and Training and Competency Development and Evaluation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10346",
-            "name": "Magnetic confinement fusion research",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10592",
-            "name": "Fusion materials and technologies",
-            "field": "Materials Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2149361417",
-          "https://openalex.org/W1974760079",
-          "https://openalex.org/W639796727"
-        ],
-        "research_question": "How are Magnetic confinement fusion research and Fusion materials and technologies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Magnetic confinement fusion research and Fusion materials and technologies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10346",
-            "name": "Magnetic confinement fusion research",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10781",
-            "name": "Low-Pressure Plasma Processing and Diagnostics",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T14072",
+            "name": "Immunotoxicology and immune responses",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1663026269",
-          "https://openalex.org/W2081965316"
+          "https://openalex.org/W2311902495",
+          "https://openalex.org/W1993795069"
         ],
-        "research_question": "How are Magnetic confinement fusion research and Low-Pressure Plasma Processing and Diagnostics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Magnetic confinement fusion research and Low-Pressure Plasma Processing and Diagnostics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Contact Dermatitis and Allergies and Immunotoxicology and immune responses connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Contact Dermatitis and Allergies and Immunotoxicology and immune responses will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10157",
-            "name": "Sports Performance and Training",
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13189",
-            "name": "Physical Education and Training Studies",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2001840036",
-          "https://openalex.org/W2097198989"
-        ],
-        "research_question": "How are Sports Performance and Training and Physical Education and Training Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Sports Performance and Training and Physical Education and Training Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12324",
-            "name": "History of Medicine Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13147",
-            "name": "Ethics and bioethics in healthcare",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2016710541"
-        ],
-        "research_question": "How are History of Medicine Studies and Ethics and bioethics in healthcare connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between History of Medicine Studies and Ethics and bioethics in healthcare will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12324",
-            "name": "History of Medicine Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14134",
-            "name": "Classical Anatomy and Histology",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W3211395341"
-        ],
-        "research_question": "How are History of Medicine Studies and Classical Anatomy and Histology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between History of Medicine Studies and Classical Anatomy and Histology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13126",
-            "name": "Scientific Research and Discoveries",
-            "field": "Physics and Astronomy",
+            "id": "https://openalex.org/T13840",
+            "name": "Chemical Safety and Risk Management",
+            "field": "Chemical Engineering",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2072443063"
+          "https://openalex.org/W2164320312"
         ],
-        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Contact Dermatitis and Allergies and Chemical Safety and Risk Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Contact Dermatitis and Allergies and Chemical Safety and Risk Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10433",
+            "name": "Carcinogens and Genotoxicity Assessment",
             "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2066340221"
+        ],
+        "research_question": "How are Contact Dermatitis and Allergies and Carcinogens and Genotoxicity Assessment connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Contact Dermatitis and Allergies and Carcinogens and Genotoxicity Assessment will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12043",
+            "name": "Insect behavior and control techniques",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11111",
-            "name": "Spectroscopy and Laser Applications",
-            "field": "Chemistry",
+            "id": "https://openalex.org/T10482",
+            "name": "Mathematical and Theoretical Epidemiology and Ecology Models",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W639767525"
+          "https://openalex.org/W2101353772"
         ],
-        "research_question": "How are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Insect behavior and control techniques and Mathematical and Theoretical Epidemiology and Ecology Models connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Insect behavior and control techniques and Mathematical and Theoretical Epidemiology and Ecology Models will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12043",
+            "name": "Insect behavior and control techniques",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2161349824"
+        ],
+        "research_question": "How are Insect behavior and control techniques and Neurobiology and Insect Physiology Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Insect behavior and control techniques and Neurobiology and Insect Physiology Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4338,46 +4287,46 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 20,
-    "new_candidate_leads": 10,
+    "candidate_leads_generated": 18,
+    "new_candidate_leads": 8,
     "selected_next_investigation": {
-      "id": "lead-739a5fa89c23644f",
-      "key": "https://openalex.org/T11177|https://openalex.org/T11324",
+      "id": "lead-53b4baeb7a5a7ec0",
+      "key": "https://openalex.org/T11033|https://openalex.org/T13165",
       "topics": [
         {
-          "id": "https://openalex.org/T11324",
-          "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-          "field": "Biochemistry, Genetics and Molecular Biology",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T11033",
+          "name": "Contact Dermatitis and Allergies",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T11177",
-          "name": "Spectroscopy and Quantum Chemical Studies",
-          "field": "Physics and Astronomy",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T13165",
+          "name": "Agricultural safety and regulations",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Contact Dermatitis and Allergies and Agricultural safety and regulations associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Contact Dermatitis and Allergies and Agricultural safety and regulations; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 7,
+        "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W1992045220",
-          "https://openalex.org/W1572819095",
-          "https://openalex.org/W15668222",
-          "https://openalex.org/W2072443063",
-          "https://openalex.org/W2107735396"
+          "https://openalex.org/W2164320312",
+          "https://openalex.org/W602304841",
+          "https://openalex.org/W314550734",
+          "https://openalex.org/W2066340221",
+          "https://openalex.org/W2594545996"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7866,
+      "priority_score": 0.7677,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.683,
+        "literature_signal": 0.589,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4416,261 +4365,260 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-739a5fa89c23644f",
-        "key": "https://openalex.org/T11177|https://openalex.org/T11324",
+        "id": "lead-53b4baeb7a5a7ec0",
+        "key": "https://openalex.org/T11033|https://openalex.org/T13165",
         "topics": [
           {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11177",
-            "name": "Spectroscopy and Quantum Chemical Studies",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Quantum Chemical Studies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 7,
-          "example_work_ids": [
-            "https://openalex.org/W1992045220",
-            "https://openalex.org/W1572819095",
-            "https://openalex.org/W15668222",
-            "https://openalex.org/W2072443063",
-            "https://openalex.org/W2107735396"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7866,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.683,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-105899a40b295641",
-        "key": "https://openalex.org/T10157|https://openalex.org/T10813",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10157",
-            "name": "Sports Performance and Training",
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10813",
-            "name": "Sport Psychology and Performance",
-            "field": "Psychology",
+            "id": "https://openalex.org/T13165",
+            "name": "Agricultural safety and regulations",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Contact Dermatitis and Allergies and Agricultural safety and regulations associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Contact Dermatitis and Allergies and Agricultural safety and regulations; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 5,
+          "example_work_ids": [
+            "https://openalex.org/W2164320312",
+            "https://openalex.org/W602304841",
+            "https://openalex.org/W314550734",
+            "https://openalex.org/W2066340221",
+            "https://openalex.org/W2594545996"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7677,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.589,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-af311a927fd6809d",
+        "key": "https://openalex.org/T10686|https://openalex.org/T11033",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10686",
+            "name": "Effects and risks of endocrine disrupting chemicals",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Contact Dermatitis and Allergies and Effects and risks of endocrine disrupting chemicals associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Contact Dermatitis and Allergies and Effects and risks of endocrine disrupting chemicals; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W602304841",
+            "https://openalex.org/W314550734",
+            "https://openalex.org/W2594545996",
+            "https://openalex.org/W2618188783"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-29dac026fa6a00b4",
+        "key": "https://openalex.org/T11033|https://openalex.org/T14072",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14072",
+            "name": "Immunotoxicology and immune responses",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Contact Dermatitis and Allergies and Immunotoxicology and immune responses associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Contact Dermatitis and Allergies and Immunotoxicology and immune responses; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2311902495",
+            "https://openalex.org/W1993795069"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-a0078e4352eef777",
+        "key": "https://openalex.org/T12802|https://openalex.org/T14508",
+        "topics": [
+          {
+            "id": "https://openalex.org/T14508",
+            "name": "Vocational Education and Training",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12802",
+            "name": "Competency Development and Evaluation",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Sports Performance and Training and Sport Psychology and Performance associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Sports Performance and Training and Sport Psychology and Performance; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Vocational Education and Training and Competency Development and Evaluation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Vocational Education and Training and Competency Development and Evaluation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W4206651290",
-            "https://openalex.org/W1995086071",
-            "https://openalex.org/W2020287812",
-            "https://openalex.org/W2001840036"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-a98f2ec737ece0b5",
-        "key": "https://openalex.org/T10640|https://openalex.org/T11324",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10640",
-            "name": "Spectroscopy and Chemometric Analyses",
-            "field": "Chemistry",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Chemometric Analyses; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W1572819095",
-            "https://openalex.org/W15668222",
-            "https://openalex.org/W639767525",
-            "https://openalex.org/W2953361421"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-1e475d05901cfd63",
-        "key": "https://openalex.org/T10346|https://openalex.org/T10592",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10346",
-            "name": "Magnetic confinement fusion research",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10592",
-            "name": "Fusion materials and technologies",
-            "field": "Materials Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Magnetic confinement fusion research and Fusion materials and technologies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Magnetic confinement fusion research and Fusion materials and technologies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2149361417",
-            "https://openalex.org/W1974760079",
-            "https://openalex.org/W639796727"
+            "https://openalex.org/W2748712201",
+            "https://openalex.org/W1978462441",
+            "https://openalex.org/W2205836760",
+            "https://openalex.org/W2129959732"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
+        "priority_score": 0.7107,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.529,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4708,29 +4656,99 @@
         }
       },
       {
-        "id": "lead-d1ffc89e64e8a806",
-        "key": "https://openalex.org/T11111|https://openalex.org/T11324",
+        "id": "lead-91b2fe5b2584ac61",
+        "key": "https://openalex.org/T10433|https://openalex.org/T11033",
         "topics": [
           {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10433",
+            "name": "Carcinogens and Genotoxicity Assessment",
             "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Contact Dermatitis and Allergies and Carcinogens and Genotoxicity Assessment associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Contact Dermatitis and Allergies and Carcinogens and Genotoxicity Assessment; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2066340221"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-fe30b3fac766065c",
+        "key": "https://openalex.org/T10482|https://openalex.org/T12043",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12043",
+            "name": "Insect behavior and control techniques",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11111",
-            "name": "Spectroscopy and Laser Applications",
-            "field": "Chemistry",
+            "id": "https://openalex.org/T10482",
+            "name": "Mathematical and Theoretical Epidemiology and Ecology Models",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Spectroscopy and Laser Applications; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Insect behavior and control techniques and Mathematical and Theoretical Epidemiology and Ecology Models associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Insect behavior and control techniques and Mathematical and Theoretical Epidemiology and Ecology Models; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W639767525"
+            "https://openalex.org/W2101353772"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4778,182 +4796,112 @@
         }
       },
       {
-        "id": "lead-2e9c76d552a0cb81",
-        "key": "https://openalex.org/T11324|https://openalex.org/T13126",
+        "id": "lead-74f759b0297267f1",
+        "key": "https://openalex.org/T11033|https://openalex.org/T13840",
         "topics": [
           {
-            "id": "https://openalex.org/T11324",
-            "name": "Spectroscopy Techniques in Biomedical and Chemical Research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T11033",
+            "name": "Contact Dermatitis and Allergies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13840",
+            "name": "Chemical Safety and Risk Management",
+            "field": "Chemical Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Contact Dermatitis and Allergies and Chemical Safety and Risk Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Contact Dermatitis and Allergies and Chemical Safety and Risk Management; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2164320312"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-20e19d938ef2e8a7",
+        "key": "https://openalex.org/T10423|https://openalex.org/T12043",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12043",
+            "name": "Insect behavior and control techniques",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13126",
-            "name": "Scientific Research and Discoveries",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Spectroscopy Techniques in Biomedical and Chemical Research and Scientific Research and Discoveries; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Insect behavior and control techniques and Neurobiology and Insect Physiology Research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Insect behavior and control techniques and Neurobiology and Insect Physiology Research; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2072443063"
+            "https://openalex.org/W2161349824"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": true,
+        "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-9b8393436b82e36e",
-        "key": "https://openalex.org/T12324|https://openalex.org/T13147",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12324",
-            "name": "History of Medicine Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13147",
-            "name": "Ethics and bioethics in healthcare",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are History of Medicine Studies and Ethics and bioethics in healthcare associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between History of Medicine Studies and Ethics and bioethics in healthcare; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2016710541"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-d0023a680f35bced",
-        "key": "https://openalex.org/T12324|https://openalex.org/T14134",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12324",
-            "name": "History of Medicine Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14134",
-            "name": "Classical Anatomy and Histology",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are History of Medicine Studies and Classical Anatomy and Histology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between History of Medicine Studies and Classical Anatomy and Histology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W3211395341"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
+          "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4989,8 +4937,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 51,
-      "distinct_hypothesis_keys_seen": 585,
+      "cycles_completed": 52,
+      "distinct_hypothesis_keys_seen": 593,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8379,43 +8327,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "world_bank_wdi",
-        "name": "World Bank World Development Indicators",
-        "domains": [
-          "economics",
-          "demography",
-          "public_health",
-          "environment",
-          "development"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "literacy",
-          "gross domestic product",
-          "mortality",
-          "unemployment",
-          "health expenditure",
-          "urbanization",
-          "country indicators"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.worldbank.org/v2/",
-        "auth_required": false,
-        "integration_status": "active",
-        "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
       {
         "id": "our_world_in_data",
         "name": "Our World in Data",
@@ -8443,6 +8364,33 @@
         "auth_required": false,
         "integration_status": "catalogued",
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "world_bank_wdi",
+        "name": "World Bank World Development Indicators",
+        "domains": [
+          "economics",
+          "demography",
+          "public_health",
+          "environment",
+          "development"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "literacy",
+          "gross domestic product",
+          "mortality",
+          "unemployment",
+          "health expenditure",
+          "urbanization",
+          "country indicators"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.worldbank.org/v2/",
+        "auth_required": false,
+        "integration_status": "active",
+        "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
         "id": "gbif",
@@ -8522,49 +8470,8 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
-    "results": [
-      {
-        "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
-        "year": 2006,
-        "type": "article",
-        "doi": "https://doi.org/10.3390/ijerph2006030026",
-        "openalex_id": "https://openalex.org/W2151580544",
-        "cited_by_count": 31
-      },
-      {
-        "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
-        "year": 2026,
-        "type": "preprint",
-        "doi": "https://doi.org/10.2139/ssrn.7297638",
-        "openalex_id": "https://openalex.org/W7203551086",
-        "cited_by_count": 0
-      },
-      {
-        "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
-        "year": 2003,
-        "type": "book",
-        "doi": "https://doi.org/10.1596/0-8213-5669-0",
-        "openalex_id": "https://openalex.org/W2504057722",
-        "cited_by_count": 27
-      },
-      {
-        "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
-        "year": 2023,
-        "type": "conference-paper",
-        "doi": "https://doi.org/10.1051/e3sconf/202345101016",
-        "openalex_id": "https://openalex.org/W4388936344",
-        "cited_by_count": 2
-      },
-      {
-        "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
-        "year": 2017,
-        "type": "article",
-        "doi": "https://doi.org/10.1080/13696998.2016.1277228",
-        "openalex_id": "https://openalex.org/W2562498195",
-        "cited_by_count": 43
-      }
-    ],
+    "query_url": null,
+    "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8572,17 +8479,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
-        "life_expectancy"
+        "life_expectancy",
+        "urban_population"
       ],
-      "priority_score": 0.9969,
+      "priority_score": 0.9941,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
-        "Life expectancy at birth (years)"
+        "Life expectancy at birth (years)",
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.19938,
+      "selection_score": 0.19882,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8591,8 +8498,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 75,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 76,
+    "next_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
