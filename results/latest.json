@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261218T094201Z",
-  "started_at": "2026-12-18T09:41:41.220376+00:00",
-  "completed_at": "2026-12-18T09:42:01.111526+00:00",
+  "run_id": "20261218T161746Z",
+  "started_at": "2026-12-18T16:17:28.517361+00:00",
+  "completed_at": "2026-12-18T16:17:46.879394+00:00",
   "runtime": {
     "python": "3.12.16",
-    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
+    "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43"
   },
   "research_scope": {
     "start_year": 2000,
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-18T09:41:41.220376+00:00",
+      "retrieved_at": "2026-12-18T16:17:28.517361+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290011897,
-      "2022": 253892940,
-      "2021": 241936400,
-      "2020": 214927137,
-      "2019": 187079181,
-      "2018": 161080080,
-      "2017": 154184682,
-      "2016": 141209574,
-      "2015": 114211100,
-      "2014": 106927203,
-      "2013": 91835908,
-      "2012": 83577638,
-      "2011": 71355652,
-      "2010": 65493319,
-      "2009": 56722059,
-      "2008": 49350474,
-      "2007": 45526855,
-      "2006": 40600971,
-      "2005": 38089646,
-      "2004": 34090218,
-      "2003": 30681000,
-      "2002": 28832368,
-      "2001": 26218266,
-      "2000": 25619141
+      "2023": 290015666,
+      "2022": 253895107,
+      "2021": 241938863,
+      "2020": 214929519,
+      "2019": 187080364,
+      "2018": 161081004,
+      "2017": 154187554,
+      "2016": 141220954,
+      "2015": 114211644,
+      "2014": 106928606,
+      "2013": 91837404,
+      "2012": 83579053,
+      "2011": 71356758,
+      "2010": 65494017,
+      "2009": 56723758,
+      "2008": 49350547,
+      "2007": 45527000,
+      "2006": 40601177,
+      "2005": 38089891,
+      "2004": 34090238,
+      "2003": 30681125,
+      "2002": 28832410,
+      "2001": 26218267,
+      "2000": 25619143
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 69,
+    "new_topics_in_sample": 74,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10023",
-        "name": "Schizophrenia research and treatment",
-        "description": "This cluster of papers focuses on the research, treatment, and various aspects of schizophrenia, including the effectiveness of antipsychotic drugs, neurocognitive deficits, genetic association studies, metabolic syndrome, neurodevelopmental models, cognitive therapy, social cognition, prodromal symptoms, dopamine dysfunction, and neuroanatomical abnormalities in individuals with schizophrenia.",
-        "works_count": 286179,
+        "id": "https://openalex.org/T11189",
+        "name": "Transplantation: Methods and Outcomes",
+        "description": "This cluster of papers covers advancements in organ transplantation, including lung and heart transplants, rejection mechanisms such as allograft vasculopathy and bronchiolitis obliterans syndrome, the use of ex vivo perfusion, primary graft dysfunction, and donor selection criteria. It also discusses immunosuppressive therapy and its impact on post-transplant outcomes.",
+        "works_count": 102498,
         "field": "Medicine",
-        "subfield": "Psychiatry and Mental health",
+        "subfield": "Surgery",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10434",
-        "name": "Chromosomal and Genetic Variations",
-        "description": "This cluster of papers explores the evolution of plant genomes, with a focus on polyploidy, transposable elements, small RNAs, and the role of repetitive elements. It investigates the impact of genome duplication on genetic diversity, speciation, and epigenetic regulation, shedding light on the evolutionary significance of these processes in plants.",
-        "works_count": 146990,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Genetics",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10013",
-        "name": "Asymmetric Synthesis and Catalysis",
-        "description": "This cluster of papers covers recent advances in asymmetric catalysis, including organocatalysis, enantioselective reactions, chiral catalysts, asymmetric synthesis, C-C bond formation, spirooxindoles, hydrogen bonding, transition metal catalysis, quaternary stereocenters, and cascade reactions.",
-        "works_count": 139161,
-        "field": "Chemistry",
-        "subfield": "Organic Chemistry",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13988",
-        "name": "Public Administration and Governance",
-        "description": "This cluster of papers covers a wide range of topics related to public policy, governance, and political systems. It includes discussions on democracy, legislation, statecraft, constitutional law, social justice, human rights, and the role of bureaucracy in governance. The papers also explore the impact of presidential government systems and analyze the evolution of public service and new right policies.",
-        "works_count": 206466,
-        "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12421",
-        "name": "Adrenal Hormones and Disorders",
-        "description": "This cluster of papers focuses on the diagnosis and management of adrenal insufficiency, particularly in the context of septic shock and autoimmune polyendocrine syndrome. It covers topics such as corticosteroid therapy, hydrocortisone treatment, AIRE gene mutations, cortisol response, and the impact on the hypothalamic-pituitary-adrenal axis. The research also delves into glucocorticoid replacement, autoimmune disorders, and endocrine dysfunction.",
-        "works_count": 90141,
-        "field": "Medicine",
-        "subfield": "Endocrinology, Diabetes and Metabolism",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10529",
-        "name": "Stress Responses and Cortisol",
-        "description": "This cluster of papers explores the effects of stress on brain function, behavior, and cognition, with a focus on the role of cortisol, neurobiology, and the HPA axis. It covers topics such as the impact of stress on the immune system, neuroendocrine regulation, and the association between stress and disorders like depression. The research also delves into the neurobiology of resilience, hippocampal volume reduction, and the long-term consequences of prenatal stress.",
-        "works_count": 84197,
+        "id": "https://openalex.org/T11094",
+        "name": "Face Recognition and Perception",
+        "description": "This cluster of papers explores the neural mechanisms underlying face perception, recognition, and emotional expression processing in the human brain. It delves into topics such as the distributed cortical network for face perception, functional compartmentalization in the ventral temporal cortex, and the role of social cognition in facial identity and emotion recognition. The use of fMRI data and multivariate pattern analysis is prominent in decoding mental states and visual contents from brain activity.",
+        "works_count": 48190,
         "field": "Neuroscience",
-        "subfield": "Behavioral Neuroscience",
+        "subfield": "Cognitive Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10572",
-        "name": "Geophysical and Geoelectrical Methods",
-        "description": "This cluster of papers covers advancements in geophysical exploration and monitoring techniques, including topics such as electrical resistivity tomography, magnetotelluric imaging, geophysical inversion, hydrogeophysical characterization, marine electromagnetic methods, spectral induced polarization, seismic tomography, geoelectrical signatures, subsurface solute transport, and groundwater exploration.",
-        "works_count": 135448,
+        "id": "https://openalex.org/T13177",
+        "name": "Geological and Geophysical Studies",
+        "description": "This cluster of papers focuses on the geological and plate tectonic evolution of the South China Sea, including topics such as Cenozoic rifting, crustal structure, seafloor spreading, and sedimentary evolution. It explores the tectonic models, volcanic activity, and the development of marginal basins in the region.",
+        "works_count": 194735,
         "field": "Earth and Planetary Sciences",
-        "subfield": "Geophysics",
+        "subfield": "Geology",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12755",
-        "name": "Legal Education and Practice Innovations",
-        "description": "This cluster of papers explores the impact of legal education on society, professionals, and access to justice. It delves into topics such as the health impacts of welfare rights advice, lawyer wellbeing, professionalism, ethical codes, and social exclusion. Additionally, it investigates civil justice problems and the role of clinical legal education in addressing societal issues.",
-        "works_count": 142547,
+        "id": "https://openalex.org/T10053",
+        "name": "International Relations and Foreign Policy",
+        "description": "This cluster of papers encompasses a wide range of topics related to international relations, including power dynamics, the role of international institutions and global governance, the influence of norms and soft power, the security dilemma, international law and diplomacy, globalization, and hegemonic structures. The papers explore various theoretical perspectives and empirical case studies to understand the complexities of interactions between states and non-state actors in the global arena.",
+        "works_count": 447361,
         "field": "Social Sciences",
-        "subfield": "Law",
+        "subfield": "Political Science and International Relations",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11551",
-        "name": "Infective Endocarditis Diagnosis and Management",
-        "description": "This cluster of papers covers the management, diagnosis, treatment, epidemiology, and prophylaxis of infective endocarditis. It includes discussions on surgical approaches, complications, bacteremia, and guidelines for the diagnosis and antibiotic treatment. The cluster also explores the association between Streptococcus gallolyticus infection and colorectal cancer.",
-        "works_count": 57995,
+        "id": "https://openalex.org/T11085",
+        "name": "Fungal Biology and Applications",
+        "description": "This cluster of papers explores the medicinal properties of mushrooms, focusing on their potential as antitumor and immunomodulating agents. It covers topics such as antioxidant activity, polysaccharides, cancer therapy, nutritional value, and specific mushroom species like Ganoderma lucidum. The research delves into the pharmacological potential and biological activities of these mushrooms.",
+        "works_count": 84480,
         "field": "Medicine",
-        "subfield": "Cardiology and Cardiovascular Medicine",
+        "subfield": "Pharmacology (medical)",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11247",
-        "name": "Plant nutrient uptake and metabolism",
-        "description": "This cluster of papers explores the mechanisms of nutrient uptake, including nitrogen and phosphorus, in plants, focusing on root architecture, sugar signaling, nutrient sensing, and genetic regulation. It delves into the complex pathways involved in plant nutrient acquisition and the impact on plant development and metabolism.",
-        "works_count": 57298,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "id": "https://openalex.org/T11908",
+        "name": "Protein Interaction Studies and Fluorescence Analysis",
+        "description": "This cluster of papers focuses on the structural and functional aspects of protein binding specificity, particularly in human serum albumin. The research encompasses various techniques such as fluorescence spectroscopy, crystallographic analysis, and molecular docking to investigate drug interactions, antioxidant properties, fatty acid binding, and plasma protein binding. The studies provide insights into the molecular mechanisms underlying protein-ligand interactions and their implications for drug development and therapeutic potential.",
+        "works_count": 39006,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11545",
-        "name": "Advanced Banach Space Theory",
-        "description": "This cluster of papers covers a wide range of topics in the theory of Banach spaces and operators, including functional analysis, topological vector spaces, holomorphic functions, summing operators, Bohr inequality, Lipschitz functions, geometric aspects, and approximation theory.",
-        "works_count": 107447,
-        "field": "Mathematics",
-        "subfield": "Mathematical Physics",
+        "id": "https://openalex.org/T10025",
+        "name": "Black Holes and Theoretical Physics",
+        "description": "This cluster of papers focuses on the holographic derivation of field theories and gravity, particularly in the context of string theory, quantum entanglement, black holes, AdS/CFT correspondence, supergravity, and conformal symmetry. It explores various aspects such as viscosity, entropy, enthalpy, and the thermodynamics of black holes in the holographic context.",
+        "works_count": 157971,
+        "field": "Physics and Astronomy",
+        "subfield": "Nuclear and High Energy Physics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10718",
-        "name": "Political Philosophy and Ethics",
-        "description": "This cluster of papers explores theoretical perspectives on global justice, including discussions on human rights, cosmopolitanism, equality, distributive justice, democratic theory, Rawlsian justice, multiculturalism, social responsibility, and international law.",
-        "works_count": 129818,
-        "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
+        "id": "https://openalex.org/T13068",
+        "name": "Ancient Mediterranean Archaeology and History",
+        "description": "This cluster of papers focuses on archaeological studies of ancient Mediterranean civilizations, with a particular emphasis on pottery production, cultural exchange, the Roman economy, Cyprus, the Hellenistic period, urbanization, and the Bronze Age. The papers cover a wide range of topics including pollen sequences, production centers, olive cultivation, religious practices, and societal changes in various ancient Mediterranean regions.",
+        "works_count": 319688,
+        "field": "Arts and Humanities",
+        "subfield": "Archeology (arts and humanities)",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10954",
+        "name": "Peripheral Nerve Disorders",
+        "description": "This cluster of papers focuses on the diagnosis and management of carpal tunnel syndrome, including electrodiagnostic studies, neurophysiological grading scales, ultrasound and MRI measurements, nerve conduction studies, and imaging of peripheral nerves. It also covers related conditions such as thoracic outlet syndrome, pudendal neuralgia, and ulnar neuropathy.",
+        "works_count": 77019,
+        "field": "Medicine",
+        "subfield": "Clinical Neurology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12441",
+        "name": "Porphyrin Metabolism and Disorders",
+        "description": "This cluster of papers explores the molecular mechanisms of heme biosynthesis, including the catalysis by cobalamin-dependent enzymes, genetic mutations leading to porphyrias, microbial production of vitamin B12, and the use of RNA interference therapy and liver transplantation for the treatment of related disorders. It also delves into metabolic engineering and genomic analysis related to heme biosynthesis pathways.",
+        "works_count": 26034,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10763",
+        "name": "Digital Transformation in Industry",
+        "description": "This cluster of papers focuses on the digital transformation of manufacturing systems, with an emphasis on Industry 4.0 technologies such as Digital Twin, Smart Manufacturing, Cyber-Physical Systems, Big Data, and Internet of Things. It explores the integration of these technologies to improve sustainability, lean production, supply chain management, and the development of maturity models for assessing readiness and maturity in manufacturing enterprises.",
+        "works_count": 110484,
+        "field": "Engineering",
+        "subfield": "Industrial and Manufacturing Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13151",
+        "name": "Corporate Strategy and Business Model Case Studies",
+        "description": "This cluster of papers covers a wide range of topics related to strategic management and innovation in business, including the application of frameworks like Blue Ocean Strategy and Lean Startup, the importance of value proposition design, digital transformation, entrepreneurship, and market analysis. It explores the impact of various forces on business strategy and the role of innovation in driving business success.",
+        "works_count": 225869,
+        "field": "Business, Management and Accounting",
+        "subfield": "Strategy and Management",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,233 +4069,138 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12308",
-            "name": "Mental Health and Psychiatry",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11448",
+            "name": "Face recognition and analysis",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W2140606211",
-          "https://openalex.org/W2159155203",
-          "https://openalex.org/W2085360366",
-          "https://openalex.org/W1995362640",
-          "https://openalex.org/W1616286551"
+          "https://openalex.org/W2123341385",
+          "https://openalex.org/W2101790396",
+          "https://openalex.org/W2019111214",
+          "https://openalex.org/W2098958400",
+          "https://openalex.org/W2171441239"
         ],
-        "research_question": "How are Schizophrenia research and treatment and Mental Health and Psychiatry connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Schizophrenia research and treatment and Mental Health and Psychiatry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Face Recognition and Perception and Face recognition and analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Face Recognition and Perception and Face recognition and analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13988",
-            "name": "Public Administration and Governance",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10344",
-            "name": "Management and Organizational Studies",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W4256717299",
-          "https://openalex.org/W1980685039"
-        ],
-        "research_question": "How are Public Administration and Governance and Management and Organizational Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Public Administration and Governance and Management and Organizational Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10261",
-            "name": "Genetic Associations and Epidemiology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2101357408",
-          "https://openalex.org/W2098597355"
-        ],
-        "research_question": "How are Schizophrenia research and treatment and Genetic Associations and Epidemiology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Schizophrenia research and treatment and Genetic Associations and Epidemiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10056",
-            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
             "field": "Neuroscience",
             "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11118",
+            "name": "Evolutionary Psychology and Human Behavior",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W2123341385",
+          "https://openalex.org/W2101790396",
+          "https://openalex.org/W1963945289",
+          "https://openalex.org/W2171441239"
+        ],
+        "research_question": "How are Face Recognition and Perception and Evolutionary Psychology and Human Behavior connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Face Recognition and Perception and Evolutionary Psychology and Human Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10667",
+            "name": "Emotion and Mood Recognition",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2101357408",
-          "https://openalex.org/W1995362640"
+          "https://openalex.org/W2268421884",
+          "https://openalex.org/W2098958400"
         ],
-        "research_question": "How are Schizophrenia research and treatment and Neurotransmitter Receptor Influence on Behavior connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Schizophrenia research and treatment and Neurotransmitter Receptor Influence on Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Face Recognition and Perception and Emotion and Mood Recognition connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Face Recognition and Perception and Emotion and Mood Recognition will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10013",
-            "name": "Asymmetric Synthesis and Catalysis",
-            "field": "Chemistry",
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10057",
+            "name": "Face and Expression Recognition",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10404",
-            "name": "Enzyme Catalysis and Immobilization",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1972502496"
+          "https://openalex.org/W2019111214"
         ],
-        "research_question": "How are Asymmetric Synthesis and Catalysis and Enzyme Catalysis and Immobilization connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Asymmetric Synthesis and Catalysis and Enzyme Catalysis and Immobilization will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Face Recognition and Perception and Face and Expression Recognition connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Face Recognition and Perception and Face and Expression Recognition will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10434",
-            "name": "Chromosomal and Genetic Variations",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10184",
-            "name": "Plant Molecular Biology Research",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1494075612"
-        ],
-        "research_question": "How are Chromosomal and Genetic Variations and Plant Molecular Biology Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Chromosomal and Genetic Variations and Plant Molecular Biology Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10434",
-            "name": "Chromosomal and Genetic Variations",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12828",
-            "name": "Plant Genetic and Mutation Studies",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2014704298"
-        ],
-        "research_question": "How are Chromosomal and Genetic Variations and Plant Genetic and Mutation Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Chromosomal and Genetic Variations and Plant Genetic and Mutation Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13988",
-            "name": "Public Administration and Governance",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11805",
-            "name": "Farm Economics and Agricultural Markets",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T11454",
+            "name": "Cultural Differences and Values",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1987704812"
+          "https://openalex.org/W2268421884"
         ],
-        "research_question": "How are Public Administration and Governance and Farm Economics and Agricultural Markets connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Public Administration and Governance and Farm Economics and Agricultural Markets will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Face Recognition and Perception and Cultural Differences and Values connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Face Recognition and Perception and Cultural Differences and Values will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13988",
-            "name": "Public Administration and Governance",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12837",
-            "name": "American Environmental and Regional History",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1987704812"
-        ],
-        "research_question": "How are Public Administration and Governance and American Environmental and Regional History connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Public Administration and Governance and American Environmental and Regional History will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
             "id": "https://openalex.org/T12848",
@@ -4306,34 +4211,58 @@
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2140606211"
+          "https://openalex.org/W1963945289"
         ],
-        "research_question": "How are Schizophrenia research and treatment and Psychological Testing and Assessment connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Schizophrenia research and treatment and Psychological Testing and Assessment will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Face Recognition and Perception and Psychological Testing and Assessment connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Face Recognition and Perception and Psychological Testing and Assessment will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
+            "id": "https://openalex.org/T11189",
+            "name": "Transplantation: Methods and Outcomes",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12553",
-            "name": "Psychedelics and Drug Studies",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11725",
+            "name": "Immunodeficiency and Autoimmune Disorders",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2028884770"
+          "https://openalex.org/W2142261360"
         ],
-        "research_question": "How are Schizophrenia research and treatment and Psychedelics and Drug Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Schizophrenia research and treatment and Psychedelics and Drug Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Transplantation: Methods and Outcomes and Immunodeficiency and Autoimmune Disorders connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Transplantation: Methods and Outcomes and Immunodeficiency and Autoimmune Disorders will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11189",
+            "name": "Transplantation: Methods and Outcomes",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10858",
+            "name": "Clinical Nutrition and Gastroenterology",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2028558343"
+        ],
+        "research_question": "How are Transplantation: Methods and Outcomes and Clinical Nutrition and Gastroenterology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Transplantation: Methods and Outcomes and Clinical Nutrition and Gastroenterology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4355,36 +4284,36 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 21,
-    "new_candidate_leads": 10,
+    "candidate_leads_generated": 18,
+    "new_candidate_leads": 8,
     "selected_next_investigation": {
-      "id": "lead-a0553fbea6caa059",
-      "key": "https://openalex.org/T10023|https://openalex.org/T12308",
+      "id": "lead-777e76394569e1c1",
+      "key": "https://openalex.org/T11094|https://openalex.org/T11448",
       "topics": [
         {
-          "id": "https://openalex.org/T10023",
-          "name": "Schizophrenia research and treatment",
-          "field": "Medicine",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T11094",
+          "name": "Face Recognition and Perception",
+          "field": "Neuroscience",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T12308",
-          "name": "Mental Health and Psychiatry",
-          "field": "Arts and Humanities",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T11448",
+          "name": "Face recognition and analysis",
+          "field": "Computer Science",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Schizophrenia research and treatment and Mental Health and Psychiatry associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Schizophrenia research and treatment and Mental Health and Psychiatry; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Face recognition and analysis associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Face recognition and analysis; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
         "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W2140606211",
-          "https://openalex.org/W2159155203",
-          "https://openalex.org/W2085360366",
-          "https://openalex.org/W1995362640",
-          "https://openalex.org/W1616286551"
+          "https://openalex.org/W2123341385",
+          "https://openalex.org/W2101790396",
+          "https://openalex.org/W2019111214",
+          "https://openalex.org/W2098958400",
+          "https://openalex.org/W2171441239"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
@@ -4433,33 +4362,33 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-a0553fbea6caa059",
-        "key": "https://openalex.org/T10023|https://openalex.org/T12308",
+        "id": "lead-777e76394569e1c1",
+        "key": "https://openalex.org/T11094|https://openalex.org/T11448",
         "topics": [
           {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12308",
-            "name": "Mental Health and Psychiatry",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11448",
+            "name": "Face recognition and analysis",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Schizophrenia research and treatment and Mental Health and Psychiatry associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Schizophrenia research and treatment and Mental Health and Psychiatry; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Face recognition and analysis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Face recognition and analysis; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 5,
           "example_work_ids": [
-            "https://openalex.org/W2140606211",
-            "https://openalex.org/W2159155203",
-            "https://openalex.org/W2085360366",
-            "https://openalex.org/W1995362640",
-            "https://openalex.org/W1616286551"
+            "https://openalex.org/W2123341385",
+            "https://openalex.org/W2101790396",
+            "https://openalex.org/W2019111214",
+            "https://openalex.org/W2098958400",
+            "https://openalex.org/W2171441239"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4507,241 +4436,173 @@
         }
       },
       {
-        "id": "lead-14884ced8e563b84",
-        "key": "https://openalex.org/T10023|https://openalex.org/T10056",
+        "id": "lead-e390216e05946bfe",
+        "key": "https://openalex.org/T11094|https://openalex.org/T11118",
         "topics": [
           {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10056",
-            "name": "Neurotransmitter Receptor Influence on Behavior",
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
             "field": "Neuroscience",
             "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Schizophrenia research and treatment and Neurotransmitter Receptor Influence on Behavior associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Schizophrenia research and treatment and Neurotransmitter Receptor Influence on Behavior; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2101357408",
-            "https://openalex.org/W1995362640"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-fe51d54e8dcb4897",
-        "key": "https://openalex.org/T10023|https://openalex.org/T10261",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10261",
-            "name": "Genetic Associations and Epidemiology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Schizophrenia research and treatment and Genetic Associations and Epidemiology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Schizophrenia research and treatment and Genetic Associations and Epidemiology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2101357408",
-            "https://openalex.org/W2098597355"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-c1e69f9c4c151c3b",
-        "key": "https://openalex.org/T10013|https://openalex.org/T10404",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10013",
-            "name": "Asymmetric Synthesis and Catalysis",
-            "field": "Chemistry",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10404",
-            "name": "Enzyme Catalysis and Immobilization",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Asymmetric Synthesis and Catalysis and Enzyme Catalysis and Immobilization associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Asymmetric Synthesis and Catalysis and Enzyme Catalysis and Immobilization; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1972502496"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-d6bfefebad14114c",
-        "key": "https://openalex.org/T10023|https://openalex.org/T12553",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12553",
-            "name": "Psychedelics and Drug Studies",
+            "id": "https://openalex.org/T11118",
+            "name": "Evolutionary Psychology and Human Behavior",
             "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Schizophrenia research and treatment and Psychedelics and Drug Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Schizophrenia research and treatment and Psychedelics and Drug Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Evolutionary Psychology and Human Behavior associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Evolutionary Psychology and Human Behavior; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W2123341385",
+            "https://openalex.org/W2101790396",
+            "https://openalex.org/W1963945289",
+            "https://openalex.org/W2171441239"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-13cde65754078a9f",
+        "key": "https://openalex.org/T10667|https://openalex.org/T11094",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10667",
+            "name": "Emotion and Mood Recognition",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Emotion and Mood Recognition associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Emotion and Mood Recognition; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2268421884",
+            "https://openalex.org/W2098958400"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-c8ef295690816539",
+        "key": "https://openalex.org/T10057|https://openalex.org/T11094",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10057",
+            "name": "Face and Expression Recognition",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Face and Expression Recognition associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Face and Expression Recognition; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2028884770"
+            "https://openalex.org/W2019111214"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4789,14 +4650,84 @@
         }
       },
       {
-        "id": "lead-3d9a3eba2e220616",
-        "key": "https://openalex.org/T10023|https://openalex.org/T12848",
+        "id": "lead-58697e20d126af62",
+        "key": "https://openalex.org/T11094|https://openalex.org/T11454",
         "topics": [
           {
-            "id": "https://openalex.org/T10023",
-            "name": "Schizophrenia research and treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11454",
+            "name": "Cultural Differences and Values",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Cultural Differences and Values associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Cultural Differences and Values; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2268421884"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-82f3fe70939ffab6",
+        "key": "https://openalex.org/T11094|https://openalex.org/T12848",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11094",
+            "name": "Face Recognition and Perception",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
             "id": "https://openalex.org/T12848",
@@ -4805,13 +4736,13 @@
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Schizophrenia research and treatment and Psychological Testing and Assessment associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Schizophrenia research and treatment and Psychological Testing and Assessment; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Face Recognition and Perception and Psychological Testing and Assessment associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Face Recognition and Perception and Psychological Testing and Assessment; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2140606211"
+            "https://openalex.org/W1963945289"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4859,43 +4790,42 @@
         }
       },
       {
-        "id": "lead-6ee06aca295f721f",
-        "key": "https://openalex.org/T10344|https://openalex.org/T13988",
+        "id": "lead-fcde5ba4789d2a51",
+        "key": "https://openalex.org/T11189|https://openalex.org/T11725",
         "topics": [
           {
-            "id": "https://openalex.org/T13988",
-            "name": "Public Administration and Governance",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11189",
+            "name": "Transplantation: Methods and Outcomes",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10344",
-            "name": "Management and Organizational Studies",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11725",
+            "name": "Immunodeficiency and Autoimmune Disorders",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Public Administration and Governance and Management and Organizational Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Public Administration and Governance and Management and Organizational Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Transplantation: Methods and Outcomes and Immunodeficiency and Autoimmune Disorders associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Transplantation: Methods and Outcomes and Immunodeficiency and Autoimmune Disorders; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W4256717299",
-            "https://openalex.org/W1980685039"
+            "https://openalex.org/W2142261360"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4930,29 +4860,29 @@
         }
       },
       {
-        "id": "lead-d42aa25417f579f7",
-        "key": "https://openalex.org/T10434|https://openalex.org/T12828",
+        "id": "lead-1cc7f9770f2aab51",
+        "key": "https://openalex.org/T10858|https://openalex.org/T11189",
         "topics": [
           {
-            "id": "https://openalex.org/T10434",
-            "name": "Chromosomal and Genetic Variations",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11189",
+            "name": "Transplantation: Methods and Outcomes",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12828",
-            "name": "Plant Genetic and Mutation Studies",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10858",
+            "name": "Clinical Nutrition and Gastroenterology",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Chromosomal and Genetic Variations and Plant Genetic and Mutation Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Chromosomal and Genetic Variations and Plant Genetic and Mutation Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Transplantation: Methods and Outcomes and Clinical Nutrition and Gastroenterology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Transplantation: Methods and Outcomes and Clinical Nutrition and Gastroenterology; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2014704298"
+            "https://openalex.org/W2028558343"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5001,8 +4931,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 58,
-      "distinct_hypothesis_keys_seen": 657,
+      "cycles_completed": 59,
+      "distinct_hypothesis_keys_seen": 665,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8391,67 +8321,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8478,6 +8357,29 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
         "id": "zenodo",
@@ -8511,8 +8413,49 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": null,
-    "results": [],
+    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "results": [
+      {
+        "title": "Health Expenditures, Health Infrastructure and Health Status in SAARC Countries: A Panel Data Analysis",
+        "year": 2022,
+        "type": "article",
+        "doi": "https://doi.org/10.1177/02560909221113382",
+        "openalex_id": "https://openalex.org/W4292714787",
+        "cited_by_count": 10
+      },
+      {
+        "title": "Pakistan: Spending Needs for Reaching Sustainable Development Goals (SDGs)",
+        "year": 2021,
+        "type": "article",
+        "doi": "https://doi.org/10.5089/9781513582399.001",
+        "openalex_id": "https://openalex.org/W4251605660",
+        "cited_by_count": 49
+      },
+      {
+        "title": "Calculation of Flood Risk Index for Yeşilırmak Basin-Turkey",
+        "year": 2019,
+        "type": "article",
+        "doi": "https://doi.org/10.30897/ijegeo.661533",
+        "openalex_id": "https://openalex.org/W2996388701",
+        "cited_by_count": 27
+      },
+      {
+        "title": "Cities, health and well-being: methodology for an international analysis",
+        "year": 2011,
+        "type": "conference-paper",
+        "doi": null,
+        "openalex_id": "https://openalex.org/W2288434922",
+        "cited_by_count": 4
+      },
+      {
+        "title": "Public Spending and Outcomes: Does Governance Matter?",
+        "year": 2002,
+        "type": "report",
+        "doi": "https://doi.org/10.1596/1813-9450-2840",
+        "openalex_id": "https://openalex.org/W3124544936",
+        "cited_by_count": 169
+      }
+    ],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8520,17 +8463,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "gdp_per_capita",
-        "urban_population"
+        "infant_mortality",
+        "literacy"
       ],
-      "priority_score": 0.966,
+      "priority_score": 0.9571,
       "selected_labels": [
-        "GDP per capita (constant 2015 US$)",
-        "Urban population (% of total)"
+        "Infant mortality (per 1,000 live births)",
+        "Adult literacy rate (%)"
       ],
-      "selection_score": 0.1932,
+      "selection_score": 0.19142,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8539,8 +8482,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 82,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 83,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
