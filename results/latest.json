@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261220T062555Z",
-  "started_at": "2026-12-20T06:25:37.534475+00:00",
-  "completed_at": "2026-12-20T06:25:55.377404+00:00",
+  "run_id": "20261220T132507Z",
+  "started_at": "2026-12-20T13:24:49.849990+00:00",
+  "completed_at": "2026-12-20T13:25:07.334002+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T06:25:37.534475+00:00",
+      "retrieved_at": "2026-12-20T13:24:49.849990+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290016888,
-      "2022": 253895990,
-      "2021": 241939282,
-      "2020": 214929771,
-      "2019": 187081643,
+      "2023": 290016889,
+      "2022": 253896000,
+      "2021": 241939286,
+      "2020": 214929773,
+      "2019": 187081646,
       "2018": 161082340,
       "2017": 154187751,
       "2016": 141221332,
       "2015": 114212392,
-      "2014": 106929028,
-      "2013": 91837770,
-      "2012": 83579516,
-      "2011": 71357053,
-      "2010": 65494259,
+      "2014": 106929029,
+      "2013": 91837771,
+      "2012": 83579519,
+      "2011": 71357054,
+      "2010": 65494285,
       "2009": 56723914,
-      "2008": 49351089,
-      "2007": 45527299,
+      "2008": 49351094,
+      "2007": 45527296,
       "2006": 40602764,
       "2005": 38091785,
-      "2004": 34090923,
+      "2004": 34090926,
       "2003": 30681783,
       "2002": 28832655,
-      "2001": 26218559,
-      "2000": 25619384
+      "2001": 26218560,
+      "2000": 25619385
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3467,7 +3467,7 @@
             "type": "report",
             "doi": "https://doi.org/10.1596/1813-9450-2840",
             "openalex_id": "https://openalex.org/W3124544936",
-            "cited_by_count": 170
+            "cited_by_count": 169
           }
         ],
         "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 68,
+    "new_topics_in_sample": 59,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10185",
-        "name": "Lymphoma Diagnosis and Treatment",
-        "description": "This cluster of papers focuses on the classification, molecular profiling, genetic pathogenesis, and treatment strategies for various types of lymphoid neoplasms, including Hodgkin's lymphoma, diffuse large B-cell lymphoma, follicular lymphoma, mantle cell lymphoma, and peripheral T-cell lymphoma. It also explores the use of PET imaging, rituximab therapy, and gene expression profiling to predict survival and guide treatment decisions.",
-        "works_count": 188186,
+        "id": "https://openalex.org/T11280",
+        "name": "Hemophilia Treatment and Research",
+        "description": "This cluster of papers focuses on the management and treatment of hemophilia, including prophylaxis, inhibitors, gene therapy, and the impact on joint health. It covers a wide range of topics such as recombinant factor VIII, factor IX, and the safety and efficacy of various treatment strategies.",
+        "works_count": 57419,
         "field": "Medicine",
-        "subfield": "Pathology and Forensic Medicine",
+        "subfield": "Hematology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10269",
-        "name": "Epigenetics and DNA Methylation",
-        "description": "This cluster of papers explores the diverse mechanisms and functional implications of epigenetic modifications, including DNA methylation, histone modification, and chromatin remodeling. It delves into the role of these modifications in various biological processes such as cancer development, transgenerational inheritance, and environmental responses. Additionally, it discusses the potential applications of epigenetic therapy.",
-        "works_count": 107213,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
+        "id": "https://openalex.org/T10704",
+        "name": "Advancements in Transdermal Drug Delivery",
+        "description": "This cluster of papers focuses on innovations in transdermal drug delivery systems, including the use of solid lipid nanoparticles, microneedles, skin penetration enhancers, nanostructured lipid carriers, and microemulsion-based drug delivery. It explores advancements in overcoming the skin's barrier function and enhancing skin permeation for effective drug delivery.",
+        "works_count": 70042,
+        "field": "Pharmacology, Toxicology and Pharmaceutics",
+        "subfield": "Pharmaceutical Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10541",
-        "name": "Nonlinear Differential Equations Analysis",
-        "description": "This cluster of papers focuses on the theory and applications of fractional differential equations, covering topics such as boundary value problems, semilinear and impulsive differential equations, existence results, controllability, mild solutions, nonlinear systems, time scales, and functional differential equations.",
-        "works_count": 126977,
-        "field": "Mathematics",
-        "subfield": "Applied Mathematics",
+        "id": "https://openalex.org/T10083",
+        "name": "Graphene research and applications",
+        "description": "This cluster of papers focuses on the properties, synthesis, and applications of graphene, a two-dimensional carbon material with exceptional electronic, mechanical, and thermal properties. The research covers various aspects such as Raman spectroscopy for characterization, chemical vapor deposition for large-scale production, and the development of graphene-based nanocomposites and transparent conductors.",
+        "works_count": 106556,
+        "field": "Materials Science",
+        "subfield": "Materials Chemistry",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12170",
-        "name": "History and Theory of Mathematics",
-        "description": "This cluster of papers explores the use of history in mathematics education, the evolution of mathematical concepts, the teaching methods involving historical sources, and the cultural transmission of mathematical traditions. It also delves into the philosophical aspects of mathematics and the contributions of ancient mathematicians to the field. The papers discuss the impact of historical context on mathematical pedagogy and highlight the importance of understanding mathematical evolution.",
-        "works_count": 240640,
-        "field": "Arts and Humanities",
-        "subfield": "History and Philosophy of Science",
+        "id": "https://openalex.org/T13096",
+        "name": "Family and Matrimonial Law",
+        "description": "This cluster of papers covers a wide range of topics related to family law, inheritance practices, civil procedure, gender violence, biogas projects, international arbitration, testamentary freedom, legal rights, minor's capacity, and estate planning. It explores issues such as the protection of women from violence, the impact of biogas projects on low-carbon economies, the role of international arbitration in commercial disputes, and the complexities of testamentary freedom and estate planning. The cluster reflects a multidisciplinary approach to understanding legal and social aspects related to family and inheritance law.",
+        "works_count": 330372,
+        "field": "Social Sciences",
+        "subfield": "Law",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10980",
-        "name": "Vascular Malformations and Hemangiomas",
-        "description": "This cluster of papers focuses on the classification, diagnosis, and treatment of vascular anomalies, including hemangiomas, vascular malformations, and lymphatic malformations. It covers topics such as the use of propranolol and sirolimus in treating infantile hemangiomas, the genetic mutations associated with various syndromes, and the management of conditions like Sturge-Weber syndrome, PHACE syndrome, and Klippel-Trenaunay syndrome.",
-        "works_count": 69350,
+        "id": "https://openalex.org/T11669",
+        "name": "Head and Neck Surgical Oncology",
+        "description": "This cluster of papers focuses on various aspects of endoscopic skull base surgery techniques, including reconstruction using the nasoseptal flap, management of cerebrospinal fluid leaks, and treatment outcomes for sinonasal malignancies such as esthesioneuroblastoma, inverted papilloma, and juvenile angiofibroma.",
+        "works_count": 50828,
         "field": "Medicine",
         "subfield": "Surgery",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11771",
-        "name": "Plant Pathogens and Resistance",
-        "description": "This cluster of papers focuses on genomic and epidemiological studies of Phytophthora pathogens, particularly their impact on potato crops, forest ecosystems, and ornamental plants. The research covers topics such as genome sequencing, late blight resistance, disease epidemiology, genetic diversity, and phylogenetic analysis of these destructive plant pathogens.",
-        "works_count": 48161,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "id": "https://openalex.org/T12621",
+        "name": "Hemispheric Asymmetry in Neuroscience",
+        "description": "This cluster of papers explores the phenomenon of brain lateralization, focusing on handedness, cerebral asymmetry, language dominance, and their implications for neurodevelopmental disorders. It delves into the evolutionary aspects, genetic influences, and behavioral manifestations of brain lateralization in both humans and animals.",
+        "works_count": 40019,
+        "field": "Neuroscience",
+        "subfield": "Cognitive Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10753",
-        "name": "Microplastics and Plastic Pollution",
-        "description": "This cluster of papers focuses on the production, use, fate, and environmental impact of microplastics in marine and terrestrial ecosystems. It covers topics such as sources, distribution, accumulation, ingestion by organisms, potential health effects, and waste management strategies for mitigating microplastic pollution.",
-        "works_count": 95740,
-        "field": "Environmental Science",
-        "subfield": "Pollution",
+        "id": "https://openalex.org/T10096",
+        "name": "Metal-Organic Frameworks: Synthesis and Applications",
+        "description": "This cluster of papers focuses on the chemistry, applications, and properties of metal-organic frameworks (MOFs). It covers topics such as gas adsorption, catalysis, methane storage, crystal engineering, chemical sensors, drug delivery, CO2 capture, and heterogeneous catalysis. The research explores the synthesis, structure, and potential industrial and biomedical applications of MOFs.",
+        "works_count": 92796,
+        "field": "Chemistry",
+        "subfield": "Inorganic Chemistry",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12343",
-        "name": "Geography Education and Pedagogy",
-        "description": "This cluster of papers focuses on geography education, emphasizing the importance of spatial thinking, experiential learning, and the use of geographic information systems (GIS) technology. It explores topics such as fieldwork, student perceptions, virtual field trips, and critical spatial thinking in the context of geography education. The papers also discuss the impact of active learning approaches and the potential of GIS technology to enhance geographical learning experiences.",
-        "works_count": 109825,
-        "field": "Social Sciences",
-        "subfield": "Geography, Planning and Development",
+        "id": "https://openalex.org/T12751",
+        "name": "Leadership and Management in Organizations",
+        "description": "This cluster of papers covers a wide range of topics related to strategic management, organizational leadership, and sustainable development. It includes discussions on leadership in times of crisis, the impact of culture on performance measurement, the role of technology in competitive advantage, and the importance of employee engagement. The cluster also addresses issues such as organizational change management, continuous professional development, and the evolving role of public relations in integrated marketing communication.",
+        "works_count": 179522,
+        "field": "Business, Management and Accounting",
+        "subfield": "Strategy and Management",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11271",
-        "name": "Myasthenia Gravis and Thymoma",
-        "description": "This cluster of papers focuses on the research related to myasthenia gravis, including its subgroups, clinical correlates, treatment strategies, and the role of autoantibodies. Additionally, it explores the classification and prognosis of thymic tumors, the efficacy of thymectomy, and the epidemiology of these conditions.",
-        "works_count": 54011,
+        "id": "https://openalex.org/T11427",
+        "name": "Elbow and Forearm Trauma Treatment",
+        "description": "This cluster of papers focuses on the diagnosis, treatment, and outcomes of various elbow injuries, particularly in athletes and adults. It covers a wide range of topics including ulnar collateral ligament reconstruction, radial head fractures, distal humerus fractures, elbow arthroscopy, Tommy John surgery, medial collateral ligament tears, supracondylar fractures, total elbow arthroplasty, and distal biceps tendon ruptures.",
+        "works_count": 44476,
         "field": "Medicine",
-        "subfield": "Clinical Neurology",
+        "subfield": "Orthopedics and Sports Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12012",
-        "name": "Diatoms and Algae Research",
-        "description": "This cluster of papers explores the use of biomimetic principles, peptides, and biological templates for the synthesis, assembly, and patterning of nanomaterials. It focuses on diatom biomineralization, peptide-directed materials synthesis, self-assembly processes, and the application of nanotechnology in environmental monitoring.",
-        "works_count": 30674,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Ecology, Evolution, Behavior and Systematics",
+        "id": "https://openalex.org/T11780",
+        "name": "Rabies epidemiology and control",
+        "description": "This cluster of papers focuses on the epidemiology, transmission dynamics, control strategies, and host-pathogen interactions of the Rabies virus. It covers topics such as the role of bats as reservoir hosts, canine rabies burden estimation, human rabies neuropathogenesis, viral transneuronal tracing, vaccination campaigns, and the molecular virology of Rabies.",
+        "works_count": 33549,
+        "field": "Immunology and Microbiology",
+        "subfield": "Virology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10955",
-        "name": "Paleontology and Evolutionary Biology",
-        "description": "This cluster of papers explores the evolutionary history, diversity, and phylogenetic analysis of dinosaurs, including birds, sauropods, theropods, and other related taxa. It covers topics such as fossil discoveries, morphological studies, molecular phylogeny, and the ecological and environmental context of dinosaur evolution.",
-        "works_count": 90299,
-        "field": "Earth and Planetary Sciences",
-        "subfield": "Paleontology",
+        "id": "https://openalex.org/T11808",
+        "name": "Superconducting Materials and Applications",
+        "description": "This cluster of papers focuses on the development, design, and testing of superconducting magnets for particle accelerators like the Large Hadron Collider (LHC) and fusion reactors such as the ITER project. It covers topics such as Nb3Sn conductors, cable-in-conduit conductors, high field applications, cryogenic material properties, and magnetic field simulations.",
+        "works_count": 90001,
+        "field": "Engineering",
+        "subfield": "Electrical and Electronic Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13595",
-        "name": "Archaeology and Cultural Heritage",
-        "description": "This cluster of papers explores the management, conservation, and utilization of cultural heritage in the context of tourism, with a focus on topics such as the value of cultural heritage, the relationship between tourism and heritage, and the impact of development on cultural landscapes. It also delves into issues related to archaeological practices, memory, and the preservation of historical sites.",
-        "works_count": 100899,
-        "field": "Arts and Humanities",
-        "subfield": "Archeology (arts and humanities)",
+        "id": "https://openalex.org/T10959",
+        "name": "Student Assessment and Feedback",
+        "description": "This cluster of papers focuses on formative assessment, feedback practices, and their impact on self-regulated learning in education. It explores topics such as peer assessment, assessment literacy, rubrics, student and teacher perceptions, and the influence of feedback on learning outcomes.",
+        "works_count": 133980,
+        "field": "Social Sciences",
+        "subfield": "Education",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,223 +4069,297 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10541",
-            "name": "Nonlinear Differential Equations Analysis",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T10704",
+            "name": "Advancements in Transdermal Drug Delivery",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10063",
+            "name": "Nanoparticle-Based Drug Delivery",
+            "field": "Materials Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11110",
-            "name": "Stability and Controllability of Differential Equations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W1607633954",
-          "https://openalex.org/W1560060148",
-          "https://openalex.org/W2079871064",
-          "https://openalex.org/W4300475775",
-          "https://openalex.org/W4300374450"
+          "https://openalex.org/W1579046626",
+          "https://openalex.org/W2054189154",
+          "https://openalex.org/W2141162588",
+          "https://openalex.org/W2156339880"
         ],
-        "research_question": "How are Nonlinear Differential Equations Analysis and Stability and Controllability of Differential Equations connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Nonlinear Differential Equations Analysis and Stability and Controllability of Differential Equations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Advancements in Transdermal Drug Delivery and Nanoparticle-Based Drug Delivery connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Advancements in Transdermal Drug Delivery and Nanoparticle-Based Drug Delivery will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12170",
-            "name": "History and Theory of Mathematics",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12522",
-            "name": "Mathematics Education and Pedagogy",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2072267223",
-          "https://openalex.org/W316331165"
-        ],
-        "research_question": "How are History and Theory of Mathematics and Mathematics Education and Pedagogy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between History and Theory of Mathematics and Mathematics Education and Pedagogy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12170",
-            "name": "History and Theory of Mathematics",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10130",
-            "name": "Mathematics Education and Teaching Techniques",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2072267223",
-          "https://openalex.org/W316331165"
-        ],
-        "research_question": "How are History and Theory of Mathematics and Mathematics Education and Teaching Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between History and Theory of Mathematics and Mathematics Education and Teaching Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10185",
-            "name": "Lymphoma Diagnosis and Treatment",
+            "id": "https://openalex.org/T11280",
+            "name": "Hemophilia Treatment and Research",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10183",
-            "name": "Breast Cancer Treatment Studies",
+            "id": "https://openalex.org/T10613",
+            "name": "Virus-based gene therapy research",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2122304523",
+          "https://openalex.org/W1969271703",
+          "https://openalex.org/W2026502021"
+        ],
+        "research_question": "How are Hemophilia Treatment and Research and Virus-based gene therapy research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Hemophilia Treatment and Research and Virus-based gene therapy research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10704",
+            "name": "Advancements in Transdermal Drug Delivery",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14126",
+            "name": "Intramuscular injections and effects",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2080430067",
+          "https://openalex.org/W2007539416"
+        ],
+        "research_question": "How are Advancements in Transdermal Drug Delivery and Intramuscular injections and effects connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Advancements in Transdermal Drug Delivery and Intramuscular injections and effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13531",
+            "name": "Surface and Thin Film Phenomena",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2058122340",
+          "https://openalex.org/W2014935324"
+        ],
+        "research_question": "How are Graphene research and applications and Surface and Thin Film Phenomena connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Graphene research and applications and Surface and Thin Film Phenomena will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10382",
+            "name": "Quantum and electron transport phenomena",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2105685140",
+          "https://openalex.org/W2125284466"
+        ],
+        "research_question": "How are Graphene research and applications and Quantum and electron transport phenomena connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Graphene research and applications and Quantum and electron transport phenomena will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11280",
+            "name": "Hemophilia Treatment and Research",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10725",
+            "name": "RNA Interference and Gene Delivery",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2147246240",
-          "https://openalex.org/W4205736005"
+          "https://openalex.org/W2122304523",
+          "https://openalex.org/W1969271703"
         ],
-        "research_question": "How are Lymphoma Diagnosis and Treatment and Breast Cancer Treatment Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Lymphoma Diagnosis and Treatment and Breast Cancer Treatment Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Hemophilia Treatment and Research and RNA Interference and Gene Delivery connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Hemophilia Treatment and Research and RNA Interference and Gene Delivery will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10269",
-            "name": "Epigenetics and DNA Methylation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10529",
-            "name": "Stress Responses and Cortisol",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2170760271"
-        ],
-        "research_question": "How are Epigenetics and DNA Methylation and Stress Responses and Cortisol connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Epigenetics and DNA Methylation and Stress Responses and Cortisol will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10269",
-            "name": "Epigenetics and DNA Methylation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11541",
-            "name": "Neuroendocrine regulation and behavior",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2170760271"
-        ],
-        "research_question": "How are Epigenetics and DNA Methylation and Neuroendocrine regulation and behavior connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Epigenetics and DNA Methylation and Neuroendocrine regulation and behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12170",
-            "name": "History and Theory of Mathematics",
-            "field": "Arts and Humanities",
+            "id": "https://openalex.org/T13096",
+            "name": "Family and Matrimonial Law",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T13500",
-            "name": "Probability and Statistical Research",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2094438284"
-        ],
-        "research_question": "How are History and Theory of Mathematics and Probability and Statistical Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between History and Theory of Mathematics and Probability and Statistical Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10185",
-            "name": "Lymphoma Diagnosis and Treatment",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10885",
-            "name": "Gene expression and cancer classification",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2147246240"
-        ],
-        "research_question": "How are Lymphoma Diagnosis and Treatment and Gene expression and cancer classification connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Lymphoma Diagnosis and Treatment and Gene expression and cancer classification will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10541",
-            "name": "Nonlinear Differential Equations Analysis",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10067",
-            "name": "Stochastic processes and financial applications",
+            "id": "https://openalex.org/T11762",
+            "name": "Law, Economics, and Judicial Systems",
             "field": "Economics, Econometrics and Finance",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W4300475775"
+          "https://openalex.org/W2104251546"
         ],
-        "research_question": "How are Nonlinear Differential Equations Analysis and Stochastic processes and financial applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Nonlinear Differential Equations Analysis and Stochastic processes and financial applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Family and Matrimonial Law and Law, Economics, and Judicial Systems connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Family and Matrimonial Law and Law, Economics, and Judicial Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13096",
+            "name": "Family and Matrimonial Law",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10785",
+            "name": "Economic Theory and Institutions",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W3123088499"
+        ],
+        "research_question": "How are Family and Matrimonial Law and Economic Theory and Institutions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Family and Matrimonial Law and Economic Theory and Institutions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13096",
+            "name": "Family and Matrimonial Law",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10991",
+            "name": "Game Theory and Voting Systems",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W3123088499"
+        ],
+        "research_question": "How are Family and Matrimonial Law and Game Theory and Voting Systems connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Family and Matrimonial Law and Game Theory and Voting Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13096",
+            "name": "Family and Matrimonial Law",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13646",
+            "name": "Qur’anic Interpretation Studies",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W3015230307"
+        ],
+        "research_question": "How are Family and Matrimonial Law and Qur’anic Interpretation Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Family and Matrimonial Law and Qur’anic Interpretation Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10078",
+            "name": "Advanced Photocatalysis Techniques",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W4233194460"
+        ],
+        "research_question": "How are Graphene research and applications and Advanced Photocatalysis Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Graphene research and applications and Advanced Photocatalysis Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10657",
+            "name": "Topological Materials and Phenomena",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2125284466"
+        ],
+        "research_question": "How are Graphene research and applications and Topological Materials and Phenomena connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Graphene research and applications and Topological Materials and Phenomena will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4307,49 +4381,48 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 19,
-    "new_candidate_leads": 9,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-e032ecc7e834ec7b",
-      "key": "https://openalex.org/T10541|https://openalex.org/T11110",
+      "id": "lead-7bfa716cdaa4f5c4",
+      "key": "https://openalex.org/T10063|https://openalex.org/T10704",
       "topics": [
         {
-          "id": "https://openalex.org/T10541",
-          "name": "Nonlinear Differential Equations Analysis",
-          "field": "Mathematics",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10704",
+          "name": "Advancements in Transdermal Drug Delivery",
+          "field": "Pharmacology, Toxicology and Pharmaceutics",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T11110",
-          "name": "Stability and Controllability of Differential Equations",
-          "field": "Engineering",
+          "id": "https://openalex.org/T10063",
+          "name": "Nanoparticle-Based Drug Delivery",
+          "field": "Materials Science",
           "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Nonlinear Differential Equations Analysis and Stability and Controllability of Differential Equations associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Nonlinear Differential Equations Analysis and Stability and Controllability of Differential Equations; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Advancements in Transdermal Drug Delivery and Nanoparticle-Based Drug Delivery associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Advancements in Transdermal Drug Delivery and Nanoparticle-Based Drug Delivery; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W1607633954",
-          "https://openalex.org/W1560060148",
-          "https://openalex.org/W2079871064",
-          "https://openalex.org/W4300475775",
-          "https://openalex.org/W4300374450"
+          "https://openalex.org/W1579046626",
+          "https://openalex.org/W2054189154",
+          "https://openalex.org/W2141162588",
+          "https://openalex.org/W2156339880"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7227,
+      "priority_score": 0.7557,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.529,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4385,46 +4458,45 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-e032ecc7e834ec7b",
-        "key": "https://openalex.org/T10541|https://openalex.org/T11110",
+        "id": "lead-7bfa716cdaa4f5c4",
+        "key": "https://openalex.org/T10063|https://openalex.org/T10704",
         "topics": [
           {
-            "id": "https://openalex.org/T10541",
-            "name": "Nonlinear Differential Equations Analysis",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10704",
+            "name": "Advancements in Transdermal Drug Delivery",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11110",
-            "name": "Stability and Controllability of Differential Equations",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10063",
+            "name": "Nanoparticle-Based Drug Delivery",
+            "field": "Materials Science",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Nonlinear Differential Equations Analysis and Stability and Controllability of Differential Equations associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Nonlinear Differential Equations Analysis and Stability and Controllability of Differential Equations; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Advancements in Transdermal Drug Delivery and Nanoparticle-Based Drug Delivery associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Advancements in Transdermal Drug Delivery and Nanoparticle-Based Drug Delivery; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 5,
+          "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W1607633954",
-            "https://openalex.org/W1560060148",
-            "https://openalex.org/W2079871064",
-            "https://openalex.org/W4300475775",
-            "https://openalex.org/W4300374450"
+            "https://openalex.org/W1579046626",
+            "https://openalex.org/W2054189154",
+            "https://openalex.org/W2141162588",
+            "https://openalex.org/W2156339880"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7227,
+        "priority_score": 0.7557,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.589,
+          "literature_signal": 0.529,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4459,30 +4531,102 @@
         }
       },
       {
-        "id": "lead-4e24400a6e0bc5ac",
-        "key": "https://openalex.org/T10183|https://openalex.org/T10185",
+        "id": "lead-4e4412f13e62b4fe",
+        "key": "https://openalex.org/T10613|https://openalex.org/T11280",
         "topics": [
           {
-            "id": "https://openalex.org/T10185",
-            "name": "Lymphoma Diagnosis and Treatment",
+            "id": "https://openalex.org/T11280",
+            "name": "Hemophilia Treatment and Research",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10183",
-            "name": "Breast Cancer Treatment Studies",
+            "id": "https://openalex.org/T10613",
+            "name": "Virus-based gene therapy research",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Lymphoma Diagnosis and Treatment and Breast Cancer Treatment Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Lymphoma Diagnosis and Treatment and Breast Cancer Treatment Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Hemophilia Treatment and Research and Virus-based gene therapy research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Hemophilia Treatment and Research and Virus-based gene therapy research; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2122304523",
+            "https://openalex.org/W1969271703",
+            "https://openalex.org/W2026502021"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-8608b6df221efafa",
+        "key": "https://openalex.org/T10704|https://openalex.org/T14126",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10704",
+            "name": "Advancements in Transdermal Drug Delivery",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14126",
+            "name": "Intramuscular injections and effects",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Advancements in Transdermal Drug Delivery and Intramuscular injections and effects associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Advancements in Transdermal Drug Delivery and Intramuscular injections and effects; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2147246240",
-            "https://openalex.org/W4205736005"
+            "https://openalex.org/W2080430067",
+            "https://openalex.org/W2007539416"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4530,109 +4674,40 @@
         }
       },
       {
-        "id": "lead-b7c97be4dd99e26c",
-        "key": "https://openalex.org/T10067|https://openalex.org/T10541",
+        "id": "lead-55632a1a4f43d531",
+        "key": "https://openalex.org/T10725|https://openalex.org/T11280",
         "topics": [
           {
-            "id": "https://openalex.org/T10541",
-            "name": "Nonlinear Differential Equations Analysis",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10067",
-            "name": "Stochastic processes and financial applications",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Nonlinear Differential Equations Analysis and Stochastic processes and financial applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Nonlinear Differential Equations Analysis and Stochastic processes and financial applications; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W4300475775"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-e8854b35a8daafa7",
-        "key": "https://openalex.org/T10185|https://openalex.org/T10885",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10185",
-            "name": "Lymphoma Diagnosis and Treatment",
+            "id": "https://openalex.org/T11280",
+            "name": "Hemophilia Treatment and Research",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10885",
-            "name": "Gene expression and cancer classification",
+            "id": "https://openalex.org/T10725",
+            "name": "RNA Interference and Gene Delivery",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Lymphoma Diagnosis and Treatment and Gene expression and cancer classification associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Lymphoma Diagnosis and Treatment and Gene expression and cancer classification; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Hemophilia Treatment and Research and RNA Interference and Gene Delivery associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Hemophilia Treatment and Research and RNA Interference and Gene Delivery; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 1,
+          "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2147246240"
+            "https://openalex.org/W2122304523",
+            "https://openalex.org/W1969271703"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.7222,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
+          "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4670,112 +4745,183 @@
         }
       },
       {
-        "id": "lead-50c7e8a65ab148c9",
-        "key": "https://openalex.org/T12170|https://openalex.org/T13500",
+        "id": "lead-1b1e09dac914756f",
+        "key": "https://openalex.org/T10083|https://openalex.org/T10382",
         "topics": [
           {
-            "id": "https://openalex.org/T12170",
-            "name": "History and Theory of Mathematics",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13500",
-            "name": "Probability and Statistical Research",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T10382",
+            "name": "Quantum and electron transport phenomena",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are History and Theory of Mathematics and Probability and Statistical Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between History and Theory of Mathematics and Probability and Statistical Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Graphene research and applications and Quantum and electron transport phenomena associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Graphene research and applications and Quantum and electron transport phenomena; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 1,
+          "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2094438284"
+            "https://openalex.org/W2105685140",
+            "https://openalex.org/W2125284466"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": true,
+        "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-2c10539324a76925",
+        "key": "https://openalex.org/T10083|https://openalex.org/T13531",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13531",
+            "name": "Surface and Thin Film Phenomena",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Graphene research and applications and Surface and Thin Film Phenomena associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Graphene research and applications and Surface and Thin Film Phenomena; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2058122340",
+            "https://openalex.org/W2014935324"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-3de2c9771f93551c",
+        "key": "https://openalex.org/T10078|https://openalex.org/T10083",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10078",
+            "name": "Advanced Photocatalysis Techniques",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Graphene research and applications and Advanced Photocatalysis Techniques associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Graphene research and applications and Advanced Photocatalysis Techniques; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W4233194460"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-f8b013f157d135b6",
-        "key": "https://openalex.org/T10130|https://openalex.org/T12170",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12170",
-            "name": "History and Theory of Mathematics",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10130",
-            "name": "Mathematics Education and Teaching Techniques",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are History and Theory of Mathematics and Mathematics Education and Teaching Techniques associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between History and Theory of Mathematics and Mathematics Education and Teaching Techniques; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2072267223",
-            "https://openalex.org/W316331165"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
@@ -4811,100 +4957,29 @@
         }
       },
       {
-        "id": "lead-36d85e782de44aeb",
-        "key": "https://openalex.org/T12170|https://openalex.org/T12522",
+        "id": "lead-e95d04f45c82c499",
+        "key": "https://openalex.org/T10083|https://openalex.org/T10657",
         "topics": [
           {
-            "id": "https://openalex.org/T12170",
-            "name": "History and Theory of Mathematics",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10083",
+            "name": "Graphene research and applications",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12522",
-            "name": "Mathematics Education and Pedagogy",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10657",
+            "name": "Topological Materials and Phenomena",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are History and Theory of Mathematics and Mathematics Education and Pedagogy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between History and Theory of Mathematics and Mathematics Education and Pedagogy; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2072267223",
-            "https://openalex.org/W316331165"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-11ef957a49135162",
-        "key": "https://openalex.org/T10269|https://openalex.org/T10529",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10269",
-            "name": "Epigenetics and DNA Methylation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10529",
-            "name": "Stress Responses and Cortisol",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Epigenetics and DNA Methylation and Stress Responses and Cortisol associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Epigenetics and DNA Methylation and Stress Responses and Cortisol; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Graphene research and applications and Topological Materials and Phenomena associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Graphene research and applications and Topological Materials and Phenomena; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2170760271"
+            "https://openalex.org/W2125284466"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4953,8 +5028,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 67,
-      "distinct_hypothesis_keys_seen": 751,
+      "cycles_completed": 68,
+      "distinct_hypothesis_keys_seen": 763,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -5086,7 +5161,7 @@
           "type": "report",
           "doi": "https://doi.org/10.1596/1813-9450-2840",
           "openalex_id": "https://openalex.org/W3124544936",
-          "cited_by_count": 170
+          "cited_by_count": 169
         }
       ],
       "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -8343,14 +8418,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Current health expenditure per capita (US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8498,16 +8573,16 @@
     "research_plan": {
       "selected_pair": [
         "health_spending",
-        "infant_mortality"
+        "literacy"
       ],
-      "priority_score": 0.7424,
+      "priority_score": 0.736,
       "selected_labels": [
         "Current health expenditure per capita (US$)",
-        "Infant mortality (per 1,000 live births)"
+        "Adult literacy rate (%)"
       ],
-      "selection_score": 0.1856,
+      "selection_score": 0.184,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Current health expenditure per capita (US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8516,8 +8591,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 91,
-    "next_question": "Does the association between Current health expenditure per capita (US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 92,
+    "next_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
