@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261220T182836Z",
-  "started_at": "2026-12-20T18:28:21.601249+00:00",
-  "completed_at": "2026-12-20T18:28:36.969757+00:00",
+  "run_id": "20261220T222747Z",
+  "started_at": "2026-12-20T22:27:34.157170+00:00",
+  "completed_at": "2026-12-20T22:27:47.923724+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-20T18:28:21.601249+00:00",
+      "retrieved_at": "2026-12-20T22:27:34.157170+00:00",
       "provider": "World Bank"
     }
   },
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 56,
+    "new_topics_in_sample": 59,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T11571",
-        "name": "Sarcoidosis and Beryllium Toxicity Research",
-        "description": "This cluster of papers focuses on the clinical characteristics, diagnosis, management, and genetic susceptibility of sarcoidosis, with a specific emphasis on cardiac, pulmonary, and neurosarcoidosis. It also covers the use of various imaging techniques and therapeutic interventions in the context of sarcoidosis.",
-        "works_count": 48844,
+        "id": "https://openalex.org/T10771",
+        "name": "Wound Healing and Treatments",
+        "description": "This cluster of papers covers a wide range of topics related to wound healing and regeneration, including the role of macrophages and fibroblasts, chronic wounds, growth factors, hydrogel dressings, angiogenesis, diabetes, and inflammation. It explores the cellular and molecular mechanisms involved in wound repair and provides insights into potential therapeutic interventions for enhancing the wound healing process.",
+        "works_count": 135603,
         "field": "Medicine",
-        "subfield": "Pulmonary and Respiratory Medicine",
+        "subfield": "Surgery",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10042",
-        "name": "Neural and Behavioral Psychology Studies",
-        "description": "This cluster of papers explores the neural mechanisms underlying cognitive control, decision making, executive functions, and emotion regulation. It covers topics such as prefrontal cortex function, attentional networks, reward processing, and the development of cognitive control in the adolescent brain.",
-        "works_count": 99646,
-        "field": "Neuroscience",
-        "subfield": "Cognitive Neuroscience",
+        "id": "https://openalex.org/T10225",
+        "name": "Essential Oils and Antimicrobial Activity",
+        "description": "This cluster of papers focuses on the antimicrobial properties of essential oils, particularly their potential applications in food preservation. It covers topics such as the mode of action, in vitro evaluation, and synergistic interactions with food matrix components. Additionally, it explores the antibacterial and antioxidant activities of essential oils derived from medicinal plants.",
+        "works_count": 177838,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Food Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11082",
-        "name": "Spacecraft Dynamics and Control",
-        "description": "This cluster of papers focuses on the optimization of spacecraft trajectories, including formation flying, rendezvous maneuvers, and low-thrust transfers. It explores various methods such as pseudospectral techniques, optimal control, and solar sail propulsion for efficient and precise orbital dynamics. The research also delves into guidance and control strategies for autonomous spacecraft operations.",
-        "works_count": 100410,
-        "field": "Engineering",
-        "subfield": "Aerospace Engineering",
+        "id": "https://openalex.org/T12560",
+        "name": "Nuclear Engineering Thermal-Hydraulics",
+        "description": "This cluster of papers focuses on nuclear thermal hydraulics, particularly in the context of passive systems. It covers topics such as direct contact condensation, natural circulation loops, safety assessment, large eddy simulation, uncertainty evaluation, T-junction mixing, stability behavior, and reliability evaluation.",
+        "works_count": 81784,
+        "field": "Energy",
+        "subfield": "Nuclear Energy and Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12531",
-        "name": "Values and Moral Education",
-        "description": "This cluster of papers focuses on character education in schools, teacher training, and curriculum implementation. It explores topics such as values education, moral development, citizenship education, and the impact of character education on student behavior and school climate.",
-        "works_count": 182780,
+        "id": "https://openalex.org/T12147",
+        "name": "Urban and Rural Development Challenges",
+        "description": "This cluster of papers explores the challenges and complexities of urban poverty, slum upgrading, housing policy, informal settlements, and sustainable development in developing countries. It delves into issues such as land tenure, community participation, health equity, and poverty alleviation within the context of rapid urbanization and its impact on marginalized populations.",
+        "works_count": 89634,
+        "field": "Social Sciences",
+        "subfield": "Urban Studies",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12107",
+        "name": "Leprosy Research and Treatment",
+        "description": "This cluster of papers encompasses a wide range of topics related to leprosy, including genetics, immune response, stigma, epidemiology, neuropathy, diagnosis, treatment, and public health challenges. The papers highlight the complexity of understanding and addressing leprosy as a disease.",
+        "works_count": 53659,
+        "field": "Medicine",
+        "subfield": "Infectious Diseases",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12828",
+        "name": "Plant Genetic and Mutation Studies",
+        "description": "This cluster of papers focuses on mutation breeding techniques such as TILLING and induced mutations to improve crops through functional genomics, genetic variation, and the use of ionizing radiation. The research explores methods for identifying point mutations, genome-wide sequencing, and the application of reverse genetics for plant improvement.",
+        "works_count": 43868,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11181",
+        "name": "Advanced Data Storage Technologies",
+        "description": "This cluster of papers focuses on distributed storage systems, network coding, and flash memory technologies. It explores topics such as erasure coding, solid state drives, regenerating codes, NAND flash memory, and file systems for parallel computing.",
+        "works_count": 72324,
+        "field": "Computer Science",
+        "subfield": "Computer Networks and Communications",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12948",
+        "name": "Inclusion and Disability in Education and Sport",
+        "description": "This cluster of papers explores public attitudes, beliefs, and awareness towards people with disabilities, with a focus on inclusion in physical education, youth perspectives, intellectual disability, contact theory, and healthcare students' attitudes. It covers a wide range of topics including social acceptance, stigma, interventions to improve attitudes, and the impact of contact on attitudes towards individuals with disabilities.",
+        "works_count": 74738,
         "field": "Social Sciences",
         "subfield": "Education",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11485",
-        "name": "Gastrointestinal Tumor Research and Treatment",
-        "description": "This cluster of papers focuses on the diagnosis and treatment of gastrointestinal stromal tumors (GISTs), including the efficacy and safety of targeted therapies like Imatinib Mesylate and Sunitinib, the role of PDGFRA and KIT mutations in GISTs, consensus approaches for management, surgical considerations, prognostic factors, use of EUS-guided fine needle aspiration, and the significance of succinate dehydrogenase (SDH) deficiency. It also explores the use of PET imaging for response evaluation.",
-        "works_count": 41449,
+        "id": "https://openalex.org/T13522",
+        "name": "Cardiovascular Health and Risk Factors",
+        "description": "This cluster of papers focuses on the promotion and reduction of cardiovascular disease through the concept of ideal cardiovascular health, preventive medicine, and lifestyle factors. It explores the global burden of cardiovascular disease, risk factors, and community-based approaches to improve cardiovascular health.",
+        "works_count": 44202,
         "field": "Medicine",
-        "subfield": "Gastroenterology",
+        "subfield": "Cardiology and Cardiovascular Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11503",
-        "name": "Cytokine Signaling Pathways and Interactions",
-        "description": "This cluster of papers focuses on the role of STAT3 in cancer inflammation and immunity, with a particular emphasis on its involvement in cytokine signaling, regulation of the JAK/STAT pathway, modulation of the immune response, and its impact on the tumor microenvironment. The cluster also explores the interplay between STAT3, IL-6, and SOCS proteins in transcriptional control, inflammation, and cancer progression.",
-        "works_count": 40244,
-        "field": "Immunology and Microbiology",
-        "subfield": "Immunology",
+        "id": "https://openalex.org/T13107",
+        "name": "Congenital limb and hand anomalies",
+        "description": "This cluster of papers focuses on genetic and developmental studies of congenital limb anomalies, including polydactyly, syndactyly, and other malformations. It explores the genetic heterogeneity, mutations in CBP and EP300 genes, disruptions in Shh regulatory elements, upper extremity development, embryology, various classification systems, and epidemiological aspects related to limb anomalies.",
+        "works_count": 37977,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Developmental Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11680",
-        "name": "Advanced Algebra and Geometry",
-        "description": "This cluster of papers focuses on providing proofs and related research on the Langlands Conjectures for GL(n) over local and global fields. It encompasses topics such as automorphic forms, representation theory, L-functions, harmonic analysis, algebraic groups, modular forms, symmetric spaces, and cohomology.",
-        "works_count": 88104,
-        "field": "Mathematics",
-        "subfield": "Algebra and Number Theory",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12327",
-        "name": "Various Chemistry Research Topics",
-        "description": "This cluster of papers focuses on innovations in chemistry education and laboratory techniques, including the use of virtual laboratories, primary literature, light-emitting diodes, smartphone applications, 3D printing, and green chemistry. It also explores student-created videos and the challenges and successes of distance learning in chemistry education.",
-        "works_count": 129618,
-        "field": "Social Sciences",
-        "subfield": "Education",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11651",
-        "name": "Inhalation and Respiratory Drug Delivery",
-        "description": "This cluster of papers focuses on advancements in pulmonary drug delivery techniques, including the use of inhaler devices, nanoparticles, aerosol therapy, and dry powder inhalers. It explores topics such as respiratory tract deposition, lung diseases, nanomedicine, and the delivery of inhaled insulin.",
-        "works_count": 37799,
-        "field": "Medicine",
-        "subfield": "Pulmonary and Respiratory Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12963",
-        "name": "Anesthesia and Neurotoxicity Research",
-        "description": "This cluster of papers focuses on the neurotoxic effects of anesthetic agents, particularly during early development, leading to neuronal apoptosis, cognitive impairment, and altered synaptic plasticity. The research explores the long-term neurodevelopmental outcomes and potential learning disabilities associated with early exposure to general anesthetics, highlighting concerns about the impact on brain development.",
-        "works_count": 11619,
-        "field": "Neuroscience",
-        "subfield": "Developmental Neuroscience",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12449",
-        "name": "Spacecraft Design and Technology",
-        "description": "This cluster of papers focuses on the evolution, capabilities, and applications of CubeSats and small satellites in various missions, including Earth observation, space technology development, educational purposes, and spacecraft system engineering. It covers topics such as mission design, thermal analysis, nanosatellites, and the use of CubeSats for scientific research and exploration.",
-        "works_count": 78310,
+        "id": "https://openalex.org/T11325",
+        "name": "Inertial Sensor and Navigation",
+        "description": "This cluster of papers focuses on the development and application of Inertial Navigation Systems (INS) and sensor fusion techniques, including Kalman filtering, attitude estimation, MEMS sensors, magnetic sensing, quaternion-based methods, GPS integration, and motion tracking. The research covers topics such as calibration, accuracy enhancement, real-time estimation, autonomous navigation, and observability analysis.",
+        "works_count": 61616,
         "field": "Engineering",
         "subfield": "Aerospace Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10242",
-        "name": "Posttraumatic Stress Disorder Research",
-        "description": "This cluster of papers explores the impact of trauma, particularly posttraumatic stress disorder (PTSD), on individuals' mental health and the potential for resilience and growth following extremely aversive events. It covers topics such as the neurocircuitry of fear, stress, and anxiety disorders, psychological treatments for PTSD, psychometric evaluation of PTSD symptoms, and the epidemiology of traumatic events and PTSD. The papers also delve into the concept of posttraumatic growth and the role of cognitive therapy in addressing PTSD.",
-        "works_count": 119230,
-        "field": "Psychology",
-        "subfield": "Clinical Psychology",
+        "id": "https://openalex.org/T11903",
+        "name": "Private Equity and Venture Capital",
+        "description": "This cluster of papers focuses on the role of venture capital in financing start-up firms, assessing its contribution to innovation, the impact of private equity, financial contracting theories, syndication networks, and the relationship between venture capitalists and entrepreneurs. It also explores topics such as corporate governance, angel investment, and the growth of high-tech companies.",
+        "works_count": 65144,
+        "field": "Economics, Econometrics and Finance",
+        "subfield": "Finance",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,274 +4069,301 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T14024",
-            "name": "Education, Philosophy, and Society",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10850",
+            "name": "Heat Transfer and Boiling Studies",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W1492851095",
-          "https://openalex.org/W629408232",
-          "https://openalex.org/W2172271648",
-          "https://openalex.org/W2066936335"
+          "https://openalex.org/W4240546190",
+          "https://openalex.org/W2036389364",
+          "https://openalex.org/W2004280506",
+          "https://openalex.org/W2045570404"
         ],
-        "research_question": "How are Values and Moral Education and Education, Philosophy, and Society connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Values and Moral Education and Education, Philosophy, and Society will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Nuclear Engineering Thermal-Hydraulics and Heat Transfer and Boiling Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Nuclear Engineering Thermal-Hydraulics and Heat Transfer and Boiling Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12520",
-            "name": "Psychology of Moral and Emotional Judgment",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T12526",
+            "name": "Antimicrobial agents and applications",
+            "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 4,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2165940344",
-          "https://openalex.org/W1945038827",
-          "https://openalex.org/W183173049",
-          "https://openalex.org/W23975851"
+          "https://openalex.org/W2158921004",
+          "https://openalex.org/W1976656293",
+          "https://openalex.org/W2028388446"
         ],
-        "research_question": "How are Values and Moral Education and Psychology of Moral and Emotional Judgment connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Values and Moral Education and Psychology of Moral and Emotional Judgment will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Essential Oils and Antimicrobial Activity and Antimicrobial agents and applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Essential Oils and Antimicrobial Activity and Antimicrobial agents and applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11577",
-            "name": "Cognitive Abilities and Testing",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12350",
+            "name": "Particle Dynamics in Fluid Flows",
+            "field": "Chemical Engineering",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2124517301",
-          "https://openalex.org/W4211081781"
+          "https://openalex.org/W2036549092",
+          "https://openalex.org/W4240546190",
+          "https://openalex.org/W2005518669"
         ],
-        "research_question": "How are Neural and Behavioral Psychology Studies and Cognitive Abilities and Testing connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Neural and Behavioral Psychology Studies and Cognitive Abilities and Testing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Nuclear Engineering Thermal-Hydraulics and Particle Dynamics in Fluid Flows connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Nuclear Engineering Thermal-Hydraulics and Particle Dynamics in Fluid Flows will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T10771",
+            "name": "Wound Healing and Treatments",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12789",
+            "name": "Planarian Biology and Electrostimulation",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2085293124",
+          "https://openalex.org/W3004227146",
+          "https://openalex.org/W1989021197"
+        ],
+        "research_question": "How are Wound Healing and Treatments and Planarian Biology and Electrostimulation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Wound Healing and Treatments and Planarian Biology and Electrostimulation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11605",
-            "name": "Visual Attention and Saliency Detection",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T10908",
+            "name": "Analytical Chemistry and Chromatography",
+            "field": "Chemistry",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2156761163",
-          "https://openalex.org/W2156046656"
+          "https://openalex.org/W1551117872",
+          "https://openalex.org/W2581701212"
         ],
-        "research_question": "How are Neural and Behavioral Psychology Studies and Visual Attention and Saliency Detection connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Neural and Behavioral Psychology Studies and Visual Attention and Saliency Detection will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Essential Oils and Antimicrobial Activity and Analytical Chemistry and Chromatography connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Essential Oils and Antimicrobial Activity and Analytical Chemistry and Chromatography will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10297",
-            "name": "Philosophical Ethics and Theory",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13128",
+            "name": "Chromatography in Natural Products",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W629408232",
-          "https://openalex.org/W183173049"
+          "https://openalex.org/W1551117872",
+          "https://openalex.org/W2581701212"
         ],
-        "research_question": "How are Values and Moral Education and Philosophical Ethics and Theory connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Values and Moral Education and Philosophical Ethics and Theory will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Essential Oils and Antimicrobial Activity and Chromatography in Natural Products connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Essential Oils and Antimicrobial Activity and Chromatography in Natural Products will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11058",
-            "name": "Ethics in Business and Education",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2165940344",
-          "https://openalex.org/W2066936335"
-        ],
-        "research_question": "How are Values and Moral Education and Ethics in Business and Education connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Values and Moral Education and Ethics in Business and Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14434",
-            "name": "Neuropsychological Assessment of Executive Functions",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2124517301"
-        ],
-        "research_question": "How are Neural and Behavioral Psychology Studies and Neuropsychological Assessment of Executive Functions connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Neural and Behavioral Psychology Studies and Neuropsychological Assessment of Executive Functions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14104",
-            "name": "Developmental and Educational Neuropsychology",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W4211081781"
-        ],
-        "research_question": "How are Neural and Behavioral Psychology Studies and Developmental and Educational Neuropsychology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Neural and Behavioral Psychology Studies and Developmental and Educational Neuropsychology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11082",
-            "name": "Spacecraft Dynamics and Control",
+            "id": "https://openalex.org/T12567",
+            "name": "Heat transfer and supercritical fluids",
             "field": "Engineering",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10325",
-            "name": "Astro and Planetary Science",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2063480122"
+          "https://openalex.org/W2004280506",
+          "https://openalex.org/W1996255386"
         ],
-        "research_question": "How are Spacecraft Dynamics and Control and Astro and Planetary Science connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Spacecraft Dynamics and Control and Astro and Planetary Science will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Nuclear Engineering Thermal-Hydraulics and Heat transfer and supercritical fluids connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Nuclear Engineering Thermal-Hydraulics and Heat transfer and supercritical fluids will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11082",
-            "name": "Spacecraft Dynamics and Control",
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10864",
+            "name": "Fluid Dynamics and Mixing",
+            "field": "Chemical Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2005518669",
+          "https://openalex.org/W2045570404"
+        ],
+        "research_question": "How are Nuclear Engineering Thermal-Hydraulics and Fluid Dynamics and Mixing connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Nuclear Engineering Thermal-Hydraulics and Fluid Dynamics and Mixing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10433",
+            "name": "Carcinogens and Genotoxicity Assessment",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2122910156"
+        ],
+        "research_question": "How are Essential Oils and Antimicrobial Activity and Carcinogens and Genotoxicity Assessment connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Essential Oils and Antimicrobial Activity and Carcinogens and Genotoxicity Assessment will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11382",
+            "name": "Fluid Dynamics and Heat Transfer",
             "field": "Engineering",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10711",
-            "name": "Target Tracking and Data Fusion in Sensor Networks",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2117102490"
+          "https://openalex.org/W2036549092"
         ],
-        "research_question": "How are Spacecraft Dynamics and Control and Target Tracking and Data Fusion in Sensor Networks connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Spacecraft Dynamics and Control and Target Tracking and Data Fusion in Sensor Networks will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Nuclear Engineering Thermal-Hydraulics and Fluid Dynamics and Heat Transfer connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Nuclear Engineering Thermal-Hydraulics and Fluid Dynamics and Heat Transfer will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13923",
+            "name": "Nuclear and radioactivity studies",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2162526793"
+        ],
+        "research_question": "How are Nuclear Engineering Thermal-Hydraulics and Nuclear and radioactivity studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Nuclear Engineering Thermal-Hydraulics and Nuclear and radioactivity studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12147",
+            "name": "Urban and Rural Development Challenges",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T12993",
-            "name": "Psychology of Development and Education",
-            "field": "Psychology",
+            "id": "https://openalex.org/T13762",
+            "name": "Education and Labor Relations",
+            "field": "Economics, Econometrics and Finance",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W23975851"
+          "https://openalex.org/W2129874640"
         ],
-        "research_question": "How are Values and Moral Education and Psychology of Development and Education connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Values and Moral Education and Psychology of Development and Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Urban and Rural Development Challenges and Education and Labor Relations connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Urban and Rural Development Challenges and Education and Labor Relations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4358,45 +4385,44 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 21,
-    "new_candidate_leads": 11,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-681b3ad7bebae150",
-      "key": "https://openalex.org/T12520|https://openalex.org/T12531",
+      "id": "lead-8d08f0451f99587e",
+      "key": "https://openalex.org/T10771|https://openalex.org/T12789",
       "topics": [
         {
-          "id": "https://openalex.org/T12531",
-          "name": "Values and Moral Education",
-          "field": "Social Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T10771",
+          "name": "Wound Healing and Treatments",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T12520",
-          "name": "Psychology of Moral and Emotional Judgment",
-          "field": "Neuroscience",
+          "id": "https://openalex.org/T12789",
+          "name": "Planarian Biology and Electrostimulation",
+          "field": "Biochemistry, Genetics and Molecular Biology",
           "domain": "Life Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Values and Moral Education and Psychology of Moral and Emotional Judgment associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Values and Moral Education and Psychology of Moral and Emotional Judgment; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Wound Healing and Treatments and Planarian Biology and Electrostimulation associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Wound Healing and Treatments and Planarian Biology and Electrostimulation; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 4,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2165940344",
-          "https://openalex.org/W1945038827",
-          "https://openalex.org/W183173049",
-          "https://openalex.org/W23975851"
+          "https://openalex.org/W2085293124",
+          "https://openalex.org/W3004227146",
+          "https://openalex.org/W1989021197"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7557,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.529,
+        "literature_signal": 0.455,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4435,42 +4461,41 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-681b3ad7bebae150",
-        "key": "https://openalex.org/T12520|https://openalex.org/T12531",
+        "id": "lead-8d08f0451f99587e",
+        "key": "https://openalex.org/T10771|https://openalex.org/T12789",
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10771",
+            "name": "Wound Healing and Treatments",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12520",
-            "name": "Psychology of Moral and Emotional Judgment",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T12789",
+            "name": "Planarian Biology and Electrostimulation",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Values and Moral Education and Psychology of Moral and Emotional Judgment associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Values and Moral Education and Psychology of Moral and Emotional Judgment; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Wound Healing and Treatments and Planarian Biology and Electrostimulation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Wound Healing and Treatments and Planarian Biology and Electrostimulation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 4,
+          "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2165940344",
-            "https://openalex.org/W1945038827",
-            "https://openalex.org/W183173049",
-            "https://openalex.org/W23975851"
+            "https://openalex.org/W2085293124",
+            "https://openalex.org/W3004227146",
+            "https://openalex.org/W1989021197"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
+        "priority_score": 0.7411,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4508,101 +4533,30 @@
         }
       },
       {
-        "id": "lead-bdedb29644ca413a",
-        "key": "https://openalex.org/T10042|https://openalex.org/T11577",
+        "id": "lead-a79f6472a85ebc30",
+        "key": "https://openalex.org/T10225|https://openalex.org/T10908",
         "topics": [
           {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11577",
-            "name": "Cognitive Abilities and Testing",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Neural and Behavioral Psychology Studies and Cognitive Abilities and Testing associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Neural and Behavioral Psychology Studies and Cognitive Abilities and Testing; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2124517301",
-            "https://openalex.org/W4211081781"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-a9c43e79cdf48568",
-        "key": "https://openalex.org/T10042|https://openalex.org/T11605",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11605",
-            "name": "Visual Attention and Saliency Detection",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T10908",
+            "name": "Analytical Chemistry and Chromatography",
+            "field": "Chemistry",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Neural and Behavioral Psychology Studies and Visual Attention and Saliency Detection associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Neural and Behavioral Psychology Studies and Visual Attention and Saliency Detection; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Essential Oils and Antimicrobial Activity and Analytical Chemistry and Chromatography associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Essential Oils and Antimicrobial Activity and Analytical Chemistry and Chromatography; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2156761163",
-            "https://openalex.org/W2156046656"
+            "https://openalex.org/W1551117872",
+            "https://openalex.org/W2581701212"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4650,32 +4604,103 @@
         }
       },
       {
-        "id": "lead-5dc71aca99d5e5ef",
-        "key": "https://openalex.org/T12531|https://openalex.org/T14024",
+        "id": "lead-9facc02a664b0c82",
+        "key": "https://openalex.org/T10225|https://openalex.org/T13128",
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T14024",
-            "name": "Education, Philosophy, and Society",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13128",
+            "name": "Chromatography in Natural Products",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Values and Moral Education and Education, Philosophy, and Society associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Values and Moral Education and Education, Philosophy, and Society; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Essential Oils and Antimicrobial Activity and Chromatography in Natural Products associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Essential Oils and Antimicrobial Activity and Chromatography in Natural Products; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W1551117872",
+            "https://openalex.org/W2581701212"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-341569a33471e7cb",
+        "key": "https://openalex.org/T10850|https://openalex.org/T12560",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10850",
+            "name": "Heat Transfer and Boiling Studies",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Nuclear Engineering Thermal-Hydraulics and Heat Transfer and Boiling Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Nuclear Engineering Thermal-Hydraulics and Heat Transfer and Boiling Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W1492851095",
-            "https://openalex.org/W629408232",
-            "https://openalex.org/W2172271648",
-            "https://openalex.org/W2066936335"
+            "https://openalex.org/W4240546190",
+            "https://openalex.org/W2036389364",
+            "https://openalex.org/W2004280506",
+            "https://openalex.org/W2045570404"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4723,42 +4748,44 @@
         }
       },
       {
-        "id": "lead-bba22ccc5c983cc7",
-        "key": "https://openalex.org/T10042|https://openalex.org/T14104",
+        "id": "lead-990f4b091cce5bfb",
+        "key": "https://openalex.org/T10225|https://openalex.org/T12526",
         "topics": [
           {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T10225",
+            "name": "Essential Oils and Antimicrobial Activity",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T14104",
-            "name": "Developmental and Educational Neuropsychology",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12526",
+            "name": "Antimicrobial agents and applications",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Neural and Behavioral Psychology Studies and Developmental and Educational Neuropsychology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Neural and Behavioral Psychology Studies and Developmental and Educational Neuropsychology; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Essential Oils and Antimicrobial Activity and Antimicrobial agents and applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Essential Oils and Antimicrobial Activity and Antimicrobial agents and applications; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 1,
+          "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W4211081781"
+            "https://openalex.org/W2158921004",
+            "https://openalex.org/W1976656293",
+            "https://openalex.org/W2028388446"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": true,
+        "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.6961,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
+          "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4793,42 +4820,44 @@
         }
       },
       {
-        "id": "lead-84b310a0d8e4242a",
-        "key": "https://openalex.org/T10042|https://openalex.org/T14434",
+        "id": "lead-e151e193f97c2618",
+        "key": "https://openalex.org/T12350|https://openalex.org/T12560",
         "topics": [
           {
-            "id": "https://openalex.org/T10042",
-            "name": "Neural and Behavioral Psychology Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T14434",
-            "name": "Neuropsychological Assessment of Executive Functions",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12350",
+            "name": "Particle Dynamics in Fluid Flows",
+            "field": "Chemical Engineering",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Neural and Behavioral Psychology Studies and Neuropsychological Assessment of Executive Functions associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Neural and Behavioral Psychology Studies and Neuropsychological Assessment of Executive Functions; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Nuclear Engineering Thermal-Hydraulics and Particle Dynamics in Fluid Flows associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Nuclear Engineering Thermal-Hydraulics and Particle Dynamics in Fluid Flows; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 1,
+          "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2124517301"
+            "https://openalex.org/W2036549092",
+            "https://openalex.org/W4240546190",
+            "https://openalex.org/W2005518669"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": true,
+        "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
+        "priority_score": 0.6961,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
+          "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4863,30 +4892,30 @@
         }
       },
       {
-        "id": "lead-48b198111274b6e3",
-        "key": "https://openalex.org/T10297|https://openalex.org/T12531",
+        "id": "lead-d60b2ca3120df9f2",
+        "key": "https://openalex.org/T10864|https://openalex.org/T12560",
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10297",
-            "name": "Philosophical Ethics and Theory",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10864",
+            "name": "Fluid Dynamics and Mixing",
+            "field": "Chemical Engineering",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Values and Moral Education and Philosophical Ethics and Theory associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Values and Moral Education and Philosophical Ethics and Theory; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Nuclear Engineering Thermal-Hydraulics and Fluid Dynamics and Mixing associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Nuclear Engineering Thermal-Hydraulics and Fluid Dynamics and Mixing; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W629408232",
-            "https://openalex.org/W183173049"
+            "https://openalex.org/W2005518669",
+            "https://openalex.org/W2045570404"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4934,30 +4963,30 @@
         }
       },
       {
-        "id": "lead-13ce1be0ec7bb8f2",
-        "key": "https://openalex.org/T11058|https://openalex.org/T12531",
+        "id": "lead-7275e699c6f354fc",
+        "key": "https://openalex.org/T12560|https://openalex.org/T12567",
         "topics": [
           {
-            "id": "https://openalex.org/T12531",
-            "name": "Values and Moral Education",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12560",
+            "name": "Nuclear Engineering Thermal-Hydraulics",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11058",
-            "name": "Ethics in Business and Education",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12567",
+            "name": "Heat transfer and supercritical fluids",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Values and Moral Education and Ethics in Business and Education associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Values and Moral Education and Ethics in Business and Education; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Nuclear Engineering Thermal-Hydraulics and Heat transfer and supercritical fluids associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Nuclear Engineering Thermal-Hydraulics and Heat transfer and supercritical fluids; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2165940344",
-            "https://openalex.org/W2066936335"
+            "https://openalex.org/W2004280506",
+            "https://openalex.org/W1996255386"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5006,8 +5035,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 69,
-      "distinct_hypothesis_keys_seen": 774,
+      "cycles_completed": 70,
+      "distinct_hypothesis_keys_seen": 786,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8396,39 +8425,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Current health expenditure per capita (US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8455,6 +8461,82 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "pubmed",
+        "name": "PubMed / NCBI E-utilities",
+        "domains": [
+          "biology",
+          "medicine",
+          "public_health",
+          "neuroscience",
+          "psychology"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "clinical",
+          "disease",
+          "health",
+          "medical",
+          "brain",
+          "mental health"
+        ],
+        "access": "public_api",
+        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
       },
       {
         "id": "zenodo",
@@ -8497,17 +8579,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "gdp_per_capita",
-        "literacy"
+        "health_spending",
+        "unemployment"
       ],
-      "priority_score": 0.7176,
+      "priority_score": 0.7126,
       "selected_labels": [
-        "GDP per capita (constant 2015 US$)",
-        "Adult literacy rate (%)"
+        "Current health expenditure per capita (US$)",
+        "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.1794,
+      "selection_score": 0.17815,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Current health expenditure per capita (US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8516,8 +8598,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 93,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 94,
+    "next_question": "Does the association between Current health expenditure per capita (US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
