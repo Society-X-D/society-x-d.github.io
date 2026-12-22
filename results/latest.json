@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261221T190332Z",
-  "started_at": "2026-12-21T19:02:42.440081+00:00",
-  "completed_at": "2026-12-21T19:03:32.653388+00:00",
+  "run_id": "20261222T012940Z",
+  "started_at": "2026-12-22T01:29:25.472351+00:00",
+  "completed_at": "2026-12-22T01:29:40.498583+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-21T19:02:42.440081+00:00",
+      "retrieved_at": "2026-12-22T01:29:25.472351+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290017342,
-      "2022": 253898460,
-      "2021": 241942408,
-      "2020": 214933088,
-      "2019": 187084206,
-      "2018": 161082375,
-      "2017": 154189565,
-      "2016": 141224017,
-      "2015": 114212458,
-      "2014": 106929092,
-      "2013": 91837800,
-      "2012": 83579773,
-      "2011": 71357288,
-      "2010": 65501141,
-      "2009": 56732156,
-      "2008": 49351208,
-      "2007": 45527377,
-      "2006": 40602823,
-      "2005": 38091931,
-      "2004": 34091296,
-      "2003": 30681845,
-      "2002": 28832760,
-      "2001": 26218600,
-      "2000": 25619430
+      "2023": 290017352,
+      "2022": 253898464,
+      "2021": 241942416,
+      "2020": 214933090,
+      "2019": 187084207,
+      "2018": 161082382,
+      "2017": 154189569,
+      "2016": 141224034,
+      "2015": 114212478,
+      "2014": 106929111,
+      "2013": 91837818,
+      "2012": 83579787,
+      "2011": 71357299,
+      "2010": 65501147,
+      "2009": 56732158,
+      "2008": 49351237,
+      "2007": 45527400,
+      "2006": 40602839,
+      "2005": 38091962,
+      "2004": 34091306,
+      "2003": 30681859,
+      "2002": 28832773,
+      "2001": 26218624,
+      "2000": 25619447
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 54,
+    "new_topics_in_sample": 61,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10498",
-        "name": "Migraine and Headache Studies",
-        "description": "This cluster of papers focuses on the pathophysiology, burden, diagnosis, treatment, and prevention of migraine and other headache disorders. It covers topics such as the role of calcitonin gene-related peptide, brain activation, trigeminal nerve function, cortical spreading depression, genetic influences, and various treatment modalities for migraine.",
-        "works_count": 113160,
+        "id": "https://openalex.org/T10291",
+        "name": "Dialysis and Renal Disease Management",
+        "description": "This cluster of papers focuses on chronic kidney disease, dialysis treatment, and associated complications such as inflammation, cardiovascular disease, and malnutrition. It explores the impact of dialysis dose, intradialytic hypotension, uremic toxins, and the role of nutrition in improving outcomes and quality of life for patients. The cluster also addresses the epidemiology of kidney disease and mortality risk factors in hemodialysis and peritoneal dialysis patients.",
+        "works_count": 175066,
         "field": "Medicine",
-        "subfield": "Clinical Neurology",
+        "subfield": "Nephrology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11974",
-        "name": "Lepidoptera: Biology and Taxonomy",
-        "description": "This cluster of papers focuses on the use of DNA barcoding to identify and classify Lepidoptera species, particularly butterflies and moths. It explores the application of DNA-based registry systems, molecular phylogenetics, and evolutionary patterns within the Lepidoptera order. The research also delves into the challenges and successes of using DNA barcodes for species identification and delimitation.",
-        "works_count": 1648603,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Insect Science",
+        "id": "https://openalex.org/T10211",
+        "name": "Computational Drug Discovery Methods",
+        "description": "This cluster of papers focuses on computational methods, virtual screening, and molecular docking techniques used in drug discovery. It covers topics such as drug target identification, pharmacokinetics, chemical properties, machine learning applications, polypharmacology, and network pharmacology.",
+        "works_count": 197595,
+        "field": "Pharmacology, Toxicology and Pharmaceutics",
+        "subfield": "Drug Discovery",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11185",
-        "name": "Integrated Energy Systems Optimization",
-        "description": "This cluster of papers focuses on the integration of renewable energy systems, including wind, water, and solar power, into existing power grids. It covers topics such as district heating, electricity storage, energy modeling, power grid flexibility, and the transition towards decarbonized energy systems.",
-        "works_count": 81443,
-        "field": "Engineering",
-        "subfield": "Electrical and Electronic Engineering",
+        "id": "https://openalex.org/T12773",
+        "name": "Water Quality and Resources Studies",
+        "description": "This cluster of papers covers a wide range of topics related to water quality, hydrogeology, sediment analysis, and environmental impact assessment. It includes statistical methods for monitoring and analyzing water quality, as well as the use of various analytical techniques for chemical analysis. The papers also address the impact of human activities on water resources and provide guidelines for data reporting.",
+        "works_count": 162616,
+        "field": "Environmental Science",
+        "subfield": "Water Science and Technology",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10605",
-        "name": "Historical Economic and Social Studies",
-        "description": "This cluster of papers explores the economic development, inequality, and various determinants of living standards in Europe and Asia from the Middle Ages to the modern era. It delves into topics such as the impact of height, wages, trade, and historical institutions on economic growth and societal well-being.",
-        "works_count": 333539,
+        "id": "https://openalex.org/T13084",
+        "name": "Education during COVID-19 pandemic",
+        "description": "This cluster of papers explores the transition from emergency remote teaching to networked digital education during the COVID-19 pandemic. It covers topics such as the challenges and opportunities of remote education, the impact on different social groups, use of technology in education, and epidemiological aspects of the pandemic.",
+        "works_count": 110775,
+        "field": "Social Sciences",
+        "subfield": "Education",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10198",
+        "name": "Heart Failure Treatment and Management",
+        "description": "This cluster of papers focuses on the diagnosis, treatment, and management of heart failure, including guidelines, epidemiology, B-type natriuretic peptide testing, cardiovascular disease burden, hospital readmission rates, risk prediction models, and the impact of renal function on outcomes.",
+        "works_count": 153249,
+        "field": "Medicine",
+        "subfield": "Cardiology and Cardiovascular Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10695",
+        "name": "Parasites and Host Interactions",
+        "description": "This cluster of papers focuses on the global impact, epidemiology, control strategies, and immune responses related to helminth infections, with a specific emphasis on schistosomiasis and soil-transmitted helminths. The papers cover topics such as disease burden, neglected tropical diseases, immunomodulation by parasites, and the use of praziquantel for treatment.",
+        "works_count": 113602,
+        "field": "Immunology and Microbiology",
+        "subfield": "Parasitology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11604",
+        "name": "Ship Hydrodynamics and Maneuverability",
+        "description": "This cluster of papers focuses on the comprehensive analysis, verification, and validation of computational fluid dynamics (CFD) simulations for ship hydrodynamics. It covers topics such as ship maneuvering, hydrodynamic optimization, added resistance, numerical uncertainty estimation, propeller performance, wave interactions, maneuvering coefficients, and ship motion prediction. The papers also delve into the hydroelastic effects of ships in various sea conditions.",
+        "works_count": 105857,
+        "field": "Engineering",
+        "subfield": "Ocean Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13682",
+        "name": "Engineering Education and Pedagogy",
+        "description": "This cluster of papers focuses on innovations in engineering education, curriculum development, and the integration of entrepreneurship, hands-on learning, and project-based experiences. It emphasizes assessment strategies, multidisciplinary approaches, and the cultivation of innovation, invention, teamwork, and leadership skills among engineering students.",
+        "works_count": 91696,
+        "field": "Social Sciences",
+        "subfield": "Education",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10155",
+        "name": "Nitric Oxide and Endothelin Effects",
+        "description": "This cluster of papers explores the role of nitric oxide in health and disease, particularly focusing on its involvement in endothelial dysfunction, oxidative stress, cardiovascular diseases, and the regulation of vascular function. It also delves into the impact of nitric oxide on inflammation, atherosclerosis, and mitochondrial biogenesis.",
+        "works_count": 106181,
+        "field": "Medicine",
+        "subfield": "Physiology (medical)",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10724",
+        "name": "Ion Transport and Channel Regulation",
+        "description": "This cluster of papers explores the molecular mechanisms, physiological roles, and pathophysiological implications of aquaporins, a family of water channel proteins involved in ion transport across cell membranes. The research covers various aspects such as brain edema, kidney function, regulation, and the role of aquaporins in disease.",
+        "works_count": 89853,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11320",
+        "name": "Atmospheric Ozone and Climate",
+        "description": "This cluster of papers focuses on the study of stratospheric chemistry, with a particular emphasis on the impacts of ozone depletion, changes in stratospheric water vapor, and the influence of the Brewer-Dobson circulation on climate. It also covers the role of remote sensing instruments and chemical transport models in understanding atmospheric composition and climate impact. The cluster highlights the significance of the Montreal Protocol in protecting the ozone layer and addresses the influence of solar cycle variations on stratospheric chemistry.",
+        "works_count": 70051,
+        "field": "Earth and Planetary Sciences",
+        "subfield": "Atmospheric Science",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11621",
+        "name": "Fiscal Policies and Political Economy",
+        "description": "This cluster of papers explores the political and economic impacts of fiscal policy cycles, including topics such as political budget cycles, public debt, economic growth, procyclical fiscal policy, government debt, fiscal rules, election effects on fiscal policy, and local government finance.",
+        "works_count": 84176,
         "field": "Economics, Econometrics and Finance",
         "subfield": "Economics and Econometrics",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11260",
-        "name": "Tracheal and airway disorders",
-        "description": "This cluster of papers focuses on the clinical management of tracheal and airway disorders, including topics such as tracheostomy, airway stenosis, tissue engineering for tracheal replacement, bronchomalacia, percutaneous tracheotomy, laryngotracheal stenosis, pediatric airway surgery, endobronchial stents, and the impact of mechanical ventilation.",
-        "works_count": 77591,
-        "field": "Medicine",
-        "subfield": "Pulmonary and Respiratory Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11020",
-        "name": "Immune Cell Function and Interaction",
-        "description": "This cluster of papers explores the role of natural killer (NK) cells in immunity, including their recognition mechanisms, activation, education, development, and potential for therapy. It covers topics such as NK cell receptors, immune inhibitory receptors, NKG2D immunoreceptor, and the use of NK cells in immunotherapy.",
-        "works_count": 46280,
-        "field": "Immunology and Microbiology",
-        "subfield": "Immunology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11414",
-        "name": "Quantum optics and atomic interactions",
-        "description": "This cluster of papers focuses on the phenomenon of slow light propagation and quantum memory in coherent media, particularly using techniques such as electromagnetically induced transparency, optical quantum memory, and photon storage in atomic ensembles. The research explores applications in ultraslow pulses, optical bistability, and quantum entanglement, often involving photonic crystal structures.",
-        "works_count": 59436,
-        "field": "Physics and Astronomy",
-        "subfield": "Atomic and Molecular Physics, and Optics",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10503",
-        "name": "Global Financial Crisis and Policies",
-        "description": "This cluster of papers explores topics related to international finance, capital flows, exchange rate regimes, sovereign debt crises, global imbalances, financial liberalization, and the role of institutions such as the IMF. It delves into the dynamics of capital flows, the impact of financial integration on economies, the management of currency crises, and the synchronization of business cycles across countries.",
-        "works_count": 186074,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Finance",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12064",
-        "name": "Intraperitoneal and Appendiceal Malignancies",
-        "description": "This cluster of papers focuses on the management of peritoneal carcinomatosis from digestive tract cancers, particularly colorectal cancer and gastric cancer. It includes studies on cytoreductive surgery, intraperitoneal chemotherapy, hyperthermic intraperitoneal chemotherapy, and survival analysis in patients with peritoneal metastases. The cluster also covers topics such as pseudomyxoma peritonei, appendiceal neoplasms, and the treatment of peritoneal surface malignancy.",
-        "works_count": 26631,
-        "field": "Medicine",
-        "subfield": "Surgery",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12744",
-        "name": "Medical Device Sterilization and Disinfection",
-        "description": "This cluster of papers focuses on the risk of infections related to endoscopic procedures, particularly concerning the transmission of multidrug-resistant bacteria, biofilm accumulation, and the effectiveness of disinfection and sterilization methods for endoscopes. It also discusses outbreaks, surveillance testing, and guidelines for reprocessing flexible gastrointestinal endoscopes.",
-        "works_count": 33286,
-        "field": "Immunology and Microbiology",
-        "subfield": "Microbiology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11869",
-        "name": "Per- and polyfluoroalkyl substances research",
-        "description": "This cluster of papers focuses on the environmental contamination, global distribution, monitoring, and toxicological findings of perfluoroalkyl and polyfluoroalkyl substances (PFASs). It explores their sources, fate, transport, bioaccumulation, and potential health effects on humans and wildlife. The papers also discuss exposure pathways, biological monitoring, and the presence of PFASs in various environmental compartments.",
-        "works_count": 33663,
-        "field": "Environmental Science",
-        "subfield": "Environmental Chemistry",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11743",
-        "name": "Political Economy and Marxism",
-        "description": "This cluster of papers explores the critique of political economy, capitalist development, imperialism, labor theory of value, globalization, social reproduction, neoliberalism, class struggle, and ecological economics from a Marxist perspective.",
-        "works_count": 179399,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,301 +4069,299 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10498",
-            "name": "Migraine and Headache Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10852",
-            "name": "Temporomandibular Joint Disorders",
-            "field": "Dentistry",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10002",
+            "name": "Advanced Chemical Physics Studies",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 6,
         "example_work_ids": [
-          "https://openalex.org/W2801085490",
-          "https://openalex.org/W2769724041",
-          "https://openalex.org/W4298184796",
-          "https://openalex.org/W2162104155",
-          "https://openalex.org/W2047455969"
+          "https://openalex.org/W2134967712",
+          "https://openalex.org/W2593436234",
+          "https://openalex.org/W2147993766",
+          "https://openalex.org/W2169678694",
+          "https://openalex.org/W2606780347"
         ],
-        "research_question": "How are Migraine and Headache Studies and Temporomandibular Joint Disorders connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Migraine and Headache Studies and Temporomandibular Joint Disorders will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Computational Drug Discovery Methods and Advanced Chemical Physics Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Computational Drug Discovery Methods and Advanced Chemical Physics Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10044",
+            "name": "Protein Structure and Dynamics",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W2134967712",
+          "https://openalex.org/W2105668062",
+          "https://openalex.org/W2147993766",
+          "https://openalex.org/W2158534713",
+          "https://openalex.org/W1985588649"
+        ],
+        "research_question": "How are Computational Drug Discovery Methods and Protein Structure and Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Computational Drug Discovery Methods and Protein Structure and Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12773",
+            "name": "Water Quality and Resources Studies",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11007",
-            "name": "Hybrid Renewable Energy Systems",
-            "field": "Energy",
+            "id": "https://openalex.org/T10398",
+            "name": "Groundwater and Isotope Geochemistry",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2811133697",
-          "https://openalex.org/W1964919311",
-          "https://openalex.org/W2118412746"
+          "https://openalex.org/W2147380432",
+          "https://openalex.org/W2064299399",
+          "https://openalex.org/W580339029"
         ],
-        "research_question": "How are Integrated Energy Systems Optimization and Hybrid Renewable Energy Systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Integrated Energy Systems Optimization and Hybrid Renewable Energy Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Water Quality and Resources Studies and Groundwater and Isotope Geochemistry connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Water Quality and Resources Studies and Groundwater and Isotope Geochemistry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10605",
-            "name": "Historical Economic and Social Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11743",
-            "name": "Political Economy and Marxism",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2047422145",
-          "https://openalex.org/W4206942429"
-        ],
-        "research_question": "How are Historical Economic and Social Studies and Political Economy and Marxism connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Historical Economic and Social Studies and Political Economy and Marxism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10605",
-            "name": "Historical Economic and Social Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13000",
-            "name": "World Systems and Global Transformations",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2994707985",
-          "https://openalex.org/W1588563877"
-        ],
-        "research_question": "How are Historical Economic and Social Studies and World Systems and Global Transformations connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Historical Economic and Social Studies and World Systems and Global Transformations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
+            "id": "https://openalex.org/T12773",
+            "name": "Water Quality and Resources Studies",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T14481",
-            "name": "Renewable Energy and Sustainability",
-            "field": "Energy",
+            "id": "https://openalex.org/T10032",
+            "name": "Marine Plankton and Biogeochemistry",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2911892655",
-          "https://openalex.org/W1964919311"
+          "https://openalex.org/W1491619236",
+          "https://openalex.org/W2147380432"
         ],
-        "research_question": "How are Integrated Energy Systems Optimization and Renewable Energy and Sustainability connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Integrated Energy Systems Optimization and Renewable Energy and Sustainability will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Water Quality and Resources Studies and Marine Plankton and Biogeochemistry connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Water Quality and Resources Studies and Marine Plankton and Biogeochemistry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12639",
-            "name": "Global Energy and Sustainability Research",
-            "field": "Energy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2911892655",
-          "https://openalex.org/W2118412746"
-        ],
-        "research_question": "How are Integrated Energy Systems Optimization and Global Energy and Sustainability Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Integrated Energy Systems Optimization and Global Energy and Sustainability Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12271",
-            "name": "Renewable energy and sustainable power systems",
-            "field": "Energy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2055603026",
-          "https://openalex.org/W3201172961"
-        ],
-        "research_question": "How are Integrated Energy Systems Optimization and Renewable energy and sustainable power systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Integrated Energy Systems Optimization and Renewable energy and sustainable power systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10471",
-            "name": "Climate Change Policy and Economics",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2811133697",
-          "https://openalex.org/W3201172961"
-        ],
-        "research_question": "How are Integrated Energy Systems Optimization and Climate Change Policy and Economics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Integrated Energy Systems Optimization and Climate Change Policy and Economics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11974",
-            "name": "Lepidoptera: Biology and Taxonomy",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10012",
-            "name": "Genetic diversity and population structure",
+            "id": "https://openalex.org/T11178",
+            "name": "Receptor Mechanisms and Signaling",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2049837214",
-          "https://openalex.org/W2152282949"
+          "https://openalex.org/W2105668062"
         ],
-        "research_question": "How are Lepidoptera: Biology and Taxonomy and Genetic diversity and population structure connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Lepidoptera: Biology and Taxonomy and Genetic diversity and population structure will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Computational Drug Discovery Methods and Receptor Mechanisms and Signaling connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Computational Drug Discovery Methods and Receptor Mechanisms and Signaling will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10605",
-            "name": "Historical Economic and Social Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T14101",
-            "name": "Financial Crisis of the 21st Century",
+            "id": "https://openalex.org/T13297",
+            "name": "History and advancements in chemistry",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2043699734"
+          "https://openalex.org/W2169678694"
         ],
-        "research_question": "How are Historical Economic and Social Studies and Financial Crisis of the 21st Century connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Historical Economic and Social Studies and Financial Crisis of the 21st Century will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Computational Drug Discovery Methods and History and advancements in chemistry connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Computational Drug Discovery Methods and History and advancements in chemistry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10605",
-            "name": "Historical Economic and Social Studies",
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11948",
+            "name": "Machine Learning in Materials Science",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2606780347"
+        ],
+        "research_question": "How are Computational Drug Discovery Methods and Machine Learning in Materials Science connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Computational Drug Discovery Methods and Machine Learning in Materials Science will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11908",
+            "name": "Protein Interaction Studies and Fluorescence Analysis",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2158534713"
+        ],
+        "research_question": "How are Computational Drug Discovery Methods and Protein Interaction Studies and Fluorescence Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Computational Drug Discovery Methods and Protein Interaction Studies and Fluorescence Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10291",
+            "name": "Dialysis and Renal Disease Management",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10086",
+            "name": "Alzheimer's disease research and treatments",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1974583546"
+        ],
+        "research_question": "How are Dialysis and Renal Disease Management and Alzheimer's disease research and treatments connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dialysis and Renal Disease Management and Alzheimer's disease research and treatments will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10291",
+            "name": "Dialysis and Renal Disease Management",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W3074864365"
+        ],
+        "research_question": "How are Dialysis and Renal Disease Management and Dietetics, Nutrition, and Education connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dialysis and Renal Disease Management and Dietetics, Nutrition, and Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10291",
+            "name": "Dialysis and Renal Disease Management",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10858",
+            "name": "Clinical Nutrition and Gastroenterology",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2030940155"
+        ],
+        "research_question": "How are Dialysis and Renal Disease Management and Clinical Nutrition and Gastroenterology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dialysis and Renal Disease Management and Clinical Nutrition and Gastroenterology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13084",
+            "name": "Education during COVID-19 pandemic",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11711",
+            "name": "COVID-19 Pandemic Impacts",
             "field": "Economics, Econometrics and Finance",
             "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13235",
-            "name": "Management Theory and Practice",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2047422145"
+          "https://openalex.org/W3017029353"
         ],
-        "research_question": "How are Historical Economic and Social Studies and Management Theory and Practice connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Historical Economic and Social Studies and Management Theory and Practice will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10905",
-            "name": "Solar Thermal and Photovoltaic Systems",
-            "field": "Energy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2055603026"
-        ],
-        "research_question": "How are Integrated Energy Systems Optimization and Solar Thermal and Photovoltaic Systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Integrated Energy Systems Optimization and Solar Thermal and Photovoltaic Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Education during COVID-19 pandemic and COVID-19 Pandemic Impacts connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Education during COVID-19 pandemic and COVID-19 Pandemic Impacts will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4373,20 +4371,7 @@
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
       "topic_links": [],
-      "dataset_search": [
-        {
-          "topic": "Migraine and Headache Studies",
-          "error": "TimeoutError"
-        },
-        {
-          "topic": "Lepidoptera: Biology and Taxonomy",
-          "error": "TimeoutError"
-        },
-        {
-          "topic": "Historical Economic and Social Studies",
-          "error": "TimeoutError"
-        }
-      ]
+      "dataset_search": []
     }
   },
   "autonomous_research": {
@@ -4399,48 +4384,48 @@
       "reviewer"
     ],
     "candidate_leads_generated": 22,
-    "new_candidate_leads": 12,
+    "new_candidate_leads": 11,
     "selected_next_investigation": {
-      "id": "lead-24c8b40778ea1dd2",
-      "key": "https://openalex.org/T10498|https://openalex.org/T10852",
+      "id": "lead-b73e07a28695f0ac",
+      "key": "https://openalex.org/T10002|https://openalex.org/T10211",
       "topics": [
         {
-          "id": "https://openalex.org/T10498",
-          "name": "Migraine and Headache Studies",
-          "field": "Medicine",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T10211",
+          "name": "Computational Drug Discovery Methods",
+          "field": "Pharmacology, Toxicology and Pharmaceutics",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T10852",
-          "name": "Temporomandibular Joint Disorders",
-          "field": "Dentistry",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T10002",
+          "name": "Advanced Chemical Physics Studies",
+          "field": "Physics and Astronomy",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Migraine and Headache Studies and Temporomandibular Joint Disorders associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Migraine and Headache Studies and Temporomandibular Joint Disorders; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Computational Drug Discovery Methods and Advanced Chemical Physics Studies associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Computational Drug Discovery Methods and Advanced Chemical Physics Studies; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 6,
         "example_work_ids": [
-          "https://openalex.org/W2801085490",
-          "https://openalex.org/W2769724041",
-          "https://openalex.org/W4298184796",
-          "https://openalex.org/W2162104155",
-          "https://openalex.org/W2047455969"
+          "https://openalex.org/W2134967712",
+          "https://openalex.org/W2593436234",
+          "https://openalex.org/W2147993766",
+          "https://openalex.org/W2169678694",
+          "https://openalex.org/W2606780347"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7227,
+      "priority_score": 0.7778,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.639,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4476,114 +4461,43 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-24c8b40778ea1dd2",
-        "key": "https://openalex.org/T10498|https://openalex.org/T10852",
+        "id": "lead-b73e07a28695f0ac",
+        "key": "https://openalex.org/T10002|https://openalex.org/T10211",
         "topics": [
           {
-            "id": "https://openalex.org/T10498",
-            "name": "Migraine and Headache Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10852",
-            "name": "Temporomandibular Joint Disorders",
-            "field": "Dentistry",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Migraine and Headache Studies and Temporomandibular Joint Disorders associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Migraine and Headache Studies and Temporomandibular Joint Disorders; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 5,
-          "example_work_ids": [
-            "https://openalex.org/W2801085490",
-            "https://openalex.org/W2769724041",
-            "https://openalex.org/W4298184796",
-            "https://openalex.org/W2162104155",
-            "https://openalex.org/W2047455969"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7227,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.589,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-37aa60577e86b79a",
-        "key": "https://openalex.org/T10471|https://openalex.org/T11185",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10002",
+            "name": "Advanced Chemical Physics Studies",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10471",
-            "name": "Climate Change Policy and Economics",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Integrated Energy Systems Optimization and Climate Change Policy and Economics associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Integrated Energy Systems Optimization and Climate Change Policy and Economics; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Computational Drug Discovery Methods and Advanced Chemical Physics Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Computational Drug Discovery Methods and Advanced Chemical Physics Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 6,
           "example_work_ids": [
-            "https://openalex.org/W2811133697",
-            "https://openalex.org/W3201172961"
+            "https://openalex.org/W2134967712",
+            "https://openalex.org/W2593436234",
+            "https://openalex.org/W2147993766",
+            "https://openalex.org/W2169678694",
+            "https://openalex.org/W2606780347"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.7778,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.639,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4621,31 +4535,31 @@
         }
       },
       {
-        "id": "lead-03d587cfbadca7e3",
-        "key": "https://openalex.org/T11007|https://openalex.org/T11185",
+        "id": "lead-934bab542e81e291",
+        "key": "https://openalex.org/T10398|https://openalex.org/T12773",
         "topics": [
           {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
+            "id": "https://openalex.org/T12773",
+            "name": "Water Quality and Resources Studies",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11007",
-            "name": "Hybrid Renewable Energy Systems",
-            "field": "Energy",
+            "id": "https://openalex.org/T10398",
+            "name": "Groundwater and Isotope Geochemistry",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Integrated Energy Systems Optimization and Hybrid Renewable Energy Systems associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Integrated Energy Systems Optimization and Hybrid Renewable Energy Systems; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Water Quality and Resources Studies and Groundwater and Isotope Geochemistry associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Water Quality and Resources Studies and Groundwater and Isotope Geochemistry; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2811133697",
-            "https://openalex.org/W1964919311",
-            "https://openalex.org/W2118412746"
+            "https://openalex.org/W2147380432",
+            "https://openalex.org/W2064299399",
+            "https://openalex.org/W580339029"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4693,40 +4607,320 @@
         }
       },
       {
-        "id": "lead-3cd6b76f70f389e0",
-        "key": "https://openalex.org/T10012|https://openalex.org/T11974",
+        "id": "lead-e396a9527e5030ee",
+        "key": "https://openalex.org/T10086|https://openalex.org/T10291",
         "topics": [
           {
-            "id": "https://openalex.org/T11974",
-            "name": "Lepidoptera: Biology and Taxonomy",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T10291",
+            "name": "Dialysis and Renal Disease Management",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10086",
+            "name": "Alzheimer's disease research and treatments",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Dialysis and Renal Disease Management and Alzheimer's disease research and treatments associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Dialysis and Renal Disease Management and Alzheimer's disease research and treatments; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W1974583546"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-728521adad74d937",
+        "key": "https://openalex.org/T10211|https://openalex.org/T11948",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10012",
-            "name": "Genetic diversity and population structure",
+            "id": "https://openalex.org/T11948",
+            "name": "Machine Learning in Materials Science",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Computational Drug Discovery Methods and Machine Learning in Materials Science associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Computational Drug Discovery Methods and Machine Learning in Materials Science; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2606780347"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-e82a2560fa663ba9",
+        "key": "https://openalex.org/T10211|https://openalex.org/T13297",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13297",
+            "name": "History and advancements in chemistry",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Computational Drug Discovery Methods and History and advancements in chemistry associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Computational Drug Discovery Methods and History and advancements in chemistry; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2169678694"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-0b2ae2be09ab3934",
+        "key": "https://openalex.org/T10032|https://openalex.org/T12773",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12773",
+            "name": "Water Quality and Resources Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10032",
+            "name": "Marine Plankton and Biogeochemistry",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Water Quality and Resources Studies and Marine Plankton and Biogeochemistry associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Water Quality and Resources Studies and Marine Plankton and Biogeochemistry; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W1491619236",
+            "https://openalex.org/W2147380432"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-df422fc55d413810",
+        "key": "https://openalex.org/T10211|https://openalex.org/T11178",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11178",
+            "name": "Receptor Mechanisms and Signaling",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Lepidoptera: Biology and Taxonomy and Genetic diversity and population structure associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Lepidoptera: Biology and Taxonomy and Genetic diversity and population structure; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Computational Drug Discovery Methods and Receptor Mechanisms and Signaling associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Computational Drug Discovery Methods and Receptor Mechanisms and Signaling; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2049837214",
-            "https://openalex.org/W2152282949"
+            "https://openalex.org/W2105668062"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4764,253 +4958,39 @@
         }
       },
       {
-        "id": "lead-b3869d432ec21cd6",
-        "key": "https://openalex.org/T10605|https://openalex.org/T11743",
+        "id": "lead-f708f4cfb76b5d3d",
+        "key": "https://openalex.org/T10211|https://openalex.org/T11908",
         "topics": [
           {
-            "id": "https://openalex.org/T10605",
-            "name": "Historical Economic and Social Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11743",
-            "name": "Political Economy and Marxism",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11908",
+            "name": "Protein Interaction Studies and Fluorescence Analysis",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Historical Economic and Social Studies and Political Economy and Marxism associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Historical Economic and Social Studies and Political Economy and Marxism; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Computational Drug Discovery Methods and Protein Interaction Studies and Fluorescence Analysis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Computational Drug Discovery Methods and Protein Interaction Studies and Fluorescence Analysis; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2047422145",
-            "https://openalex.org/W4206942429"
+            "https://openalex.org/W2158534713"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-d66523e829184ebe",
-        "key": "https://openalex.org/T10605|https://openalex.org/T13000",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10605",
-            "name": "Historical Economic and Social Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13000",
-            "name": "World Systems and Global Transformations",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Historical Economic and Social Studies and World Systems and Global Transformations associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Historical Economic and Social Studies and World Systems and Global Transformations; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2994707985",
-            "https://openalex.org/W1588563877"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-c7785ed1510473ce",
-        "key": "https://openalex.org/T11185|https://openalex.org/T12271",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12271",
-            "name": "Renewable energy and sustainable power systems",
-            "field": "Energy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Integrated Energy Systems Optimization and Renewable energy and sustainable power systems associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Integrated Energy Systems Optimization and Renewable energy and sustainable power systems; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2055603026",
-            "https://openalex.org/W3201172961"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-bdf311c30101b409",
-        "key": "https://openalex.org/T11185|https://openalex.org/T12639",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11185",
-            "name": "Integrated Energy Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12639",
-            "name": "Global Energy and Sustainability Research",
-            "field": "Energy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Integrated Energy Systems Optimization and Global Energy and Sustainability Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Integrated Energy Systems Optimization and Global Energy and Sustainability Research; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2911892655",
-            "https://openalex.org/W2118412746"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -5049,8 +5029,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 73,
-      "distinct_hypothesis_keys_seen": 821,
+      "cycles_completed": 74,
+      "distinct_hypothesis_keys_seen": 832,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8439,44 +8419,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8505,29 +8457,6 @@
         "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
-        "id": "gbif",
-        "name": "Global Biodiversity Information Facility",
-        "domains": [
-          "biology",
-          "ecology",
-          "biodiversity",
-          "environment"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "species",
-          "occurrence",
-          "wildlife",
-          "plants",
-          "animals"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.gbif.org/v1/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
-      },
-      {
         "id": "openalex",
         "name": "OpenAlex",
         "domains": [
@@ -8549,6 +8478,34 @@
         "auth_required": false,
         "integration_status": "active_literature_only",
         "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
         "id": "zenodo",
@@ -8591,17 +8548,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "life_expectancy",
+        "infant_mortality",
         "urban_population"
       ],
-      "priority_score": 0.9941,
+      "priority_score": 0.9892,
       "selected_labels": [
-        "Life expectancy at birth (years)",
+        "Infant mortality (per 1,000 live births)",
         "Urban population (% of total)"
       ],
-      "selection_score": 0.165683,
+      "selection_score": 0.164867,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8610,8 +8567,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 97,
-    "next_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 98,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
