@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261223T172325Z",
-  "started_at": "2026-12-23T17:23:05.248218+00:00",
-  "completed_at": "2026-12-23T17:23:25.208389+00:00",
+  "run_id": "20261223T230144Z",
+  "started_at": "2026-12-23T23:01:27.863448+00:00",
+  "completed_at": "2026-12-23T23:01:44.833150+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-23T17:23:05.248218+00:00",
+      "retrieved_at": "2026-12-23T23:01:27.863448+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290024385,
-      "2022": 253904660,
-      "2021": 241947990,
-      "2020": 214935215,
-      "2019": 187084607,
-      "2018": 161084817,
-      "2017": 154188326,
-      "2016": 141224389,
-      "2015": 114211731,
-      "2014": 106928314,
-      "2013": 91837077,
-      "2012": 83576955,
-      "2011": 71355537,
-      "2010": 65501423,
-      "2009": 56732200,
-      "2008": 49351935,
-      "2007": 45525938,
-      "2006": 40601366,
-      "2005": 38090956,
-      "2004": 34089507,
-      "2003": 30680303,
-      "2002": 28831443,
-      "2001": 26216300,
-      "2000": 25617457
+      "2023": 290027481,
+      "2022": 253904854,
+      "2021": 241948121,
+      "2020": 214935292,
+      "2019": 187084639,
+      "2018": 161084864,
+      "2017": 154188366,
+      "2016": 141224416,
+      "2015": 114211837,
+      "2014": 106928505,
+      "2013": 91837108,
+      "2012": 83577206,
+      "2011": 71355778,
+      "2010": 65501608,
+      "2009": 56732227,
+      "2008": 49351997,
+      "2007": 45525993,
+      "2006": 40601524,
+      "2005": 38091035,
+      "2004": 34089639,
+      "2003": 30680357,
+      "2002": 28831640,
+      "2001": 26216445,
+      "2000": 25617484
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 59,
+    "new_topics_in_sample": 61,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10293",
-        "name": "Thyroid Disorders and Treatments",
-        "description": "This cluster of papers explores various aspects of thyroid disease, including the regulation of thyroid hormones, the impact of thyroid dysfunction during pregnancy, cardiovascular risks associated with thyroid disorders, the role of iodine deficiency, and the relationship between thyroid function and neurodevelopment. It also covers topics such as autoimmune thyroid disease and the effects of thyroid hormones on different physiological systems.",
-        "works_count": 221104,
+        "id": "https://openalex.org/T10877",
+        "name": "Allergic Rhinitis and Sensitization",
+        "description": "This cluster of papers focuses on the impact of allergic rhinitis on asthma, including allergen-specific immunotherapy, immunological mechanisms, and the influence of environmental factors such as pollen allergy and climate change. It also addresses the epidemiology, quality of life, and management strategies for allergic rhinitis and its comorbidity with asthma.",
+        "works_count": 114682,
+        "field": "Medicine",
+        "subfield": "Immunology and Allergy",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T14050",
+        "name": "Forest Ecology and Conservation",
+        "description": "This cluster of papers focuses on various aspects of agroforestry, biodiversity conservation, and sustainable land management practices. It covers topics such as medicinal plant diversity, forest health assessment, land suitability evaluation, community-based forest management, and the use of geographic information systems for mapping and monitoring. The cluster also explores the role of social capital in supporting agroforestry initiatives and emphasizes the importance of climate resilience and soil conservation in these practices.",
+        "works_count": 26667,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Forestry",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10479",
+        "name": "Structural Behavior of Reinforced Concrete",
+        "description": "This cluster of papers focuses on the use of Fiber-Reinforced Polymer (FRP) composites in construction, particularly in strengthening concrete structures. It covers topics such as design-oriented stress–strain models for FRP-confined concrete, bond-slip models for FRP sheets/plates bonded to concrete, and the durability performance of FRP reinforcing bars. The cluster also explores the behavior of FRP-confined concrete under axial compression, finite element analysis of FRP-to-concrete bonded joints, and stress–strain models for concrete confined by FRP composites.",
+        "works_count": 182159,
+        "field": "Engineering",
+        "subfield": "Building and Construction",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10475",
+        "name": "Psychological Well-being and Life Satisfaction",
+        "description": "This cluster of papers focuses on the role of positive emotions, well-being, and mental health, encompassing topics such as positive psychology, happiness, subjective well-being, resilience, gratitude, and eudaimonia. It explores the impact of positive emotions on individual flourishing and the broader implications for mental health and societal well-being.",
+        "works_count": 116007,
+        "field": "Psychology",
+        "subfield": "Social Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10832",
+        "name": "Pituitary Gland Disorders and Treatments",
+        "description": "This cluster of papers focuses on the diagnosis and management of various pituitary disorders, including pituitary adenomas, Cushing's syndrome, acromegaly, and craniopharyngiomas. It covers topics such as hormonal replacement, endoscopic surgery, somatostatin analogues, and the impact of these disorders on growth hormone and prolactin levels.",
+        "works_count": 111457,
         "field": "Medicine",
         "subfield": "Endocrinology, Diabetes and Metabolism",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10497",
-        "name": "Fungal and yeast genetics research",
-        "description": "This cluster of papers focuses on the genomic expression programs, protein production, and cellular responses of yeast organisms to environmental changes, stress, and fungal pathogens. It also explores the genetic and metabolic regulation, gene knockout techniques, and signaling pathways in yeast.",
-        "works_count": 150326,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
+        "id": "https://openalex.org/T12211",
+        "name": "Aluminum toxicity and tolerance in plants and animals",
+        "description": "This cluster of papers explores the mechanisms of aluminum toxicity and tolerance in plants, focusing on topics such as aluminum resistance, organic anion exudation, neurotoxic effects, gene regulation, and oxidative stress. It also delves into the impact of metallic exposure, cell wall polysaccharides, and mitochondrial dysfunction on plant response to aluminum. The research encompasses a wide range of fields including plant biology, genetics, neurobiology, and environmental health.",
+        "works_count": 17366,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10470",
-        "name": "Usability and User Interface Design",
-        "description": "This cluster of papers focuses on the evaluation of usability in human-computer interaction, with an emphasis on user-centered design, mobile applications, cultural adaptation, and collaborative work. It covers various methods and techniques for assessing and improving the usability of interfaces, including heuristic evaluation, task analysis, and the involvement of users in the design process.",
-        "works_count": 151339,
-        "field": "Computer Science",
-        "subfield": "Human-Computer Interaction",
+        "id": "https://openalex.org/T10046",
+        "name": "Stability and Control of Uncertain Systems",
+        "description": "This cluster of papers focuses on the modeling, optimization, and control of networked control systems, covering topics such as stability analysis, event-triggered control, time-delay systems, robust control, switched systems, H8 control, fuzzy control, distributed control, and communication constraints.",
+        "works_count": 119126,
+        "field": "Engineering",
+        "subfield": "Control and Systems Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13150",
-        "name": "Study and Philosophy of Religion",
-        "description": "This cluster of papers encompasses a wide range of topics related to the theoretical and comparative study of religion, including philosophy, methodology, cultural discourse, sacred space, historical research, social constructionism, and ethics. It explores the complexities of religious phenomena from various perspectives and aims to advance the understanding of religion as a cultural and social construct.",
-        "works_count": 191214,
-        "field": "Arts and Humanities",
-        "subfield": "Philosophy",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10445",
-        "name": "Antioxidant Activity and Oxidative Stress",
-        "description": "This cluster of papers explores the role of oxidative stress, antioxidants, lipid peroxidation, and carotenoids in various health conditions such as atherosclerosis, cardiovascular disease, cancer prevention, and eye health. It investigates the impact of reactive oxygen species, biomarkers of oxidative damage, and the potential use of vitamin E in mitigating oxidative stress-related diseases.",
-        "works_count": 91213,
-        "field": "Medicine",
-        "subfield": "Biochemistry (medical)",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10800",
-        "name": "Forensic Toxicology and Drug Analysis",
-        "description": "This cluster of papers covers a wide range of topics related to forensic toxicology, including the analysis and detection of designer drugs, cannabinoids, synthetic cathinones, and other psychoactive substances. It also explores methods for validation, assessment of matrix effects, and the clinical pharmacology and toxicity of various drugs. The papers provide insights into the advancements in forensic toxicology methods and their applications in drug analysis and toxicity assessment.",
-        "works_count": 85375,
-        "field": "Pharmacology, Toxicology and Pharmaceutics",
-        "subfield": "Toxicology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11151",
-        "name": "Advanced Topology and Set Theory",
-        "description": "This cluster of papers covers topics in model theory, topological dynamics, and their applications to homogeneous structures, o-minimal structures, large cardinals, and forcing axioms. It explores the interactions between abstract elementary classes, definable sets, and automorphism groups, with connections to Ramsey theory and the structure of compact groups.",
-        "works_count": 122744,
-        "field": "Mathematics",
-        "subfield": "Geometry and Topology",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14051",
-        "name": "Regional Economic Trends and Sectoral Structure",
-        "description": "This cluster of papers focuses on the application and development of spatial shift-share analysis in understanding economic changes, regional employment trends, tourism competitiveness, and industrial structure evolution. It also explores the dynamics of regional growth and the use of spatial econometrics to analyze regional disparities in economic development.",
-        "works_count": 70214,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Economics and Econometrics",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10526",
-        "name": "HIV/AIDS drug development and treatment",
-        "description": "This cluster of papers focuses on the efficacy and safety of antiretroviral therapy for HIV infection, including the development of drug resistance, the use of integrase inhibitors and reverse transcriptase inhibitors, and the adverse effects such as hepatotoxicity and renal toxicity. It also explores the use of nucleoside analogues for treating viral diseases.",
-        "works_count": 71909,
-        "field": "Medicine",
-        "subfield": "Infectious Diseases",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12526",
-        "name": "Antimicrobial agents and applications",
-        "description": "This cluster of papers focuses on the chemistry, design, and applications of antimicrobial polymers, particularly those containing quaternary ammonium compounds. It explores the mechanisms of action, resistance development, and surface modification for creating biocidal materials. The cluster also delves into the potential of antimicrobial polymers as alternatives to traditional antibiotics.",
-        "works_count": 51024,
-        "field": "Immunology and Microbiology",
-        "subfield": "Applied Microbiology and Biotechnology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10564",
-        "name": "Wastewater Treatment and Nitrogen Removal",
-        "description": "This cluster of papers focuses on the microbial nitrogen cycle in biological wastewater treatment systems, including the roles of nitrifying and denitrifying bacteria, anammox bacteria, and extracellular polymeric substances. It covers topics such as complete nitrification, partial nitritation/anammox, biological phosphorus removal, and nitrous oxide emission during wastewater treatment.",
-        "works_count": 118497,
-        "field": "Environmental Science",
-        "subfield": "Pollution",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11835",
-        "name": "Sustainability in Higher Education",
-        "description": "This cluster of papers focuses on sustainability education within higher education institutions, addressing the development of competencies, curriculum integration, and the institutionalization of sustainability. It explores topics such as transformative learning, leadership for sustainability, and the incorporation of sustainable development goals into educational outcomes.",
-        "works_count": 61594,
+        "id": "https://openalex.org/T11862",
+        "name": "Agriculture, Land Use, Rural Development",
+        "description": "This cluster of papers explores the intersection of agroecology, food sovereignty, and global land grabbing, with a focus on sustainable agriculture, smallholder farmers, and the political economy of agrarian change. It delves into the challenges and opportunities presented by globalization, climate change resilience, and the empowerment of peasant movements in shaping the future of food systems.",
+        "works_count": 82071,
         "field": "Social Sciences",
-        "subfield": "Education",
+        "subfield": "Development",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11068",
+        "name": "Tendon Structure and Treatment",
+        "description": "This cluster of papers focuses on the adaptation of tendons and skeletal muscles to mechanical loading, with an emphasis on the role of the extracellular matrix, stem cells, growth factors, and platelet-rich plasma in tendon health, injury, and repair. It covers various aspects of tendinopathy, biomechanics, and regeneration of tendon tissues.",
+        "works_count": 44863,
+        "field": "Medicine",
+        "subfield": "Orthopedics and Sports Medicine",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13338",
+        "name": "Pharmacological Effects and Assays",
+        "description": "This cluster of papers focuses on the effects, detection, and adverse consequences of beta-adrenergic agonists, such as clenbuterol, ractopamine, and zilpaterol, in livestock. The research covers topics such as their impact on meat quality, performance, and the development of detection methods including immunoassays and electrochemical sensors.",
+        "works_count": 12555,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Animal Science and Zoology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10736",
+        "name": "Hydrogen embrittlement and corrosion behaviors in metals",
+        "description": "This cluster of papers focuses on the phenomenon of hydrogen embrittlement in metals and alloys, particularly stainless steels. It covers topics such as passive films, corrosion behavior, microstructural properties, pitting corrosion, grain boundary engineering, electrochemical studies, hydrogen trapping, and mechanical properties.",
+        "works_count": 89666,
+        "field": "Materials Science",
+        "subfield": "Metals and Alloys",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11696",
+        "name": "Conflict Management and Negotiation",
+        "description": "This cluster of papers explores various aspects of conflict management, negotiation strategies, and the influence of emotions, gender, culture, and trust in negotiation processes. It covers topics such as task conflict, relationship conflict, team performance, intragroup trust, gender differences in negotiation outcomes, cultural influences on negotiation strategies, mediation, and the role of emotions in shaping negotiation dynamics.",
+        "works_count": 76438,
+        "field": "Business, Management and Accounting",
+        "subfield": "Organizational Behavior and Human Resource Management",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,271 +4069,124 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10497",
-            "name": "Fungal and yeast genetics research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12668",
-            "name": "Yeasts and Rust Fungi Studies",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2169333620",
-          "https://openalex.org/W2153283265",
-          "https://openalex.org/W1869907716"
-        ],
-        "research_question": "How are Fungal and yeast genetics research and Yeasts and Rust Fungi Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fungal and yeast genetics research and Yeasts and Rust Fungi Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
-            "field": "Arts and Humanities",
+            "id": "https://openalex.org/T10475",
+            "name": "Psychological Well-being and Life Satisfaction",
+            "field": "Psychology",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W1844842999",
-          "https://openalex.org/W2102217571",
-          "https://openalex.org/W4388386983"
-        ],
-        "research_question": "How are Study and Philosophy of Religion and Religion, Spirituality, and Psychology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Study and Philosophy of Religion and Religion, Spirituality, and Psychology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10525",
-            "name": "Human-Automation Interaction and Safety",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W19399978",
-          "https://openalex.org/W2032191478",
-          "https://openalex.org/W2162598207"
-        ],
-        "research_question": "How are Usability and User Interface Design and Human-Automation Interaction and Safety connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Usability and User Interface Design and Human-Automation Interaction and Safety will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11507",
-            "name": "Religion and Society Interactions",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W4241356111",
-          "https://openalex.org/W4243242860"
-        ],
-        "research_question": "How are Study and Philosophy of Religion and Religion and Society Interactions connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Study and Philosophy of Religion and Religion and Society Interactions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12839",
-            "name": "Emile Durkheim and Sociology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W4233792883"
-        ],
-        "research_question": "How are Study and Philosophy of Religion and Emile Durkheim and Sociology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Study and Philosophy of Religion and Emile Durkheim and Sociology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12864",
-            "name": "Psychoanalysis and Social Critique",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W4233792883"
-        ],
-        "research_question": "How are Study and Philosophy of Religion and Psychoanalysis and Social Critique connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Study and Philosophy of Religion and Psychoanalysis and Social Critique will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10293",
-            "name": "Thyroid Disorders and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10489",
-            "name": "Regulation of Appetite and Obesity",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1966824338"
-        ],
-        "research_question": "How are Thyroid Disorders and Treatments and Regulation of Appetite and Obesity connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Thyroid Disorders and Treatments and Regulation of Appetite and Obesity will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12481",
-            "name": "Digital Accessibility for Disabilities",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2342091124"
-        ],
-        "research_question": "How are Usability and User Interface Design and Digital Accessibility for Disabilities connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Usability and User Interface Design and Digital Accessibility for Disabilities will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10068",
-            "name": "Technology Adoption and User Behaviour",
+            "id": "https://openalex.org/T10467",
+            "name": "Psychometric Methodologies and Testing",
             "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W172711948"
+          "https://openalex.org/W2949392115",
+          "https://openalex.org/W4234193547",
+          "https://openalex.org/W2039859502"
         ],
-        "research_question": "How are Usability and User Interface Design and Technology Adoption and User Behaviour connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Usability and User Interface Design and Technology Adoption and User Behaviour will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Psychological Well-being and Life Satisfaction and Psychometric Methodologies and Testing connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Psychological Well-being and Life Satisfaction and Psychometric Methodologies and Testing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10877",
+            "name": "Allergic Rhinitis and Sensitization",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10672",
-            "name": "Design Education and Practice",
-            "field": "Engineering",
+            "id": "https://openalex.org/T11002",
+            "name": "Indoor Air Quality and Microbial Exposure",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2613049552"
+          "https://openalex.org/W2035831689",
+          "https://openalex.org/W2024282184"
         ],
-        "research_question": "How are Usability and User Interface Design and Design Education and Practice connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Usability and User Interface Design and Design Education and Practice will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Allergic Rhinitis and Sensitization and Indoor Air Quality and Microbial Exposure connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Allergic Rhinitis and Sensitization and Indoor Air Quality and Microbial Exposure will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T14050",
+            "name": "Forest Ecology and Conservation",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10709",
-            "name": "Social Robot Interaction and HRI",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10319",
+            "name": "Conservation, Biodiversity, and Resource Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2022814637",
+          "https://openalex.org/W797594667"
+        ],
+        "research_question": "How are Forest Ecology and Conservation and Conservation, Biodiversity, and Resource Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Forest Ecology and Conservation and Conservation, Biodiversity, and Resource Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T14050",
+            "name": "Forest Ecology and Conservation",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14468",
+            "name": "Plant Ecology and Soil Science",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2916904544"
+          "https://openalex.org/W3856834"
         ],
-        "research_question": "How are Usability and User Interface Design and Social Robot Interaction and HRI connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Usability and User Interface Design and Social Robot Interaction and HRI will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Forest Ecology and Conservation and Plant Ecology and Soil Science connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Forest Ecology and Conservation and Plant Ecology and Soil Science will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T14050",
+            "name": "Forest Ecology and Conservation",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10005",
+            "name": "Ecology and Vegetation Dynamics Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2006400663"
+        ],
+        "research_question": "How are Forest Ecology and Conservation and Ecology and Vegetation Dynamics Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Forest Ecology and Conservation and Ecology and Vegetation Dynamics Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4355,44 +4208,43 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 21,
-    "new_candidate_leads": 10,
+    "candidate_leads_generated": 15,
+    "new_candidate_leads": 5,
     "selected_next_investigation": {
-      "id": "lead-10612e454d571074",
-      "key": "https://openalex.org/T10470|https://openalex.org/T10525",
+      "id": "lead-d1e8450ddce21c21",
+      "key": "https://openalex.org/T10319|https://openalex.org/T14050",
       "topics": [
         {
-          "id": "https://openalex.org/T10470",
-          "name": "Usability and User Interface Design",
-          "field": "Computer Science",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T14050",
+          "name": "Forest Ecology and Conservation",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T10525",
-          "name": "Human-Automation Interaction and Safety",
-          "field": "Social Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T10319",
+          "name": "Conservation, Biodiversity, and Resource Management",
+          "field": "Environmental Science",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Usability and User Interface Design and Human-Automation Interaction and Safety associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Usability and User Interface Design and Human-Automation Interaction and Safety; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Forest Ecology and Conservation and Conservation, Biodiversity, and Resource Management associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Forest Ecology and Conservation and Conservation, Biodiversity, and Resource Management; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W19399978",
-          "https://openalex.org/W2032191478",
-          "https://openalex.org/W2162598207"
+          "https://openalex.org/W2022814637",
+          "https://openalex.org/W797594667"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7411,
+      "priority_score": 0.7222,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.361,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4431,41 +4283,40 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-10612e454d571074",
-        "key": "https://openalex.org/T10470|https://openalex.org/T10525",
+        "id": "lead-d1e8450ddce21c21",
+        "key": "https://openalex.org/T10319|https://openalex.org/T14050",
         "topics": [
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T14050",
+            "name": "Forest Ecology and Conservation",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10525",
-            "name": "Human-Automation Interaction and Safety",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10319",
+            "name": "Conservation, Biodiversity, and Resource Management",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Usability and User Interface Design and Human-Automation Interaction and Safety associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Usability and User Interface Design and Human-Automation Interaction and Safety; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Forest Ecology and Conservation and Conservation, Biodiversity, and Resource Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Forest Ecology and Conservation and Conservation, Biodiversity, and Resource Management; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W19399978",
-            "https://openalex.org/W2032191478",
-            "https://openalex.org/W2162598207"
+            "https://openalex.org/W2022814637",
+            "https://openalex.org/W797594667"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
+        "priority_score": 0.7222,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4503,31 +4354,102 @@
         }
       },
       {
-        "id": "lead-f1450812b2865af8",
-        "key": "https://openalex.org/T10509|https://openalex.org/T13150",
+        "id": "lead-f593f0c45210083f",
+        "key": "https://openalex.org/T10877|https://openalex.org/T11002",
         "topics": [
           {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
-            "field": "Arts and Humanities",
+            "id": "https://openalex.org/T10877",
+            "name": "Allergic Rhinitis and Sensitization",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11002",
+            "name": "Indoor Air Quality and Microbial Exposure",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Allergic Rhinitis and Sensitization and Indoor Air Quality and Microbial Exposure associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Allergic Rhinitis and Sensitization and Indoor Air Quality and Microbial Exposure; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2035831689",
+            "https://openalex.org/W2024282184"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-b125b3a174cf606d",
+        "key": "https://openalex.org/T10467|https://openalex.org/T10475",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10475",
+            "name": "Psychological Well-being and Life Satisfaction",
+            "field": "Psychology",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T10467",
+            "name": "Psychometric Methodologies and Testing",
+            "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Study and Philosophy of Religion and Religion, Spirituality, and Psychology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Study and Philosophy of Religion and Religion, Spirituality, and Psychology; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Psychological Well-being and Life Satisfaction and Psychometric Methodologies and Testing associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Psychological Well-being and Life Satisfaction and Psychometric Methodologies and Testing; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1844842999",
-            "https://openalex.org/W2102217571",
-            "https://openalex.org/W4388386983"
+            "https://openalex.org/W2949392115",
+            "https://openalex.org/W4234193547",
+            "https://openalex.org/W2039859502"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4575,169 +4497,29 @@
         }
       },
       {
-        "id": "lead-f86fd68f73bb5dad",
-        "key": "https://openalex.org/T10068|https://openalex.org/T10470",
+        "id": "lead-aec45dd10c37dfd2",
+        "key": "https://openalex.org/T10005|https://openalex.org/T14050",
         "topics": [
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10068",
-            "name": "Technology Adoption and User Behaviour",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Usability and User Interface Design and Technology Adoption and User Behaviour associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Usability and User Interface Design and Technology Adoption and User Behaviour; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W172711948"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-959be02245d340a1",
-        "key": "https://openalex.org/T10293|https://openalex.org/T10489",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10293",
-            "name": "Thyroid Disorders and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10489",
-            "name": "Regulation of Appetite and Obesity",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T14050",
+            "name": "Forest Ecology and Conservation",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Thyroid Disorders and Treatments and Regulation of Appetite and Obesity associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Thyroid Disorders and Treatments and Regulation of Appetite and Obesity; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1966824338"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-3a18c4f18eb56c13",
-        "key": "https://openalex.org/T10470|https://openalex.org/T10709",
-        "topics": [
+          },
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T10005",
+            "name": "Ecology and Vegetation Dynamics Studies",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10709",
-            "name": "Social Robot Interaction and HRI",
-            "field": "Psychology",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Usability and User Interface Design and Social Robot Interaction and HRI associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Usability and User Interface Design and Social Robot Interaction and HRI; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Forest Ecology and Conservation and Ecology and Vegetation Dynamics Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Forest Ecology and Conservation and Ecology and Vegetation Dynamics Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2916904544"
+            "https://openalex.org/W2006400663"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4785,29 +4567,29 @@
         }
       },
       {
-        "id": "lead-2be8228c7f94f283",
-        "key": "https://openalex.org/T10470|https://openalex.org/T12481",
+        "id": "lead-af5fd6dc8ee6c212",
+        "key": "https://openalex.org/T14050|https://openalex.org/T14468",
         "topics": [
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T14050",
+            "name": "Forest Ecology and Conservation",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14468",
+            "name": "Plant Ecology and Soil Science",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12481",
-            "name": "Digital Accessibility for Disabilities",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Usability and User Interface Design and Digital Accessibility for Disabilities associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Usability and User Interface Design and Digital Accessibility for Disabilities; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Forest Ecology and Conservation and Plant Ecology and Soil Science associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Forest Ecology and Conservation and Plant Ecology and Soil Science; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2342091124"
+            "https://openalex.org/W3856834"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4855,40 +4637,35 @@
         }
       },
       {
-        "id": "lead-91e28df0598fec5d",
-        "key": "https://openalex.org/T11507|https://openalex.org/T13150",
+        "id": "quant-96f51a764b8910f5",
+        "key": "quant:gdp_per_capita|health_spending",
         "topics": [
           {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           },
           {
-            "id": "https://openalex.org/T11507",
-            "name": "Religion and Society Interactions",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "name": "Current health expenditure per capita (US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Study and Philosophy of Religion and Religion and Society Interactions associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Study and Philosophy of Religion and Religion and Society Interactions; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
         "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W4241356111",
-            "https://openalex.org/W4243242860"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
         },
         "dataset_leads": [],
         "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
         "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4926,39 +4703,101 @@
         }
       },
       {
-        "id": "lead-45b20972afd092cb",
-        "key": "https://openalex.org/T10470|https://openalex.org/T10672",
+        "id": "quant-45103382eaa5fdcc",
+        "key": "quant:gdp_per_capita|unemployment",
         "topics": [
           {
-            "id": "https://openalex.org/T10470",
-            "name": "Usability and User Interface Design",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           },
           {
-            "id": "https://openalex.org/T10672",
-            "name": "Design Education and Practice",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "name": "Unemployment (% of labor force)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Usability and User Interface Design and Design Education and Practice associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Usability and User Interface Design and Design Education and Practice; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
         "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2613049552"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
         },
         "dataset_leads": [],
         "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
         "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "quant-f67a24bba57a7515",
+        "key": "quant:gdp_per_capita|urban_population",
+        "topics": [
+          {
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          },
+          {
+            "name": "Urban population (% of total)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          }
+        ],
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
+        "literature_signal": {
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
+        "priority_components": {
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4997,8 +4836,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 80,
-      "distinct_hypothesis_keys_seen": 887,
+      "cycles_completed": 81,
+      "distinct_hypothesis_keys_seen": 892,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8387,16 +8226,39 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8423,57 +8285,6 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
         "id": "zenodo",
@@ -8507,49 +8318,8 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
-    "results": [
-      {
-        "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
-        "year": 2023,
-        "type": "article",
-        "doi": "https://doi.org/10.3390/jcdd10020057",
-        "openalex_id": "https://openalex.org/W4318612675",
-        "cited_by_count": 18
-      },
-      {
-        "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
-        "year": 2025,
-        "type": "article",
-        "doi": "https://doi.org/10.47895/amp.vi0.6790",
-        "openalex_id": "https://openalex.org/W4410047673",
-        "cited_by_count": 0
-      },
-      {
-        "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
-        "year": 2022,
-        "type": "article",
-        "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
-        "openalex_id": "https://openalex.org/W4214774388",
-        "cited_by_count": 1
-      },
-      {
-        "title": "Trends of Urbanization in West Bengal: A District Level Study",
-        "year": 2023,
-        "type": "article",
-        "doi": "https://doi.org/10.48175/ijarsct-10419m",
-        "openalex_id": "https://openalex.org/W4393111855",
-        "cited_by_count": 0
-      },
-      {
-        "title": "The Little Data Book on Information and Communication Technology 2012",
-        "year": 2012,
-        "type": "book",
-        "doi": "https://doi.org/10.1596/978-0-8213-8996-6",
-        "openalex_id": "https://openalex.org/W4212985516",
-        "cited_by_count": 18
-      }
-    ],
+    "query_url": null,
+    "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8557,17 +8327,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "literacy",
-        "urban_population"
+        "gdp_per_capita",
+        "unemployment"
       ],
-      "priority_score": 0.9567,
+      "priority_score": 0.775,
       "selected_labels": [
-        "Adult literacy rate (%)",
-        "Urban population (% of total)"
+        "GDP per capita (constant 2015 US$)",
+        "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.15945,
+      "selection_score": 0.155,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8576,8 +8346,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 104,
-    "next_question": "Does the association between Adult literacy rate (%) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 105,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
