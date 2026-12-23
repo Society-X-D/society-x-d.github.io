@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261222T220143Z",
-  "started_at": "2026-12-22T22:01:22.881557+00:00",
-  "completed_at": "2026-12-22T22:01:43.881068+00:00",
+  "run_id": "20261223T022653Z",
+  "started_at": "2026-12-23T02:26:36.309996+00:00",
+  "completed_at": "2026-12-23T02:26:53.985651+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-22T22:01:22.881557+00:00",
+      "retrieved_at": "2026-12-23T02:26:36.309996+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,10 +80,10 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290019808,
-      "2022": 253899552,
-      "2021": 241946042,
-      "2020": 214933376,
+      "2023": 290020645,
+      "2022": 253900425,
+      "2021": 241947085,
+      "2020": 214933922,
       "2019": 187084384,
       "2018": 161084145,
       "2017": 154192389,
@@ -94,16 +94,16 @@
       "2012": 83580406,
       "2011": 71358433,
       "2010": 65501276,
-      "2009": 56732181,
-      "2008": 49350643,
-      "2007": 45527142,
-      "2006": 40603085,
-      "2005": 38092385,
-      "2004": 34091197,
-      "2003": 30681316,
-      "2002": 28832461,
-      "2001": 26218508,
-      "2000": 25619330
+      "2009": 56732203,
+      "2008": 49351344,
+      "2007": 45527760,
+      "2006": 40603153,
+      "2005": 38092755,
+      "2004": 34091580,
+      "2003": 30682064,
+      "2002": 28833124,
+      "2001": 26219047,
+      "2000": 25619846
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3951,111 +3951,111 @@
     "new_topics_in_sample": 58,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T11860",
-        "name": "HIV, Drug Use, Sexual Risk",
-        "description": "This cluster of papers focuses on the global epidemiology of HIV among injection drug users, with an emphasis on harm reduction strategies, respondent-driven sampling methodology, and the impact of the risk environment on HIV transmission. The papers also address the effectiveness of needle exchange programs and other interventions for reducing HIV risk among people who inject drugs.",
-        "works_count": 33671,
+        "id": "https://openalex.org/T12869",
+        "name": "Occupational Health and Burnout",
+        "description": "This cluster of papers focuses on the evaluation of occupational stress, mental health, and psychological distress among healthcare workers and education professionals, particularly nurses and teachers. The papers explore the prevalence of burnout syndrome, work conditions, and the impact on quality of life in these occupational groups.",
+        "works_count": 88640,
         "field": "Medicine",
-        "subfield": "Epidemiology",
+        "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11332",
-        "name": "Genomics, phytochemicals, and oxidative stress",
-        "description": "This cluster of papers focuses on the role of Nrf2 signaling in oxidative stress response, including its activation by oxidative stress, regulation of antioxidant gene expression, and its impact on cancer, inflammation, and chemoprevention. The Keap1-Nrf2-ARE pathway and the chemical diversity of glucosinolates are also central to this topic.",
-        "works_count": 19577,
+        "id": "https://openalex.org/T12407",
+        "name": "Plant Growth Enhancement Techniques",
+        "description": "This cluster of papers focuses on the use of plant biostimulants, including seaweed extracts and humic substances, to enhance plant growth, development, and tolerance to abiotic stress in agriculture and horticulture. It covers the physiological effects, regulatory aspects, and application of biostimulants in crop management. The research explores the use of protein hydrolysates and their impact on horticultural crops under various stress conditions.",
+        "works_count": 52667,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10969",
+        "name": "Water resources management and optimization",
+        "description": "This cluster of papers focuses on the optimal operation and management of water resources systems, addressing challenges such as reservoir operation, water demand forecasting, climate change impacts, sustainability, hydro-economic modeling, urbanization effects, system dynamics applications, robust decision making, and groundwater management.",
+        "works_count": 124374,
+        "field": "Environmental Science",
+        "subfield": "Water Science and Technology",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T14170",
+        "name": "Classical Studies and Philology",
+        "description": "This cluster of papers revolves around the study of language, texts, and cultural history, encompassing topics such as philology, historical linguistics, classical studies, nationalism, and the impact of globalization on humanities. The papers explore the roots, evolution, and contemporary relevance of philological research in understanding the development of languages and cultures.",
+        "works_count": 360941,
+        "field": "Arts and Humanities",
+        "subfield": "Language and Linguistics",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10966",
+        "name": "Liver physiology and pathology",
+        "description": "This cluster of papers explores the mechanisms, cellular players, and therapeutic targets related to liver fibrosis. It covers topics such as the role of hepatic stellate cells, liver regeneration, TGF-ß signaling, macrophage involvement, MET signaling, oxidative stress, angiogenesis, hepatocyte growth factor, and inflammation in the pathogenesis and treatment of liver fibrosis.",
+        "works_count": 82780,
+        "field": "Medicine",
+        "subfield": "Hepatology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11924",
+        "name": "Polyamine Metabolism and Applications",
+        "description": "This cluster of papers explores the diverse roles of polyamines and biogenic amines in biology, health, and food science. It covers their involvement in cancer, aging, autophagy, cellular functions, plant development, and their implications for therapeutic applications and food quality.",
+        "works_count": 29164,
         "field": "Biochemistry, Genetics and Molecular Biology",
         "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10305",
-        "name": "Power System Optimization and Stability",
-        "description": "This cluster of papers focuses on the analysis, control, and stability of power systems, with a particular emphasis on the use of Phasor Measurement Units (PMUs), wide-area monitoring, dynamic state estimation, FACTS devices, voltage stability, and the impact of grid blackouts. The research also covers the application of advanced control systems and smart grid technologies to enhance the stability and performance of power networks.",
-        "works_count": 109980,
-        "field": "Engineering",
-        "subfield": "Electrical and Electronic Engineering",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10443",
-        "name": "Social Policy and Reform Studies",
-        "description": "This cluster of papers explores the intersection of politics and economics in the context of welfare states, focusing on topics such as institutional change, globalization, income inequality, public opinion on redistribution, and the role of ideas in shaping social policies.",
-        "works_count": 173350,
-        "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11221",
-        "name": "Bone health and treatments",
-        "description": "This cluster of papers focuses on the use of bisphosphonates in the treatment of bone metastases and associated complications, particularly osteonecrosis of the jaw. It explores the mechanisms of action, clinical features, and therapeutic opportunities for bisphosphonates in cancer treatment, with a specific emphasis on prostate and breast cancer. The papers also discuss the role of bisphosphonates in maintaining bone health and preventing skeletal complications in cancer patients.",
-        "works_count": 33659,
-        "field": "Medicine",
-        "subfield": "Oncology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12793",
-        "name": "Caveolin-1 and cellular processes",
-        "description": "This cluster of papers explores the biological role of caveolae, focusing on their involvement in endocytosis, cell signaling, membrane trafficking, lipid rafts, vascular dysfunction, mechanotransduction, and cancer metastasis. The research covers a wide range of topics related to the structure and function of caveolae in various cellular processes.",
-        "works_count": 7555,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Cell Biology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10764",
-        "name": "Privacy-Preserving Technologies in Data",
-        "description": "This cluster of papers focuses on privacy-preserving techniques for data analysis and machine learning, including topics such as differential privacy, federated learning, k-anonymity, secure computation, and location privacy. The papers explore methods to protect sensitive information while performing data mining, machine learning, and statistical analysis.",
-        "works_count": 96982,
+        "id": "https://openalex.org/T10260",
+        "name": "Software Engineering Research",
+        "description": "This cluster of papers focuses on empirical studies in software engineering, covering topics such as refactoring, code clone detection, software defect prediction, requirements traceability, static code attributes, machine learning, software maintenance, source code analysis, bug localization, and API usage patterns.",
+        "works_count": 114912,
         "field": "Computer Science",
-        "subfield": "Artificial Intelligence",
+        "subfield": "Information Systems",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11212",
-        "name": "Cultural Heritage Materials Analysis",
-        "description": "This cluster of papers covers a wide range of analytical techniques and scientific methods used in the conservation and analysis of art, archaeological artifacts, and historical materials. The topics include spectroscopic analysis such as Raman spectroscopy, X-ray fluorescence, and hyperspectral imaging, as well as the application of proteomic analysis and synchrotron radiation in the study of pigments, glass production, and cultural heritage materials.",
-        "works_count": 113970,
-        "field": "Arts and Humanities",
-        "subfield": "Archeology (arts and humanities)",
+        "id": "https://openalex.org/T10525",
+        "name": "Human-Automation Interaction and Safety",
+        "description": "This cluster of papers focuses on the interaction between humans and automation systems, particularly in the context of driving and autonomous vehicles. It covers topics such as trust in automation, driver distraction, mental workload, situation awareness, and user acceptance of autonomous vehicles.",
+        "works_count": 101834,
+        "field": "Social Sciences",
+        "subfield": "Human Factors and Ergonomics",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11827",
-        "name": "Polyomavirus and related diseases",
-        "description": "This cluster of papers focuses on the association between polyomaviruses, particularly Merkel cell polyomavirus and JC virus, with the development of malignancies such as Merkel cell carcinoma and the manifestation of progressive multifocal leukoencephalopathy in immunocompromised individuals. It also explores the impact of immunosuppressive therapies, viral replication in renal transplant recipients, and the potential role of viral oncoproteins in promoting tumorigenesis.",
-        "works_count": 27741,
+        "id": "https://openalex.org/T11590",
+        "name": "Primary Care and Health Outcomes",
+        "description": "This cluster of papers focuses on the contribution of primary care to health systems and health, emphasizing topics such as quality improvement, continuity of care, patient-centered medical home, pay for performance, health care quality, health system reform, clinical indicators, chronic disease management, and general practice.",
+        "works_count": 75224,
         "field": "Medicine",
-        "subfield": "Oncology",
+        "subfield": "Family Practice",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T14137",
-        "name": "Agriculture, Soil, Plant Science",
-        "description": "This cluster of papers focuses on the application of meta-analysis, structural equation modeling, and statistical models to analyze ecological and agricultural research data. It covers topics such as soil chemical properties, forage production, crop yield, growth modeling, and the impact of phylogenetic nonindependence on data analysis.",
-        "works_count": 5315,
+        "id": "https://openalex.org/T12385",
+        "name": "Food Quality and Safety Studies",
+        "description": "This cluster of papers explores the antioxidant activity, quality characteristics, and health functionality of various Korean traditional foods, including kimchi, rice wine (makgeolli), cookies, noodles, and herbal extracts. It investigates the fermentation process, microbial properties, and physicochemical composition of these foods, often incorporating medicinal plants to enhance their health benefits.",
+        "works_count": 27517,
         "field": "Agricultural and Biological Sciences",
-        "subfield": "Agronomy and Crop Science",
+        "subfield": "Food Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10531",
-        "name": "Advanced Vision and Imaging",
-        "description": "This cluster of papers focuses on various aspects of stereo vision, depth estimation, optical flow, and scene reconstruction. It covers topics such as multi-view stereo, unsupervised learning for depth estimation, monocular depth estimation using deep learning, visual servoing, and the use of light field cameras for scene reconstruction.",
-        "works_count": 89174,
-        "field": "Computer Science",
-        "subfield": "Computer Vision and Pattern Recognition",
+        "id": "https://openalex.org/T12967",
+        "name": "Molecular Spectroscopy and Structure",
+        "description": "This cluster of papers focuses on the use of rotational spectroscopy, particularly broadband microwave and Fourier transform techniques, to determine the molecular structures of various compounds in the gas phase. The studies explore topics such as hydrogen bonding, conformational dynamics, internal rotation, and torsional states of molecules.",
+        "works_count": 102830,
+        "field": "Chemistry",
+        "subfield": "Spectroscopy",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11047",
-        "name": "Gender Diversity and Inequality",
-        "description": "This cluster of papers explores the impact of gender diversity, leadership, and board diversity on organizational performance, workplace bias, and the presence of a glass ceiling. It delves into topics such as stereotypes, corporate governance, team diversity, and inclusion in the context of gender diversity in organizations.",
-        "works_count": 105344,
-        "field": "Social Sciences",
-        "subfield": "Gender Studies",
+        "id": "https://openalex.org/T12341",
+        "name": "Spanish Linguistics and Language Studies",
+        "description": "This cluster of papers covers a wide range of topics in Hispanic linguistics, including language variation, sociolinguistics, lexicography, language contact, dialectology, phraseology, historical linguistics, pragmatics, and bilingualism. It explores the diversity and evolution of the Spanish language across different regions and social contexts.",
+        "works_count": 97007,
+        "field": "Arts and Humanities",
+        "subfield": "Language and Linguistics",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,224 +4069,244 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10443",
-            "name": "Social Policy and Reform Studies",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13911",
-            "name": "Employment, Labor, and Gender Studies",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T12704",
+            "name": "Stress and Burnout Research",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 8,
         "example_work_ids": [
-          "https://openalex.org/W2140930388",
-          "https://openalex.org/W2103713658",
-          "https://openalex.org/W1967559904"
+          "https://openalex.org/W4213176465",
+          "https://openalex.org/W2101273866",
+          "https://openalex.org/W2095910363",
+          "https://openalex.org/W3011614181",
+          "https://openalex.org/W2164351706"
         ],
-        "research_question": "How are Social Policy and Reform Studies and Employment, Labor, and Gender Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Social Policy and Reform Studies and Employment, Labor, and Gender Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Occupational Health and Burnout and Stress and Burnout Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Occupational Health and Burnout and Stress and Burnout Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10443",
-            "name": "Social Policy and Reform Studies",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10785",
-            "name": "Economic Theory and Institutions",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T10795",
+            "name": "Healthcare professionals’ stress and burnout",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W4213176465",
+          "https://openalex.org/W3011614181",
+          "https://openalex.org/W2039253431",
+          "https://openalex.org/W4293537786"
+        ],
+        "research_question": "How are Occupational Health and Burnout and Healthcare professionals’ stress and burnout connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Occupational Health and Burnout and Healthcare professionals’ stress and burnout will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12284",
+            "name": "Emotional Labor in Professions",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W4229738978",
-          "https://openalex.org/W4388401376"
+          "https://openalex.org/W2095910363",
+          "https://openalex.org/W2115615430"
         ],
-        "research_question": "How are Social Policy and Reform Studies and Economic Theory and Institutions connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Social Policy and Reform Studies and Economic Theory and Institutions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Occupational Health and Burnout and Emotional Labor in Professions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Occupational Health and Burnout and Emotional Labor in Professions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11332",
-            "name": "Genomics, phytochemicals, and oxidative stress",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10375",
-            "name": "Pharmacogenetics and Drug Metabolism",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1991631628"
-        ],
-        "research_question": "How are Genomics, phytochemicals, and oxidative stress and Pharmacogenetics and Drug Metabolism connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Genomics, phytochemicals, and oxidative stress and Pharmacogenetics and Drug Metabolism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11332",
-            "name": "Genomics, phytochemicals, and oxidative stress",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11973",
-            "name": "Plant chemical constituents analysis",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1973007396"
-        ],
-        "research_question": "How are Genomics, phytochemicals, and oxidative stress and Plant chemical constituents analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Genomics, phytochemicals, and oxidative stress and Plant chemical constituents analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11332",
-            "name": "Genomics, phytochemicals, and oxidative stress",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13168",
-            "name": "Plant Ecology and Taxonomy Studies",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1973007396"
-        ],
-        "research_question": "How are Genomics, phytochemicals, and oxidative stress and Plant Ecology and Taxonomy Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Genomics, phytochemicals, and oxidative stress and Plant Ecology and Taxonomy Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11860",
-            "name": "HIV, Drug Use, Sexual Risk",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13546",
-            "name": "Census and Population Estimation",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T10969",
+            "name": "Water resources management and optimization",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11755",
+            "name": "Transboundary Water Resource Management",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2010894236"
+          "https://openalex.org/W2015053255",
+          "https://openalex.org/W1982546148"
         ],
-        "research_question": "How are HIV, Drug Use, Sexual Risk and Census and Population Estimation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between HIV, Drug Use, Sexual Risk and Census and Population Estimation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Water resources management and optimization and Transboundary Water Resource Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Water resources management and optimization and Transboundary Water Resource Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11860",
-            "name": "HIV, Drug Use, Sexual Risk",
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13030",
-            "name": "Survey Sampling and Estimation Techniques",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T14085",
+            "name": "Student Stress and Coping",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2010894236"
+          "https://openalex.org/W2101273866"
         ],
-        "research_question": "How are HIV, Drug Use, Sexual Risk and Survey Sampling and Estimation Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between HIV, Drug Use, Sexual Risk and Survey Sampling and Estimation Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Occupational Health and Burnout and Student Stress and Coping connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Occupational Health and Burnout and Student Stress and Coping will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11860",
-            "name": "HIV, Drug Use, Sexual Risk",
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13728",
-            "name": "Crime, Deviance, and Social Control",
+            "id": "https://openalex.org/T10008",
+            "name": "Teacher Education and Leadership Studies",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2110101976"
+          "https://openalex.org/W2164351706"
         ],
-        "research_question": "How are HIV, Drug Use, Sexual Risk and Crime, Deviance, and Social Control connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between HIV, Drug Use, Sexual Risk and Crime, Deviance, and Social Control will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Occupational Health and Burnout and Teacher Education and Leadership Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Occupational Health and Burnout and Teacher Education and Leadership Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10305",
-            "name": "Power System Optimization and Stability",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12407",
+            "name": "Plant Growth Enhancement Techniques",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T14444",
-            "name": "Power Systems and Renewable Energy",
-            "field": "Energy",
+            "id": "https://openalex.org/T10643",
+            "name": "Marine and coastal plant biology",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1763243278"
+          "https://openalex.org/W1991191712"
         ],
-        "research_question": "How are Power System Optimization and Stability and Power Systems and Renewable Energy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Power System Optimization and Stability and Power Systems and Renewable Energy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Plant Growth Enhancement Techniques and Marine and coastal plant biology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Plant Growth Enhancement Techniques and Marine and coastal plant biology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10969",
+            "name": "Water resources management and optimization",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11404",
+            "name": "Irrigation Practices and Water Management",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2118930997"
+        ],
+        "research_question": "How are Water resources management and optimization and Irrigation Practices and Water Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Water resources management and optimization and Irrigation Practices and Water Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10969",
+            "name": "Water resources management and optimization",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10398",
+            "name": "Groundwater and Isotope Geochemistry",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1982546148"
+        ],
+        "research_question": "How are Water resources management and optimization and Groundwater and Isotope Geochemistry connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Water resources management and optimization and Groundwater and Isotope Geochemistry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
     ],
-    "dataset_candidates": [],
+    "dataset_candidates": [
+      {
+        "id": "25549411",
+        "title": "GreenCalculus — IPCC AFOLU (Agriculture, Forestry & Land-Use) Tier-1 Emission Factors",
+        "description": "<p><strong>Licence corrected on 22 September 2026.</strong> This dataset reproduces default values from the IPCC Guidelines for National Greenhouse Gas Inventories. The IPCC's published terms permit personal, non-commercial use without any right to resell or redistribute, and require written permission for any other use. The record was deposited under CC BY 4.0 in error: that label had no grant behind it. The licence field now reads Other (Non-Commercial): non-commercial use with acknowledgement of the IPCC; no redistribution for commercial purposes. This edition carries the same licence.</p><",
+        "publication_date": "2026-12-23",
+        "doi": "10.5281/zenodo.25549411",
+        "resource_type": "dataset",
+        "license": "other-nc",
+        "url": "https://zenodo.org/records/25549411",
+        "matched_topic": "Plant Growth Enhancement Techniques",
+        "source": "Zenodo",
+        "status": "metadata_candidate_not_yet_validated"
+      }
+    ],
     "metadata_only": true,
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
@@ -4304,46 +4324,48 @@
       "reviewer"
     ],
     "candidate_leads_generated": 19,
-    "new_candidate_leads": 9,
+    "new_candidate_leads": 8,
     "selected_next_investigation": {
-      "id": "lead-c80c3ac455f2a8ef",
-      "key": "https://openalex.org/T10443|https://openalex.org/T13911",
+      "id": "lead-f423cb968d61f748",
+      "key": "https://openalex.org/T12704|https://openalex.org/T12869",
       "topics": [
         {
-          "id": "https://openalex.org/T10443",
-          "name": "Social Policy and Reform Studies",
-          "field": "Social Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T12869",
+          "name": "Occupational Health and Burnout",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T13911",
-          "name": "Employment, Labor, and Gender Studies",
-          "field": "Business, Management and Accounting",
+          "id": "https://openalex.org/T12704",
+          "name": "Stress and Burnout Research",
+          "field": "Psychology",
           "domain": "Social Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Social Policy and Reform Studies and Employment, Labor, and Gender Studies associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Social Policy and Reform Studies and Employment, Labor, and Gender Studies; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Occupational Health and Burnout and Stress and Burnout Research associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Occupational Health and Burnout and Stress and Burnout Research; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 8,
         "example_work_ids": [
-          "https://openalex.org/W2140930388",
-          "https://openalex.org/W2103713658",
-          "https://openalex.org/W1967559904"
+          "https://openalex.org/W4213176465",
+          "https://openalex.org/W2101273866",
+          "https://openalex.org/W2095910363",
+          "https://openalex.org/W3011614181",
+          "https://openalex.org/W2164351706"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.6961,
+      "priority_score": 0.7943,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.722,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4379,44 +4401,46 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-c80c3ac455f2a8ef",
-        "key": "https://openalex.org/T10443|https://openalex.org/T13911",
+        "id": "lead-f423cb968d61f748",
+        "key": "https://openalex.org/T12704|https://openalex.org/T12869",
         "topics": [
           {
-            "id": "https://openalex.org/T10443",
-            "name": "Social Policy and Reform Studies",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13911",
-            "name": "Employment, Labor, and Gender Studies",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T12704",
+            "name": "Stress and Burnout Research",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Social Policy and Reform Studies and Employment, Labor, and Gender Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Social Policy and Reform Studies and Employment, Labor, and Gender Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Occupational Health and Burnout and Stress and Burnout Research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Occupational Health and Burnout and Stress and Burnout Research; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 8,
           "example_work_ids": [
-            "https://openalex.org/W2140930388",
-            "https://openalex.org/W2103713658",
-            "https://openalex.org/W1967559904"
+            "https://openalex.org/W4213176465",
+            "https://openalex.org/W2101273866",
+            "https://openalex.org/W2095910363",
+            "https://openalex.org/W3011614181",
+            "https://openalex.org/W2164351706"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
+        "priority_score": 0.7943,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.722,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4451,253 +4475,43 @@
         }
       },
       {
-        "id": "lead-4402325718c25001",
-        "key": "https://openalex.org/T11860|https://openalex.org/T13030",
+        "id": "lead-3c465b2b1ce6e991",
+        "key": "https://openalex.org/T10969|https://openalex.org/T11755",
         "topics": [
           {
-            "id": "https://openalex.org/T11860",
-            "name": "HIV, Drug Use, Sexual Risk",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13030",
-            "name": "Survey Sampling and Estimation Techniques",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T10969",
+            "name": "Water resources management and optimization",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are HIV, Drug Use, Sexual Risk and Survey Sampling and Estimation Techniques associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between HIV, Drug Use, Sexual Risk and Survey Sampling and Estimation Techniques; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2010894236"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-5d1c35c01fcfdb1b",
-        "key": "https://openalex.org/T11860|https://openalex.org/T13546",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11860",
-            "name": "HIV, Drug Use, Sexual Risk",
-            "field": "Medicine",
-            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13546",
-            "name": "Census and Population Estimation",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are HIV, Drug Use, Sexual Risk and Census and Population Estimation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between HIV, Drug Use, Sexual Risk and Census and Population Estimation; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2010894236"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-21c13283ab59f9c3",
-        "key": "https://openalex.org/T11860|https://openalex.org/T13728",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11860",
-            "name": "HIV, Drug Use, Sexual Risk",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13728",
-            "name": "Crime, Deviance, and Social Control",
+            "id": "https://openalex.org/T11755",
+            "name": "Transboundary Water Resource Management",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are HIV, Drug Use, Sexual Risk and Crime, Deviance, and Social Control associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between HIV, Drug Use, Sexual Risk and Crime, Deviance, and Social Control; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2110101976"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-2125c30c6cde7e67",
-        "key": "https://openalex.org/T10443|https://openalex.org/T10785",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10443",
-            "name": "Social Policy and Reform Studies",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10785",
-            "name": "Economic Theory and Institutions",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Social Policy and Reform Studies and Economic Theory and Institutions associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Social Policy and Reform Studies and Economic Theory and Institutions; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Water resources management and optimization and Transboundary Water Resource Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Water resources management and optimization and Transboundary Water Resource Management; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W4229738978",
-            "https://openalex.org/W4388401376"
+            "https://openalex.org/W2015053255",
+            "https://openalex.org/W1982546148"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.7222,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4732,42 +4546,113 @@
         }
       },
       {
-        "id": "lead-82495d414dcd0018",
-        "key": "https://openalex.org/T10305|https://openalex.org/T14444",
+        "id": "lead-fd4ed88973c23920",
+        "key": "https://openalex.org/T12284|https://openalex.org/T12869",
         "topics": [
           {
-            "id": "https://openalex.org/T10305",
-            "name": "Power System Optimization and Stability",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T14444",
-            "name": "Power Systems and Renewable Energy",
-            "field": "Energy",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T12284",
+            "name": "Emotional Labor in Professions",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Power System Optimization and Stability and Power Systems and Renewable Energy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Power System Optimization and Stability and Power Systems and Renewable Energy; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Occupational Health and Burnout and Emotional Labor in Professions associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Occupational Health and Burnout and Emotional Labor in Professions; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 1,
+          "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1763243278"
+            "https://openalex.org/W2095910363",
+            "https://openalex.org/W2115615430"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-4f841a0057d5726a",
+        "key": "https://openalex.org/T10008|https://openalex.org/T12869",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10008",
+            "name": "Teacher Education and Leadership Studies",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Occupational Health and Burnout and Teacher Education and Leadership Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Occupational Health and Burnout and Teacher Education and Leadership Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2164351706"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4802,42 +4687,42 @@
         }
       },
       {
-        "id": "lead-c923ada87df2f2c7",
-        "key": "https://openalex.org/T10375|https://openalex.org/T11332",
+        "id": "lead-b5bc4da043d27fc0",
+        "key": "https://openalex.org/T10643|https://openalex.org/T12407",
         "topics": [
           {
-            "id": "https://openalex.org/T11332",
-            "name": "Genomics, phytochemicals, and oxidative stress",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T12407",
+            "name": "Plant Growth Enhancement Techniques",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10375",
-            "name": "Pharmacogenetics and Drug Metabolism",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10643",
+            "name": "Marine and coastal plant biology",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Genomics, phytochemicals, and oxidative stress and Pharmacogenetics and Drug Metabolism associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Genomics, phytochemicals, and oxidative stress and Pharmacogenetics and Drug Metabolism; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Plant Growth Enhancement Techniques and Marine and coastal plant biology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Plant Growth Enhancement Techniques and Marine and coastal plant biology; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1991631628"
+            "https://openalex.org/W1991191712"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4872,29 +4757,169 @@
         }
       },
       {
-        "id": "lead-100e5c6c19b97faf",
-        "key": "https://openalex.org/T11332|https://openalex.org/T11973",
+        "id": "lead-095c9ab080140f82",
+        "key": "https://openalex.org/T10969|https://openalex.org/T11404",
         "topics": [
           {
-            "id": "https://openalex.org/T11332",
-            "name": "Genomics, phytochemicals, and oxidative stress",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10969",
+            "name": "Water resources management and optimization",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11973",
-            "name": "Plant chemical constituents analysis",
+            "id": "https://openalex.org/T11404",
+            "name": "Irrigation Practices and Water Management",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Genomics, phytochemicals, and oxidative stress and Plant chemical constituents analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Genomics, phytochemicals, and oxidative stress and Plant chemical constituents analysis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Water resources management and optimization and Irrigation Practices and Water Management associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Water resources management and optimization and Irrigation Practices and Water Management; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1973007396"
+            "https://openalex.org/W2118930997"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-e294bba50e271d79",
+        "key": "https://openalex.org/T12869|https://openalex.org/T14085",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12869",
+            "name": "Occupational Health and Burnout",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14085",
+            "name": "Student Stress and Coping",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Occupational Health and Burnout and Student Stress and Coping associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Occupational Health and Burnout and Student Stress and Coping; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2101273866"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-f3b3d681c4d0ad51",
+        "key": "https://openalex.org/T10398|https://openalex.org/T10969",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10969",
+            "name": "Water resources management and optimization",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10398",
+            "name": "Groundwater and Isotope Geochemistry",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Water resources management and optimization and Groundwater and Isotope Geochemistry associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Water resources management and optimization and Groundwater and Isotope Geochemistry; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W1982546148"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4943,17 +4968,23 @@
       }
     ],
     "memory": {
-      "cycles_completed": 77,
-      "distinct_hypothesis_keys_seen": 857,
+      "cycles_completed": 78,
+      "distinct_hypothesis_keys_seen": 865,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
     "empirical_data_screening": {
       "provider": "Zenodo",
-      "datasets_attempted": 0,
+      "datasets_attempted": 1,
       "datasets_analysed": 0,
       "results": [],
-      "failures": [],
+      "failures": [
+        {
+          "dataset_id": "25549411",
+          "stage": "eligibility",
+          "reason": "Licence absent or not on the automatic-ingestion allowlist"
+        }
+      ],
       "policy": {
         "licences_allowlisted": [
           "cc-by-2.0",
@@ -8333,67 +8364,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8420,6 +8400,29 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
         "id": "zenodo",
@@ -8453,8 +8456,49 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": null,
-    "results": [],
+    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "results": [
+      {
+        "title": "Health Expenditures, Health Infrastructure and Health Status in SAARC Countries: A Panel Data Analysis",
+        "year": 2022,
+        "type": "article",
+        "doi": "https://doi.org/10.1177/02560909221113382",
+        "openalex_id": "https://openalex.org/W4292714787",
+        "cited_by_count": 10
+      },
+      {
+        "title": "Pakistan: Spending Needs for Reaching Sustainable Development Goals (SDGs)",
+        "year": 2021,
+        "type": "article",
+        "doi": "https://doi.org/10.5089/9781513582399.001",
+        "openalex_id": "https://openalex.org/W4251605660",
+        "cited_by_count": 49
+      },
+      {
+        "title": "Calculation of Flood Risk Index for Yeşilırmak Basin-Turkey",
+        "year": 2019,
+        "type": "article",
+        "doi": "https://doi.org/10.30897/ijegeo.661533",
+        "openalex_id": "https://openalex.org/W2996388701",
+        "cited_by_count": 27
+      },
+      {
+        "title": "Cities, health and well-being: methodology for an international analysis",
+        "year": 2011,
+        "type": "conference-paper",
+        "doi": null,
+        "openalex_id": "https://openalex.org/W2288434922",
+        "cited_by_count": 4
+      },
+      {
+        "title": "Public Spending and Outcomes: Does Governance Matter?",
+        "year": 2002,
+        "type": "report",
+        "doi": "https://doi.org/10.1596/1813-9450-2840",
+        "openalex_id": "https://openalex.org/W3124544936",
+        "cited_by_count": 169
+      }
+    ],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8462,17 +8506,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "gdp_per_capita",
-        "urban_population"
+        "infant_mortality",
+        "literacy"
       ],
-      "priority_score": 0.966,
+      "priority_score": 0.9571,
       "selected_labels": [
-        "GDP per capita (constant 2015 US$)",
-        "Urban population (% of total)"
+        "Infant mortality (per 1,000 live births)",
+        "Adult literacy rate (%)"
       ],
-      "selection_score": 0.161,
+      "selection_score": 0.159517,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8481,8 +8525,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 101,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 102,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
