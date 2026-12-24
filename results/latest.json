@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261224T113322Z",
-  "started_at": "2026-12-24T11:33:00.045900+00:00",
-  "completed_at": "2026-12-24T11:33:22.996961+00:00",
+  "run_id": "20261224T184844Z",
+  "started_at": "2026-12-24T18:48:27.909579+00:00",
+  "completed_at": "2026-12-24T18:48:44.417733+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-24T11:33:00.045900+00:00",
+      "retrieved_at": "2026-12-24T18:48:27.909579+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290028369,
-      "2022": 253905422,
-      "2021": 241950248,
-      "2020": 214937095,
+      "2023": 290028380,
+      "2022": 253905444,
+      "2021": 241950251,
+      "2020": 214937098,
       "2019": 187085485,
-      "2018": 161085046,
-      "2017": 154189500,
-      "2016": 141225300,
-      "2015": 114212334,
-      "2014": 106928754,
-      "2013": 91837431,
-      "2012": 83577646,
-      "2011": 71356663,
-      "2010": 65502298,
-      "2009": 56733012,
-      "2008": 49352775,
-      "2007": 45526653,
-      "2006": 40602097,
-      "2005": 38091604,
-      "2004": 34090266,
-      "2003": 30680938,
-      "2002": 28832015,
-      "2001": 26216655,
-      "2000": 25617638
+      "2018": 161085048,
+      "2017": 154189506,
+      "2016": 141225311,
+      "2015": 114210342,
+      "2014": 106928745,
+      "2013": 91837436,
+      "2012": 83578248,
+      "2011": 71356694,
+      "2010": 65502294,
+      "2009": 56733034,
+      "2008": 49352776,
+      "2007": 45526680,
+      "2006": 40602095,
+      "2005": 38091624,
+      "2004": 34090272,
+      "2003": 30680932,
+      "2002": 28832070,
+      "2001": 26216691,
+      "2000": 25617719
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3426,10 +3426,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 25,
+        "status": "some_indexed_matches",
+        "results": [
+          {
+            "title": "Health Expenditures, Health Infrastructure and Health Status in SAARC Countries: A Panel Data Analysis",
+            "year": 2022,
+            "type": "article",
+            "doi": "https://doi.org/10.1177/02560909221113382",
+            "openalex_id": "https://openalex.org/W4292714787",
+            "cited_by_count": 10
+          },
+          {
+            "title": "Pakistan: Spending Needs for Reaching Sustainable Development Goals (SDGs)",
+            "year": 2021,
+            "type": "article",
+            "doi": "https://doi.org/10.5089/9781513582399.001",
+            "openalex_id": "https://openalex.org/W4251605660",
+            "cited_by_count": 49
+          },
+          {
+            "title": "Calculation of Flood Risk Index for Yeşilırmak Basin-Turkey",
+            "year": 2019,
+            "type": "article",
+            "doi": "https://doi.org/10.30897/ijegeo.661533",
+            "openalex_id": "https://openalex.org/W2996388701",
+            "cited_by_count": 27
+          },
+          {
+            "title": "Cities, health and well-being: methodology for an international analysis",
+            "year": 2011,
+            "type": "conference-paper",
+            "doi": null,
+            "openalex_id": "https://openalex.org/W2288434922",
+            "cited_by_count": 4
+          },
+          {
+            "title": "Public Spending and Outcomes: Does Governance Matter?",
+            "year": 2002,
+            "type": "report",
+            "doi": "https://doi.org/10.1596/1813-9450-2840",
+            "openalex_id": "https://openalex.org/W3124544936",
+            "cited_by_count": 169
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3549,10 +3590,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 105,
+        "status": "substantial_indexed_literature",
+        "results": [
+          {
+            "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
+            "year": 2023,
+            "type": "article",
+            "doi": "https://doi.org/10.3390/jcdd10020057",
+            "openalex_id": "https://openalex.org/W4318612675",
+            "cited_by_count": 18
+          },
+          {
+            "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+            "year": 2025,
+            "type": "article",
+            "doi": "https://doi.org/10.47895/amp.vi0.6790",
+            "openalex_id": "https://openalex.org/W4410047673",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
+            "year": 2022,
+            "type": "article",
+            "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
+            "openalex_id": "https://openalex.org/W4214774388",
+            "cited_by_count": 1
+          },
+          {
+            "title": "Trends of Urbanization in West Bengal: A District Level Study",
+            "year": 2023,
+            "type": "article",
+            "doi": "https://doi.org/10.48175/ijarsct-10419m",
+            "openalex_id": "https://openalex.org/W4393111855",
+            "cited_by_count": 0
+          },
+          {
+            "title": "The Little Data Book on Information and Communication Technology 2012",
+            "year": 2012,
+            "type": "book",
+            "doi": "https://doi.org/10.1596/978-0-8213-8996-6",
+            "openalex_id": "https://openalex.org/W4212985516",
+            "cited_by_count": 18
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3866,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 67,
+    "new_topics_in_sample": 61,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10150",
-        "name": "Antifungal resistance and susceptibility",
-        "description": "This cluster of papers covers the diagnosis, management, epidemiology, and treatment of various fungal infections such as candidiasis, aspergillosis, mucormycosis, and biofilm-related infections. It also discusses antifungal therapy, resistance mechanisms, and the impact of these infections on immunocompromised patients.",
-        "works_count": 153194,
-        "field": "Medicine",
-        "subfield": "Infectious Diseases",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13628",
-        "name": "Agricultural Productivity and Crop Improvement",
-        "description": "This cluster of papers focuses on the adaptation of forage production to the challenges and opportunities arising from climate change. It covers topics such as forage crop breeding, genetic improvement, drought tolerance, soil fertility, and sustainable agriculture in the context of changing environmental conditions.",
-        "works_count": 630237,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Agronomy and Crop Science",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10069",
-        "name": "Antenna Design and Analysis",
-        "description": "This cluster of papers covers advancements in antenna design and applications, including topics such as microstrip antennas, MIMO systems, wireless communications, fractal antennas, wideband antennas, reconfigurable antennas, metamaterial-based antennas, ultrawideband technology, and techniques for reducing mutual coupling between antenna elements.",
-        "works_count": 198928,
-        "field": "Engineering",
-        "subfield": "Electrical and Electronic Engineering",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11257",
-        "name": "Taxation and Compliance Studies",
-        "description": "This cluster of papers explores the determinants, consequences, and enforcement strategies related to tax evasion, informal economy, and shadow economy. It covers topics such as tax compliance, tax morale, corruption, institutional quality, and the impact of fiscal policies on the labor market. The research also delves into the interplay between formal and informal sectors, as well as the role of enforcement mechanisms in influencing taxpayers' behavior.",
-        "works_count": 122263,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Economics and Econometrics",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10950",
-        "name": "Acute Lymphoblastic Leukemia research",
-        "description": "This cluster of papers focuses on the epidemiology, genetic basis, treatment, and outcomes of childhood acute lymphoblastic leukemia (ALL). It covers topics such as genetic alterations, minimal residual disease, pharmacogenomics, prognostic factors, and relapse risk. The papers also discuss the challenges and advancements in pediatric oncology for the treatment of childhood leukemia.",
-        "works_count": 68605,
+        "id": "https://openalex.org/T10452",
+        "name": "Iron Metabolism and Disorders",
+        "description": "This cluster of papers focuses on the regulation of iron metabolism, including the role of hepcidin, ferroportin, and transferrin in maintaining iron homeostasis. It also explores the impact of inflammation, anemia, and oxidative stress on iron levels, as well as the association between iron deficiency and conditions such as hemochromatosis.",
+        "works_count": 126096,
         "field": "Medicine",
         "subfield": "Hematology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11065",
-        "name": "Insect Pest Control Strategies",
-        "description": "This cluster of papers focuses on the use of botanical insecticides, particularly essential oils and plant extracts, for pest management in agriculture. It covers topics such as the efficacy of botanical insecticides against various insects, including mosquitoes and stored-product pests, as well as their potential as eco-friendly alternatives in pest control. The cluster also discusses the challenges and opportunities associated with the commercialization and application of botanical insecticides.",
-        "works_count": 136330,
+        "id": "https://openalex.org/T12336",
+        "name": "Insect Utilization and Effects",
+        "description": "This cluster of papers explores the potential of edible insects as a sustainable source of food and feed, addressing topics such as nutritional composition, environmental impact, consumer acceptance, waste management, and their role in ensuring food security. It covers a wide range of research on insect farming, sustainability, and the use of insects as a protein source for both human and animal consumption.",
+        "works_count": 20844,
         "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "subfield": "Insect Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10270",
-        "name": "Blockchain Technology Applications and Security",
-        "description": "This cluster of papers explores the integration of blockchain technology with the Internet of Things (IoT), focusing on topics such as smart contracts, security, supply chain management, decentralization, cryptocurrencies, privacy, energy sector applications, and healthcare. The papers cover a wide range of applications and challenges in utilizing blockchain for IoT-related scenarios.",
-        "works_count": 167093,
-        "field": "Computer Science",
-        "subfield": "Information Systems",
+        "id": "https://openalex.org/T10765",
+        "name": "Marine Biology and Ecology Research",
+        "description": "This cluster of papers focuses on marine biodiversity, ecosystem functioning, and the ecological dynamics of benthic communities in various marine environments, including deep-sea habitats, estuaries, and hydrothermal vents. It explores topics such as taxonomic diversity, biogeography, the impact of climate change on marine ecosystems, and the relationships between species richness and ecosystem functioning.",
+        "works_count": 880827,
+        "field": "Earth and Planetary Sciences",
+        "subfield": "Oceanography",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11031",
-        "name": "Game Theory and Applications",
-        "description": "This cluster of papers focuses on network formation, game dynamics, and strategic interactions in social and economic networks. It explores topics such as selfish routing, Bayesian learning, information design, reputation, coordination games, and the price of anarchy in network environments.",
-        "works_count": 69533,
-        "field": "Decision Sciences",
-        "subfield": "Management Science and Operations Research",
+        "id": "https://openalex.org/T12982",
+        "name": "Legal principles and applications",
+        "description": "This cluster of papers explores legal remedies, corrective justice, and various aspects of law including unjust enrichment, contract law, fiduciary duty, restitution, equity, negligence law, property rights, and legal history.",
+        "works_count": 438291,
+        "field": "Social Sciences",
+        "subfield": "Law",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11855",
-        "name": "Gastrointestinal disorders and treatments",
-        "description": "This cluster of papers focuses on the diagnosis, treatment, and epidemiology of intussusception in both adults and children, with a specific emphasis on Meckel's diverticulum. It covers imaging manifestations, clinical characteristics, surgical approaches, and complications associated with these conditions.",
-        "works_count": 56075,
+        "id": "https://openalex.org/T10728",
+        "name": "Pulmonary Hypertension Research and Treatments",
+        "description": "This cluster of papers focuses on the diagnosis, assessment, and treatment guidelines for pulmonary hypertension, with an emphasis on right heart assessment using echocardiography. It covers topics such as survival prediction, vascular remodeling, endothelial dysfunction, BMPR2 mutations, and hemodynamic classification.",
+        "works_count": 94819,
         "field": "Medicine",
-        "subfield": "Surgery",
+        "subfield": "Pulmonary and Respiratory Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T10483",
-        "name": "Nerve injury and regeneration",
-        "description": "This cluster of papers explores the roles of neurotrophins, particularly BDNF and GDNF, in neuronal development, synaptic modulation, nerve regeneration, and their implications for conditions such as depression and spinal cord injury. It covers topics such as neurotrophin signaling pathways, axon regeneration, synaptic plasticity, and the impact of neurotrophins on mood disorders.",
-        "works_count": 66757,
-        "field": "Neuroscience",
-        "subfield": "Cellular and Molecular Neuroscience",
+        "id": "https://openalex.org/T12477",
+        "name": "Toxin Mechanisms and Immunotoxins",
+        "description": "This cluster of papers focuses on the development and efficacy of immunotoxin therapy for cancer treatment, with a particular emphasis on ricin poisoning, ribosome-inactivating proteins, and targeted therapy using recombinant immunotoxins. It also explores the use of IL-13 receptor and mistletoe extract in cancer therapy.",
+        "works_count": 17515,
+        "field": "Immunology and Microbiology",
+        "subfield": "Immunology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10319",
-        "name": "Conservation, Biodiversity, and Resource Management",
-        "description": "This cluster of papers explores the drivers, impacts, and governance of tropical deforestation, including topics such as payments for ecosystem services, community-based conservation, protected areas, and the relationship between deforestation and climate change. It also delves into the challenges and potential solutions related to biodiversity conservation in the context of land use change and global forest transition.",
-        "works_count": 153986,
-        "field": "Environmental Science",
-        "subfield": "Global and Planetary Change",
+        "id": "https://openalex.org/T10022",
+        "name": "Semiconductor Quantum Structures and Devices",
+        "description": "This cluster of papers focuses on the physics and applications of quantum dot devices, semiconductor materials, and single-photon sources. It covers topics such as band parameters for III–V compound semiconductors, strong coupling in quantum dot–semiconductor microcavity systems, and the generation of entangled photons from single quantum dots. The research also delves into the electronic structure of quantum dots, electrically driven single-photon sources, and the development of near-optimal single-photon sources in the solid state.",
+        "works_count": 128261,
+        "field": "Physics and Astronomy",
+        "subfield": "Condensed Matter Physics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10348",
-        "name": "Indigenous Health, Education, and Rights",
-        "description": "This cluster of papers explores the intersection of Indigenous health, decolonization, and the impact of historical trauma on Indigenous populations. It delves into topics such as cultural safety, traditional ecological knowledge, mental health disparities, community-based participatory research, and the effects of settler colonialism on health equity. The literature also emphasizes the importance of recognizing and addressing Indigenous knowledge systems in healthcare practices.",
-        "works_count": 69474,
+        "id": "https://openalex.org/T11039",
+        "name": "Evaluation of Teaching Practices",
+        "description": "This cluster of papers explores various aspects of teaching and learning in higher education, including student evaluations, approaches to learning, teaching effectiveness, learning environments, pedagogical training, scholarship of teaching, inquiry-based learning, faculty development, and student perceptions. The papers address the challenges and opportunities in enhancing the quality of teaching and learning experiences in higher education.",
+        "works_count": 96415,
         "field": "Social Sciences",
-        "subfield": "Health",
+        "subfield": "Education",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11060",
+        "name": "Infant Development and Preterm Care",
+        "description": "This cluster of papers focuses on the mortality, neurodevelopmental outcomes, and long-term sequelae of preterm birth, with an emphasis on interventions such as family-centered care and kangaroo mother care in neonatal intensive care units. It also explores the cognitive and behavioral outcomes, as well as the challenges associated with developmental surveillance and executive functioning in individuals born preterm.",
+        "works_count": 89639,
+        "field": "Medicine",
+        "subfield": "Pediatrics, Perinatology and Child Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12856",
+        "name": "Transgenic Plants and Applications",
+        "description": "This cluster of papers focuses on the production of recombinant pharmaceutical proteins in plants, utilizing techniques such as transient expression and glycosylation engineering. It covers a wide range of topics including the production of biopharmaceuticals, vaccine antigens, and the use of plant bioreactors for oral immunization. The research also explores the potential of plant molecular farming as a cost-effective and efficient platform for pharmaceutical production.",
+        "works_count": 13927,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Biotechnology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11444",
+        "name": "Electromagnetic Compatibility and Noise Suppression",
+        "description": "This cluster of papers focuses on the electromagnetic compatibility (EMC) in electronics, particularly in the context of power electronics, filter design, high-frequency modeling, and EMI suppression techniques for PWM inverters and induction motors.",
+        "works_count": 72502,
+        "field": "Engineering",
+        "subfield": "Electrical and Electronic Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11994",
+        "name": "Human Resource Development and Performance Evaluation",
+        "description": "This cluster of papers focuses on the motivation and transfer of training in organizational settings, exploring factors influencing learning outcomes, workplace climate, and performance improvement. It encompasses research on employee development, organizational learning, and the effectiveness of training programs.",
+        "works_count": 96343,
+        "field": "Psychology",
+        "subfield": "Applied Psychology",
         "domain": "Social Sciences"
       }
     ],
@@ -3987,193 +4069,310 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10069",
-            "name": "Antenna Design and Analysis",
-            "field": "Engineering",
+            "id": "https://openalex.org/T12982",
+            "name": "Legal principles and applications",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11762",
+            "name": "Law, Economics, and Judicial Systems",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W4237034108",
+          "https://openalex.org/W95044133",
+          "https://openalex.org/W4255738592",
+          "https://openalex.org/W1547788921"
+        ],
+        "research_question": "How are Legal principles and applications and Law, Economics, and Judicial Systems connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Legal principles and applications and Law, Economics, and Judicial Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12336",
+            "name": "Insect Utilization and Effects",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11259",
+            "name": "Agriculture Sustainability and Environmental Impact",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2578081910",
+          "https://openalex.org/W2158856211",
+          "https://openalex.org/W2754705897"
+        ],
+        "research_question": "How are Insect Utilization and Effects and Agriculture Sustainability and Environmental Impact connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Insect Utilization and Effects and Agriculture Sustainability and Environmental Impact will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13481",
+            "name": "Neurological diseases and metabolism",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W1980042430",
+          "https://openalex.org/W2002605005",
+          "https://openalex.org/W2086567353"
+        ],
+        "research_question": "How are Iron Metabolism and Disorders and Neurological diseases and metabolism connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Iron Metabolism and Disorders and Neurological diseases and metabolism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12982",
+            "name": "Legal principles and applications",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13138",
+            "name": "Legal and Constitutional Studies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2797339575",
+          "https://openalex.org/W1547788921",
+          "https://openalex.org/W4251441453"
+        ],
+        "research_question": "How are Legal principles and applications and Legal and Constitutional Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Legal principles and applications and Legal and Constitutional Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10765",
+            "name": "Marine Biology and Ecology Research",
+            "field": "Earth and Planetary Sciences",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10739",
-            "name": "Electromagnetic Scattering and Analysis",
-            "field": "Physics and Astronomy",
+            "id": "https://openalex.org/T10005",
+            "name": "Ecology and Vegetation Dynamics Studies",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1647572132",
-          "https://openalex.org/W1535383400",
-          "https://openalex.org/W1543362394"
+          "https://openalex.org/W12294379",
+          "https://openalex.org/W2067564219",
+          "https://openalex.org/W1974072473"
         ],
-        "research_question": "How are Antenna Design and Analysis and Electromagnetic Scattering and Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Antenna Design and Analysis and Electromagnetic Scattering and Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Marine Biology and Ecology Research and Ecology and Vegetation Dynamics Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Marine Biology and Ecology Research and Ecology and Vegetation Dynamics Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13628",
-            "name": "Agricultural Productivity and Crop Improvement",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10765",
+            "name": "Marine Biology and Ecology Research",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11468",
-            "name": "Genetic Mapping and Diversity in Plants and Animals",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10669",
+            "name": "Freshwater macroinvertebrate diversity and ecology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2025238960",
-          "https://openalex.org/W4313826145"
+          "https://openalex.org/W1591990737",
+          "https://openalex.org/W2067564219",
+          "https://openalex.org/W2736488387"
         ],
-        "research_question": "How are Agricultural Productivity and Crop Improvement and Genetic Mapping and Diversity in Plants and Animals connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Agricultural Productivity and Crop Improvement and Genetic Mapping and Diversity in Plants and Animals will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Marine Biology and Ecology Research and Freshwater macroinvertebrate diversity and ecology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Marine Biology and Ecology Research and Freshwater macroinvertebrate diversity and ecology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10150",
-            "name": "Antifungal resistance and susceptibility",
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10497",
-            "name": "Fungal and yeast genetics research",
+            "id": "https://openalex.org/T11297",
+            "name": "Ferroptosis and cancer prognosis",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2107794472",
-          "https://openalex.org/W2082695689"
+          "https://openalex.org/W1980042430",
+          "https://openalex.org/W2132155262"
         ],
-        "research_question": "How are Antifungal resistance and susceptibility and Fungal and yeast genetics research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Antifungal resistance and susceptibility and Fungal and yeast genetics research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Iron Metabolism and Disorders and Ferroptosis and cancer prognosis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Iron Metabolism and Disorders and Ferroptosis and cancer prognosis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10915",
+            "name": "Trace Elements in Health",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W1568628619",
+          "https://openalex.org/W1870257566"
+        ],
+        "research_question": "How are Iron Metabolism and Disorders and Trace Elements in Health connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Iron Metabolism and Disorders and Trace Elements in Health will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11418",
+            "name": "Plant Micronutrient Interactions and Effects",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W1568628619",
+          "https://openalex.org/W1870257566"
+        ],
+        "research_question": "How are Iron Metabolism and Disorders and Plant Micronutrient Interactions and Effects connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Iron Metabolism and Disorders and Plant Micronutrient Interactions and Effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10765",
+            "name": "Marine Biology and Ecology Research",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10341",
+            "name": "Coral and Marine Ecosystems Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W12294379",
+          "https://openalex.org/W2098567981"
+        ],
+        "research_question": "How are Marine Biology and Ecology Research and Coral and Marine Ecosystems Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Marine Biology and Ecology Research and Coral and Marine Ecosystems Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10596",
+            "name": "Child Nutrition and Water Access",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2077902399"
+        ],
+        "research_question": "How are Iron Metabolism and Disorders and Child Nutrition and Water Access connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Iron Metabolism and Disorders and Child Nutrition and Water Access will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12982",
+            "name": "Legal principles and applications",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11508",
-            "name": "Corporate Taxation and Avoidance",
+            "id": "https://openalex.org/T14102",
+            "name": "Corporate Governance and Law",
             "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2088435028",
-          "https://openalex.org/W2088663850"
-        ],
-        "research_question": "How are Taxation and Compliance Studies and Corporate Taxation and Avoidance connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Taxation and Compliance Studies and Corporate Taxation and Avoidance will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11042",
-            "name": "Corruption and Economic Development",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2031626068",
-          "https://openalex.org/W3122162706"
-        ],
-        "research_question": "How are Taxation and Compliance Studies and Corruption and Economic Development connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Taxation and Compliance Studies and Corruption and Economic Development will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12185",
-            "name": "Regulation and Compliance Studies",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1975259537"
+          "https://openalex.org/W4251441453"
         ],
-        "research_question": "How are Taxation and Compliance Studies and Regulation and Compliance Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Taxation and Compliance Studies and Regulation and Compliance Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10315",
-            "name": "Decision-Making and Behavioral Economics",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1499825414"
-        ],
-        "research_question": "How are Taxation and Compliance Studies and Decision-Making and Behavioral Economics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Taxation and Compliance Studies and Decision-Making and Behavioral Economics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Legal principles and applications and Corporate Governance and Law connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Legal principles and applications and Corporate Governance and Law will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
     ],
-    "dataset_candidates": [
-      {
-        "id": "25598858",
-        "title": "Data for \"Predicting Luminous Thresholds along Museum Routes: A Weighted-Dominance Law with a Visibility Condition, Verified by Design, Simulation and Measurement\"",
-        "description": "<p>Radiance scene files, sky descriptions, sensor files, run scripts and raw outputs, luminous-threshold tables (CSV), HDR luminance images and source 3D models for the simulated museums (Tayac, Kiasma, Moderna Museet, Ara Pacis Museum, Hamburger Bahnhof, Aukrust Centre, Salzburg Museum), together with the Python analysis code. These data support the verification by simulation and by measurement of a weighted-dominance law that predicts luminous thresholds along museum routes. The 3D models were drawn by the first author. A README file describes the contents of each folder.&nbsp;</p>",
-        "publication_date": "2026-12-24",
-        "doi": "10.5281/zenodo.25598858",
-        "resource_type": "dataset",
-        "license": "cc-by-4.0",
-        "url": "https://zenodo.org/records/25598858",
-        "matched_topic": "Antenna Design and Analysis",
-        "source": "Zenodo",
-        "status": "metadata_candidate_not_yet_validated"
-      }
-    ],
+    "dataset_candidates": [],
     "metadata_only": true,
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
@@ -4190,54 +4389,47 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 17,
-    "new_candidate_leads": 7,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 11,
     "selected_next_investigation": {
-      "id": "lead-72ef3f9a5cecaa00",
-      "key": "https://openalex.org/T10069|https://openalex.org/T10739",
+      "id": "lead-d9328056d1808d97",
+      "key": "https://openalex.org/T10452|https://openalex.org/T13481",
       "topics": [
         {
-          "id": "https://openalex.org/T10069",
-          "name": "Antenna Design and Analysis",
-          "field": "Engineering",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10452",
+          "name": "Iron Metabolism and Disorders",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T10739",
-          "name": "Electromagnetic Scattering and Analysis",
-          "field": "Physics and Astronomy",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T13481",
+          "name": "Neurological diseases and metabolism",
+          "field": "Neuroscience",
+          "domain": "Life Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Antenna Design and Analysis and Electromagnetic Scattering and Analysis associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Antenna Design and Analysis and Electromagnetic Scattering and Analysis; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Iron Metabolism and Disorders and Neurological diseases and metabolism associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Iron Metabolism and Disorders and Neurological diseases and metabolism; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1647572132",
-          "https://openalex.org/W1535383400",
-          "https://openalex.org/W1543362394"
+          "https://openalex.org/W1980042430",
+          "https://openalex.org/W2002605005",
+          "https://openalex.org/W2086567353"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
-      "dataset_leads": [
-        {
-          "title": "Data for \"Predicting Luminous Thresholds along Museum Routes: A Weighted-Dominance Law with a Visibility Condition, Verified by Design, Simulation and Measurement\"",
-          "url": "https://zenodo.org/records/25598858",
-          "licence": "cc-by-4.0",
-          "status": "metadata_only_unvalidated"
-        }
-      ],
-      "cross_domain": false,
+      "dataset_leads": [],
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7336,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
         "literature_signal": 0.455,
         "falsifiability": 0.85,
-        "dataset_lead_availability": 0.5,
-        "cross_domain_breadth": 0.55
+        "dataset_lead_availability": 0.25,
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4273,51 +4465,44 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-72ef3f9a5cecaa00",
-        "key": "https://openalex.org/T10069|https://openalex.org/T10739",
+        "id": "lead-d9328056d1808d97",
+        "key": "https://openalex.org/T10452|https://openalex.org/T13481",
         "topics": [
           {
-            "id": "https://openalex.org/T10069",
-            "name": "Antenna Design and Analysis",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10739",
-            "name": "Electromagnetic Scattering and Analysis",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13481",
+            "name": "Neurological diseases and metabolism",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Antenna Design and Analysis and Electromagnetic Scattering and Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Antenna Design and Analysis and Electromagnetic Scattering and Analysis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Iron Metabolism and Disorders and Neurological diseases and metabolism associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Iron Metabolism and Disorders and Neurological diseases and metabolism; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1647572132",
-            "https://openalex.org/W1535383400",
-            "https://openalex.org/W1543362394"
+            "https://openalex.org/W1980042430",
+            "https://openalex.org/W2002605005",
+            "https://openalex.org/W2086567353"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
-        "dataset_leads": [
-          {
-            "title": "Data for \"Predicting Luminous Thresholds along Museum Routes: A Weighted-Dominance Law with a Visibility Condition, Verified by Design, Simulation and Measurement\"",
-            "url": "https://zenodo.org/records/25598858",
-            "licence": "cc-by-4.0",
-            "status": "metadata_only_unvalidated"
-          }
-        ],
-        "cross_domain": false,
+        "dataset_leads": [],
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7336,
+        "priority_score": 0.7411,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.455,
           "falsifiability": 0.85,
-          "dataset_lead_availability": 0.5,
-          "cross_domain_breadth": 0.55
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4352,30 +4537,102 @@
         }
       },
       {
-        "id": "lead-7a44c1f41e7fe393",
-        "key": "https://openalex.org/T10150|https://openalex.org/T10497",
+        "id": "lead-8af1533f531e2a4a",
+        "key": "https://openalex.org/T11259|https://openalex.org/T12336",
         "topics": [
           {
-            "id": "https://openalex.org/T10150",
-            "name": "Antifungal resistance and susceptibility",
+            "id": "https://openalex.org/T12336",
+            "name": "Insect Utilization and Effects",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11259",
+            "name": "Agriculture Sustainability and Environmental Impact",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Insect Utilization and Effects and Agriculture Sustainability and Environmental Impact associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Insect Utilization and Effects and Agriculture Sustainability and Environmental Impact; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2578081910",
+            "https://openalex.org/W2158856211",
+            "https://openalex.org/W2754705897"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-54cf08b72339f4df",
+        "key": "https://openalex.org/T10452|https://openalex.org/T11297",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10497",
-            "name": "Fungal and yeast genetics research",
+            "id": "https://openalex.org/T11297",
+            "name": "Ferroptosis and cancer prognosis",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Antifungal resistance and susceptibility and Fungal and yeast genetics research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Antifungal resistance and susceptibility and Fungal and yeast genetics research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Iron Metabolism and Disorders and Ferroptosis and cancer prognosis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Iron Metabolism and Disorders and Ferroptosis and cancer prognosis; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2107794472",
-            "https://openalex.org/W2082695689"
+            "https://openalex.org/W1980042430",
+            "https://openalex.org/W2132155262"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4423,172 +4680,318 @@
         }
       },
       {
-        "id": "lead-7ed7262484f7d788",
-        "key": "https://openalex.org/T11042|https://openalex.org/T11257",
+        "id": "lead-c77d52e243f0a716",
+        "key": "https://openalex.org/T10452|https://openalex.org/T11418",
         "topics": [
           {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10452",
+            "name": "Iron Metabolism and Disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11042",
-            "name": "Corruption and Economic Development",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Taxation and Compliance Studies and Corruption and Economic Development associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Taxation and Compliance Studies and Corruption and Economic Development; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2031626068",
-            "https://openalex.org/W3122162706"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-4fbf8164f743559c",
-        "key": "https://openalex.org/T11257|https://openalex.org/T11508",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11508",
-            "name": "Corporate Taxation and Avoidance",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Taxation and Compliance Studies and Corporate Taxation and Avoidance associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Taxation and Compliance Studies and Corporate Taxation and Avoidance; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2088435028",
-            "https://openalex.org/W2088663850"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-8f249f84e015f748",
-        "key": "https://openalex.org/T11468|https://openalex.org/T13628",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13628",
-            "name": "Agricultural Productivity and Crop Improvement",
+            "id": "https://openalex.org/T11418",
+            "name": "Plant Micronutrient Interactions and Effects",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11468",
-            "name": "Genetic Mapping and Diversity in Plants and Animals",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Agricultural Productivity and Crop Improvement and Genetic Mapping and Diversity in Plants and Animals associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Productivity and Crop Improvement and Genetic Mapping and Diversity in Plants and Animals; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Iron Metabolism and Disorders and Plant Micronutrient Interactions and Effects associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Iron Metabolism and Disorders and Plant Micronutrient Interactions and Effects; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2025238960",
-            "https://openalex.org/W4313826145"
+            "https://openalex.org/W1568628619",
+            "https://openalex.org/W1870257566"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d498c7aad7933a54",
+        "key": "https://openalex.org/T11762|https://openalex.org/T12982",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12982",
+            "name": "Legal principles and applications",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11762",
+            "name": "Law, Economics, and Judicial Systems",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Legal principles and applications and Law, Economics, and Judicial Systems associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Legal principles and applications and Law, Economics, and Judicial Systems; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W4237034108",
+            "https://openalex.org/W95044133",
+            "https://openalex.org/W4255738592",
+            "https://openalex.org/W1547788921"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7107,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-6e3c7b64af431046",
+        "key": "https://openalex.org/T10669|https://openalex.org/T10765",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10765",
+            "name": "Marine Biology and Ecology Research",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10669",
+            "name": "Freshwater macroinvertebrate diversity and ecology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Marine Biology and Ecology Research and Freshwater macroinvertebrate diversity and ecology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Marine Biology and Ecology Research and Freshwater macroinvertebrate diversity and ecology; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W1591990737",
+            "https://openalex.org/W2067564219",
+            "https://openalex.org/W2736488387"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-05d7d992b562677f",
+        "key": "https://openalex.org/T12982|https://openalex.org/T13138",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12982",
+            "name": "Legal principles and applications",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13138",
+            "name": "Legal and Constitutional Studies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Legal principles and applications and Legal and Constitutional Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Legal principles and applications and Legal and Constitutional Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2797339575",
+            "https://openalex.org/W1547788921",
+            "https://openalex.org/W4251441453"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-6d7ee19952192a31",
+        "key": "https://openalex.org/T10341|https://openalex.org/T10765",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10765",
+            "name": "Marine Biology and Ecology Research",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10341",
+            "name": "Coral and Marine Ecosystems Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Marine Biology and Ecology Research and Coral and Marine Ecosystems Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Marine Biology and Ecology Research and Coral and Marine Ecosystems Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W12294379",
+            "https://openalex.org/W2098567981"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4599,212 +5002,6 @@
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-e46be67eb270bf83",
-        "key": "https://openalex.org/T10315|https://openalex.org/T11257",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10315",
-            "name": "Decision-Making and Behavioral Economics",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Taxation and Compliance Studies and Decision-Making and Behavioral Economics associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Taxation and Compliance Studies and Decision-Making and Behavioral Economics; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1499825414"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-35aaaa2d90d023c2",
-        "key": "https://openalex.org/T11257|https://openalex.org/T12185",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11257",
-            "name": "Taxation and Compliance Studies",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12185",
-            "name": "Regulation and Compliance Studies",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Taxation and Compliance Studies and Regulation and Compliance Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Taxation and Compliance Studies and Regulation and Compliance Studies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1975259537"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-96f51a764b8910f5",
-        "key": "quant:gdp_per_capita|health_spending",
-        "topics": [
-          {
-            "name": "GDP per capita (constant 2015 US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Current health expenditure per capita (US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4843,24 +5040,17 @@
       }
     ],
     "memory": {
-      "cycles_completed": 83,
-      "distinct_hypothesis_keys_seen": 906,
+      "cycles_completed": 84,
+      "distinct_hypothesis_keys_seen": 917,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
     "empirical_data_screening": {
       "provider": "Zenodo",
-      "datasets_attempted": 1,
+      "datasets_attempted": 0,
       "datasets_analysed": 0,
       "results": [],
-      "failures": [
-        {
-          "dataset_id": "25598858",
-          "stage": "retrieval_or_analysis",
-          "error_type": "ValueError",
-          "reason": "No small CSV/TSV file eligible for automatic screening"
-        }
-      ],
+      "failures": [],
       "policy": {
         "licences_allowlisted": [
           "cc-by-2.0",
@@ -4943,17 +5133,54 @@
       ]
     },
     {
+      "indexed_work_count": 25,
+      "results": [
+        {
+          "title": "Health Expenditures, Health Infrastructure and Health Status in SAARC Countries: A Panel Data Analysis",
+          "year": 2022,
+          "type": "article",
+          "doi": "https://doi.org/10.1177/02560909221113382",
+          "openalex_id": "https://openalex.org/W4292714787",
+          "cited_by_count": 10
+        },
+        {
+          "title": "Pakistan: Spending Needs for Reaching Sustainable Development Goals (SDGs)",
+          "year": 2021,
+          "type": "article",
+          "doi": "https://doi.org/10.5089/9781513582399.001",
+          "openalex_id": "https://openalex.org/W4251605660",
+          "cited_by_count": 49
+        },
+        {
+          "title": "Calculation of Flood Risk Index for Yeşilırmak Basin-Turkey",
+          "year": 2019,
+          "type": "article",
+          "doi": "https://doi.org/10.30897/ijegeo.661533",
+          "openalex_id": "https://openalex.org/W2996388701",
+          "cited_by_count": 27
+        },
+        {
+          "title": "Cities, health and well-being: methodology for an international analysis",
+          "year": 2011,
+          "type": "conference-paper",
+          "doi": null,
+          "openalex_id": "https://openalex.org/W2288434922",
+          "cited_by_count": 4
+        },
+        {
+          "title": "Public Spending and Outcomes: Does Governance Matter?",
+          "year": 2002,
+          "type": "report",
+          "doi": "https://doi.org/10.1596/1813-9450-2840",
+          "openalex_id": "https://openalex.org/W3124544936",
+          "cited_by_count": 169
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "infant_mortality",
         "literacy"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     },
     {
       "indexed_work_count": 444,
@@ -5006,17 +5233,54 @@
       ]
     },
     {
+      "indexed_work_count": 105,
+      "results": [
+        {
+          "title": "Socioeconomic Macro-Level Determinants of Hypertension: Ecological Analysis of 138 Low- and Middle-Income Countries",
+          "year": 2023,
+          "type": "article",
+          "doi": "https://doi.org/10.3390/jcdd10020057",
+          "openalex_id": "https://openalex.org/W4318612675",
+          "cited_by_count": 18
+        },
+        {
+          "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+          "year": 2025,
+          "type": "article",
+          "doi": "https://doi.org/10.47895/amp.vi0.6790",
+          "openalex_id": "https://openalex.org/W4410047673",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Valuing the joint effect of adult literacy and economic growth on renewable energy consumption in African zone",
+          "year": 2022,
+          "type": "article",
+          "doi": "https://doi.org/10.33445/sds.2022.12.1.12",
+          "openalex_id": "https://openalex.org/W4214774388",
+          "cited_by_count": 1
+        },
+        {
+          "title": "Trends of Urbanization in West Bengal: A District Level Study",
+          "year": 2023,
+          "type": "article",
+          "doi": "https://doi.org/10.48175/ijarsct-10419m",
+          "openalex_id": "https://openalex.org/W4393111855",
+          "cited_by_count": 0
+        },
+        {
+          "title": "The Little Data Book on Information and Communication Technology 2012",
+          "year": 2012,
+          "type": "book",
+          "doi": "https://doi.org/10.1596/978-0-8213-8996-6",
+          "openalex_id": "https://openalex.org/W4212985516",
+          "cited_by_count": 18
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Adult+literacy+rate+%28%25%29%22+AND+%22Urban+population+%28%25+of+total%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "literacy",
         "urban_population"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     }
   ],
   "adversarial_sensitivity_checks": [
@@ -8166,14 +8430,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Unemployment (% of labor force) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Current health expenditure per capita (US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8204,29 +8468,6 @@
         "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
-      {
         "id": "our_world_in_data",
         "name": "Our World in Data",
         "domains": [
@@ -8253,6 +8494,54 @@
         "auth_required": false,
         "integration_status": "catalogued",
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
+      {
+        "id": "pubmed",
+        "name": "PubMed / NCBI E-utilities",
+        "domains": [
+          "biology",
+          "medicine",
+          "public_health",
+          "neuroscience",
+          "psychology"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "clinical",
+          "disease",
+          "health",
+          "medical",
+          "brain",
+          "mental health"
+        ],
+        "access": "public_api",
+        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
       },
       {
         "id": "zenodo",
@@ -8295,17 +8584,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "unemployment",
+        "health_spending",
         "urban_population"
       ],
-      "priority_score": 0.775,
+      "priority_score": 0.7644,
       "selected_labels": [
-        "Unemployment (% of labor force)",
+        "Current health expenditure per capita (US$)",
         "Urban population (% of total)"
       ],
-      "selection_score": 0.155,
+      "selection_score": 0.15288,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Unemployment (% of labor force) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Current health expenditure per capita (US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8314,8 +8603,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 107,
-    "next_question": "Does the association between Unemployment (% of labor force) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 108,
+    "next_question": "Does the association between Current health expenditure per capita (US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
