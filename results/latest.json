@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261225T060916Z",
-  "started_at": "2026-12-25T06:09:00.445735+00:00",
-  "completed_at": "2026-12-25T06:09:16.190588+00:00",
+  "run_id": "20261225T135428Z",
+  "started_at": "2026-12-25T13:54:08.260705+00:00",
+  "completed_at": "2026-12-25T13:54:28.261457+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-25T06:09:00.445735+00:00",
+      "retrieved_at": "2026-12-25T13:54:08.260705+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290029389,
-      "2022": 253906239,
-      "2021": 241950452,
-      "2020": 214937688,
-      "2019": 187085498,
-      "2018": 161085055,
-      "2017": 154189519,
-      "2016": 141225901,
-      "2015": 114213018,
-      "2014": 106929203,
-      "2013": 91837627,
-      "2012": 83578623,
-      "2011": 71356859,
-      "2010": 65503805,
-      "2009": 56733366,
-      "2008": 49353620,
-      "2007": 45526991,
-      "2006": 40600713,
-      "2005": 38091149,
-      "2004": 34089741,
-      "2003": 30681023,
-      "2002": 28831989,
-      "2001": 26216497,
-      "2000": 25617729
+      "2023": 290029383,
+      "2022": 253906243,
+      "2021": 241950460,
+      "2020": 214937624,
+      "2019": 187085491,
+      "2018": 161085093,
+      "2017": 154189520,
+      "2016": 141225900,
+      "2015": 114213092,
+      "2014": 106929169,
+      "2013": 91837599,
+      "2012": 83578599,
+      "2011": 71356820,
+      "2010": 65503803,
+      "2009": 56733352,
+      "2008": 49353505,
+      "2007": 45526913,
+      "2006": 40600693,
+      "2005": 38091106,
+      "2004": 34089679,
+      "2003": 30680969,
+      "2002": 28831940,
+      "2001": 26216431,
+      "2000": 25617579
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3180,10 +3180,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 51,
+        "status": "substantial_indexed_literature",
+        "results": [
+          {
+            "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
+            "year": 2006,
+            "type": "article",
+            "doi": "https://doi.org/10.3390/ijerph2006030026",
+            "openalex_id": "https://openalex.org/W2151580544",
+            "cited_by_count": 31
+          },
+          {
+            "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
+            "year": 2026,
+            "type": "preprint",
+            "doi": "https://doi.org/10.2139/ssrn.7297638",
+            "openalex_id": "https://openalex.org/W7203551086",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
+            "year": 2003,
+            "type": "book",
+            "doi": "https://doi.org/10.1596/0-8213-5669-0",
+            "openalex_id": "https://openalex.org/W2504057722",
+            "cited_by_count": 26
+          },
+          {
+            "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
+            "year": 2023,
+            "type": "conference-paper",
+            "doi": "https://doi.org/10.1051/e3sconf/202345101016",
+            "openalex_id": "https://openalex.org/W4388936344",
+            "cited_by_count": 2
+          },
+          {
+            "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
+            "year": 2017,
+            "type": "article",
+            "doi": "https://doi.org/10.1080/13696998.2016.1277228",
+            "openalex_id": "https://openalex.org/W2562498195",
+            "cited_by_count": 44
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3426,10 +3467,51 @@
         "sensitivity_warnings": []
       },
       "literature_context": {
-        "indexed_work_count": null,
-        "status": "not_assessed",
-        "results": [],
-        "search_url": null,
+        "indexed_work_count": 444,
+        "status": "substantial_indexed_literature",
+        "results": [
+          {
+            "title": "Guinea: Background Appendices",
+            "year": 1995,
+            "type": "article",
+            "doi": "https://doi.org/10.5089/9781451815887.002",
+            "openalex_id": "https://openalex.org/W4251447449",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
+            "year": 2014,
+            "type": "preprint",
+            "doi": null,
+            "openalex_id": "https://openalex.org/W1495062917",
+            "cited_by_count": 5
+          },
+          {
+            "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+            "year": 2025,
+            "type": "article",
+            "doi": "https://doi.org/10.47895/amp.vi0.6790",
+            "openalex_id": "https://openalex.org/W4410047673",
+            "cited_by_count": 0
+          },
+          {
+            "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
+            "year": 2024,
+            "type": "article",
+            "doi": "https://doi.org/10.56279/ter.v14i1.175",
+            "openalex_id": "https://openalex.org/W4401018809",
+            "cited_by_count": 9
+          },
+          {
+            "title": "Human development index in a context of human development: Review on the western Balkans countries",
+            "year": 2020,
+            "type": "article",
+            "doi": "https://doi.org/10.1002/brb3.1755",
+            "openalex_id": "https://openalex.org/W3047671339",
+            "cited_by_count": 122
+          }
+        ],
+        "search_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
         "interpretation": "A bounded bibliographic search is not a systematic review. Few matches do not establish novelty; many matches do not establish consensus."
       },
       "why_investigate": "The signal repeats across multiple annual country samples. The next useful step is to test alternative explanations and independent measures, not to infer causation.",
@@ -3784,114 +3866,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 59,
+    "new_topics_in_sample": 61,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10518",
-        "name": "Gallbladder and Bile Duct Disorders",
-        "description": "This cluster of papers focuses on the diagnosis and management of biliary tract disorders, including cholecystitis, pancreatitis, gallstones, cholangiocarcinoma, and bile duct injuries. It covers various techniques such as ERCP, endoscopic ultrasound, biliary drainage, and the use of metal stents. The cluster also discusses guidelines such as the Tokyo Guidelines for the management of acute cholangitis and cholecystitis.",
-        "works_count": 204135,
-        "field": "Medicine",
-        "subfield": "Gastroenterology",
+        "id": "https://openalex.org/T13960",
+        "name": "Dietetics, Nutrition, and Education",
+        "description": "This cluster of papers revolves around the implementation, evolution, and impact of the Nutrition Care Process and Model in the field of dietetics. It covers topics such as professional practice standards, outcomes management, research involvement, ethical considerations, and its application in various healthcare settings.",
+        "works_count": 45493,
+        "field": "Nursing",
+        "subfield": "Nutrition and Dietetics",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11900",
-        "name": "Fungal Plant Pathogen Control",
-        "description": "This cluster of papers focuses on the evolution, mechanisms, and management of fungicide resistance in plant pathogens, with a particular emphasis on Botrytis cinerea. It covers topics such as molecular mechanisms of resistance, specific fungicide classes (e.g., strobilurins, succinate dehydrogenase inhibitors), and the challenges associated with managing resistance in agricultural settings.",
-        "works_count": 83986,
+        "id": "https://openalex.org/T11541",
+        "name": "Neuroendocrine regulation and behavior",
+        "description": "This cluster of papers explores the role of oxytocin and vasopressin in regulating social behavior, trust, attachment, empathy, and parental care. It delves into the neurobiological mechanisms underlying these behaviors and their implications for anxiety and mental health.",
+        "works_count": 34305,
+        "field": "Neuroscience",
+        "subfield": "Endocrine and Autonomic Systems",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10464",
+        "name": "Crystal structures of chemical compounds",
+        "description": "This cluster of papers represents advances in chemical crystallography, focusing on topics such as crystal structure refinement, Hirshfeld surface analysis, supramolecular crystallography, crystal structure validation, and molecular packing analysis. It also covers the development of crystal database software, X-ray crystallography techniques, coordination chemistry, and crystal growth.",
+        "works_count": 1533155,
+        "field": "Chemistry",
+        "subfield": "Inorganic Chemistry",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10802",
+        "name": "Judicial and Constitutional Studies",
+        "description": "This cluster of papers explores the intersection of judicial politics, legal consciousness, and the dynamics of constitutional review. It delves into topics such as judicial independence, the role of public opinion in shaping court decisions, legal mobilization, and the functioning of international courts. Additionally, it examines issues related to the separation of powers, the rule of law, and the impact of partisan labels on democratic accountability.",
+        "works_count": 177062,
+        "field": "Social Sciences",
+        "subfield": "Law",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11834",
+        "name": "Liver Diseases and Immunity",
+        "description": "This cluster of papers focuses on the diagnosis, management, epidemiology, and genetic factors of autoimmune hepatitis, primary biliary cirrhosis, and primary sclerosing cholangitis. It also covers topics such as liver transplantation, immunosuppressive therapy, and the pathogenesis of these liver diseases.",
+        "works_count": 41967,
+        "field": "Medicine",
+        "subfield": "Hepatology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12795",
+        "name": "Banana Cultivation and Research",
+        "description": "This cluster of papers focuses on the genetics, domestication, cultivation, and challenges faced by bananas, including topics such as Mycosphaerella fijiensis disease, drought tolerance, ensete ventricosum, AFLP markers, phenylphenalenones, and nutrient balance in banana and plantain cultivation.",
+        "works_count": 25484,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11002",
-        "name": "Indoor Air Quality and Microbial Exposure",
-        "description": "This cluster of papers focuses on the indoor air quality and its impact on human health, particularly in relation to exposure to airborne microorganisms, volatile organic compounds, and formaldehyde. The papers cover topics such as mold exposure, ventilation rates, bioaerosols, and the association with various health effects including asthma symptoms and sick building syndrome.",
-        "works_count": 100745,
-        "field": "Environmental Science",
-        "subfield": "Health, Toxicology and Mutagenesis",
+        "id": "https://openalex.org/T10524",
+        "name": "Traffic control and management",
+        "description": "This cluster of papers focuses on the modeling and control of traffic flow systems, including microscopic simulation, cooperative adaptive cruise control, connected vehicles, traffic signal control, platooning, macroscopic fundamental diagram, intelligent transportation systems, vehicle dynamics model, and reinforcement learning.",
+        "works_count": 133300,
+        "field": "Engineering",
+        "subfield": "Control and Systems Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10265",
-        "name": "Multilingual Education and Policy",
-        "description": "This cluster of papers explores the concept of translanguaging pedagogy in multilingual education, focusing on the fluid and dynamic use of multiple languages in educational settings. It delves into language policy, bilingual education, heritage language maintenance, and the sociolinguistic aspects of language use and rights. The cluster also addresses cultural sustaining pedagogy and the impact of language ideologies on educational practices.",
-        "works_count": 136411,
-        "field": "Social Sciences",
-        "subfield": "Linguistics and Language",
+        "id": "https://openalex.org/T12857",
+        "name": "Medieval Philosophy and Theology",
+        "description": "This cluster of papers focuses on the intersection of medieval philosophy and theology within the Christian tradition, particularly emphasizing the works of influential figures like Aquinas, Boethius, Anselm, and Scotus. It delves into topics such as virtue ethics, divine providence, natural law, and metaphysics.",
+        "works_count": 147052,
+        "field": "Arts and Humanities",
+        "subfield": "Philosophy",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10882",
-        "name": "Cardiomyopathy and Myosin Studies",
-        "description": "This cluster of papers focuses on the diagnosis, management, genetic basis, and clinical outcomes of hypertrophic cardiomyopathy. It explores topics such as cardiomyopathies, myosin mutations, left ventricular non-compaction, sudden death risk, cardiac imaging, titin mutations, dilated cardiomyopathy, and cardiac fibrosis.",
-        "works_count": 80237,
-        "field": "Medicine",
-        "subfield": "Cardiology and Cardiovascular Medicine",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12630",
-        "name": "African Botany and Ecology Studies",
-        "description": "This cluster of papers focuses on the domestication and utilization of indigenous agroforestry trees in Africa, particularly emphasizing their nutritional value, sustainable agriculture practices, and their role in supporting rural livelihoods. The papers cover topics such as tree domestication, traditional fermentation techniques, climate resilience, and the conservation of biodiversity.",
-        "works_count": 46647,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Forestry",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12039",
-        "name": "Electron and X-Ray Spectroscopy Techniques",
-        "description": "This cluster of papers focuses on surface analysis and electron spectroscopy techniques, including X-ray photoelectron spectroscopy (XPS), scanning electron microscopy (SEM), electron inelastic mean free paths, ambient pressure photoelectron spectroscopy, and applications in surface science and nanomaterials characterization. It covers topics such as quantitative surface analysis, secondary electron emission, environmental scanning electron microscopy, and hard X-ray photoemission spectroscopy.",
-        "works_count": 93688,
-        "field": "Materials Science",
-        "subfield": "Surfaces, Coatings and Films",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10314",
-        "name": "Social and Intergroup Psychology",
-        "description": "This cluster of papers explores intergroup relations, social identity theories, implicit biases, stereotype threat, prejudice reduction, power dynamics, system justification, morality and justice, attitude change, and group dynamics in various social contexts.",
-        "works_count": 128890,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11067",
-        "name": "Colorectal Cancer Treatments and Studies",
-        "description": "This cluster of papers represents advancements in the research and treatment of colorectal cancer, focusing on topics such as the use of cetuximab and bevacizumab, the impact of KRAS and BRAF mutations, the efficacy of chemotherapy, and the development of molecular subtypes for precision medicine. It also explores the role of EGFR inhibitors and the molecular mechanisms underlying metastatic colorectal cancer.",
-        "works_count": 72370,
+        "id": "https://openalex.org/T12172",
+        "name": "Neutropenia and Cancer Infections",
+        "description": "This cluster of papers focuses on the management of febrile neutropenia in cancer patients, particularly those with hematological malignancies receiving chemotherapy. It includes clinical practice guidelines, updates on antimicrobial agents, use of granulocyte colony-stimulating factor, risk assessment tools, prophylactic strategies, and the impact of febrile neutropenia on morbidity and mortality.",
+        "works_count": 33833,
         "field": "Medicine",
         "subfield": "Oncology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12855",
-        "name": "Peanut Plant Research Studies",
-        "description": "This cluster of papers focuses on the genomics and breeding of peanuts, with an emphasis on traits such as drought tolerance and high oleic acid content. It includes research on marker-assisted selection, QTL mapping, microsatellite markers, and transcriptome analysis to improve peanut varieties.",
-        "works_count": 44927,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Plant Science",
+        "id": "https://openalex.org/T12924",
+        "name": "Dermatological and Skeletal Disorders",
+        "description": "This cluster of papers focuses on genetic disorders such as Pseudoxanthoma Elasticum, Arterial Calcification, and Osteopoikilosis, caused by mutations in genes like ABCC6, ENPP1, and TGF-ß1. These mutations lead to ectopic mineralization and connective tissue abnormalities, contributing to the understanding of genetic heterogeneity and clinical manifestations of these diseases.",
+        "works_count": 16920,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Genetics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10590",
-        "name": "Chalcogenide Semiconductor Thin Films",
-        "description": "This cluster of papers focuses on the advancements in thin-film solar cell technology, particularly on materials such as CZTS and Kesterite, aiming to improve efficiency and device characteristics. It covers topics such as semiconductor properties, materials modelling, and the use of nanocrystals in thin-film solar cells.",
-        "works_count": 69270,
-        "field": "Engineering",
-        "subfield": "Electrical and Electronic Engineering",
+        "id": "https://openalex.org/T11511",
+        "name": "Dyeing and Modifying Textile Fibers",
+        "description": "This cluster of papers explores recent advancements in textile dyeing techniques, materials, and processes. It covers a wide range of topics including the use of natural dyes, keratin-based biomaterials for biomedical applications, enzymatic processing of fibers, sustainable production methods, and the use of antimicrobial agents in textiles. The research also delves into the application of ionic liquids, eco-friendly dyeing processes, and the development of high-performance textiles.",
+        "works_count": 102537,
+        "field": "Materials Science",
+        "subfield": "Polymers and Plastics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11040",
-        "name": "Personality Traits and Psychology",
-        "description": "This cluster of papers explores the impact of personality traits, including the Big Five, self-esteem, narcissism, and psychopathy, on various aspects of life outcomes such as academic performance, health, social behavior, and mental well-being. It includes longitudinal studies, cross-cultural comparisons, and investigations into the stability and change of personality traits across the life span.",
-        "works_count": 110891,
-        "field": "Psychology",
-        "subfield": "Clinical Psychology",
+        "id": "https://openalex.org/T13931",
+        "name": "Philosophy and Historical Thought",
+        "description": "This cluster of papers covers a wide range of topics within the realm of philosophy, history, and cultural formation. It delves into humanism, Bildung, metaphysics, ethics, aesthetics, sociology, and political philosophy, reflecting a deep exploration of the human experience and societal development.",
+        "works_count": 138887,
+        "field": "Arts and Humanities",
+        "subfield": "Philosophy",
         "domain": "Social Sciences"
       }
     ],
@@ -3905,270 +3987,299 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11900",
-            "name": "Fungal Plant Pathogen Control",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10464",
+            "name": "Crystal structures of chemical compounds",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10150",
-            "name": "Antifungal resistance and susceptibility",
-            "field": "Medicine",
+            "id": "https://openalex.org/T11162",
+            "name": "Enzyme Structure and Function",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 8,
+        "example_work_ids": [
+          "https://openalex.org/W1969360633",
+          "https://openalex.org/W2059205366",
+          "https://openalex.org/W2028056984",
+          "https://openalex.org/W2059020082",
+          "https://openalex.org/W2063334178"
+        ],
+        "research_question": "How are Crystal structures of chemical compounds and Enzyme Structure and Function connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Crystal structures of chemical compounds and Enzyme Structure and Function will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10464",
+            "name": "Crystal structures of chemical compounds",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12613",
+            "name": "X-ray Diffraction in Crystallography",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 7,
+        "example_work_ids": [
+          "https://openalex.org/W1969360633",
+          "https://openalex.org/W2059205366",
+          "https://openalex.org/W2059020082",
+          "https://openalex.org/W2063334178",
+          "https://openalex.org/W2145538332"
+        ],
+        "research_question": "How are Crystal structures of chemical compounds and X-ray Diffraction in Crystallography connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Crystal structures of chemical compounds and X-ray Diffraction in Crystallography will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
             "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14242",
+            "name": "Nutrition, Health, and Society Studies",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1996611242",
-          "https://openalex.org/W2022525179",
-          "https://openalex.org/W2128354363"
+          "https://openalex.org/W2181431062",
+          "https://openalex.org/W3037023841",
+          "https://openalex.org/W2760835678"
         ],
-        "research_question": "How are Fungal Plant Pathogen Control and Antifungal resistance and susceptibility connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fungal Plant Pathogen Control and Antifungal resistance and susceptibility will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Dietetics, Nutrition, and Education and Nutrition, Health, and Society Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Nutrition, Health, and Society Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10265",
-            "name": "Multilingual Education and Policy",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10021",
-            "name": "EFL/ESL Teaching and Learning",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W3158860828",
-          "https://openalex.org/W2084302054",
-          "https://openalex.org/W2108836181"
-        ],
-        "research_question": "How are Multilingual Education and Policy and EFL/ESL Teaching and Learning connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Multilingual Education and Policy and EFL/ESL Teaching and Learning will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11900",
-            "name": "Fungal Plant Pathogen Control",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11180",
-            "name": "Pesticide and Herbicide Environmental Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13112",
+            "name": "Nutrition and Health Studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2134652427",
-          "https://openalex.org/W1989966205"
+          "https://openalex.org/W2181431062",
+          "https://openalex.org/W2224820565"
         ],
-        "research_question": "How are Fungal Plant Pathogen Control and Pesticide and Herbicide Environmental Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fungal Plant Pathogen Control and Pesticide and Herbicide Environmental Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Dietetics, Nutrition, and Education and Nutrition and Health Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Nutrition and Health Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
+            "id": "https://openalex.org/T10464",
+            "name": "Crystal structures of chemical compounds",
+            "field": "Chemistry",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12163",
-            "name": "Aerosol Filtration and Electrostatic Precipitation",
-            "field": "Engineering",
+            "id": "https://openalex.org/T10481",
+            "name": "Computer Graphics and Visualization Techniques",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2076485300",
-          "https://openalex.org/W1522135718"
+          "https://openalex.org/W2028056984"
         ],
-        "research_question": "How are Indoor Air Quality and Microbial Exposure and Aerosol Filtration and Electrostatic Precipitation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Indoor Air Quality and Microbial Exposure and Aerosol Filtration and Electrostatic Precipitation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Crystal structures of chemical compounds and Computer Graphics and Visualization Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Crystal structures of chemical compounds and Computer Graphics and Visualization Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11900",
-            "name": "Fungal Plant Pathogen Control",
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14127",
+            "name": "Food Nutrient Composition and Product Development",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12526",
-            "name": "Antimicrobial agents and applications",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2804088734"
+          "https://openalex.org/W2224820565"
         ],
-        "research_question": "How are Fungal Plant Pathogen Control and Antimicrobial agents and applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Fungal Plant Pathogen Control and Antimicrobial agents and applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Dietetics, Nutrition, and Education and Food Nutrient Composition and Product Development connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Food Nutrient Composition and Product Development will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10484",
-            "name": "Wood Treatment and Properties",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10827",
+            "name": "Patient-Provider Communication in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2089782593"
+          "https://openalex.org/W2007745104"
         ],
-        "research_question": "How are Indoor Air Quality and Microbial Exposure and Wood Treatment and Properties connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Indoor Air Quality and Microbial Exposure and Wood Treatment and Properties will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Dietetics, Nutrition, and Education and Patient-Provider Communication in Healthcare connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Patient-Provider Communication in Healthcare will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10877",
-            "name": "Allergic Rhinitis and Sensitization",
+            "id": "https://openalex.org/T12066",
+            "name": "Obesity and Health Practices",
             "field": "Medicine",
             "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2076485300"
+          "https://openalex.org/W2007745104"
         ],
-        "research_question": "How are Indoor Air Quality and Microbial Exposure and Allergic Rhinitis and Sensitization connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Indoor Air Quality and Microbial Exposure and Allergic Rhinitis and Sensitization will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Dietetics, Nutrition, and Education and Obesity and Health Practices connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Obesity and Health Practices will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12208",
-            "name": "Occupational exposure and asthma",
-            "field": "Medicine",
+            "id": "https://openalex.org/T10254",
+            "name": "Innovations in Medical Education",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2973701221"
+        ],
+        "research_question": "How are Dietetics, Nutrition, and Education and Innovations in Medical Education connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Innovations in Medical Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12413",
+            "name": "Health and Medical Education",
+            "field": "Health Professions",
             "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2122116378"
+          "https://openalex.org/W2973701221"
         ],
-        "research_question": "How are Indoor Air Quality and Microbial Exposure and Occupational exposure and asthma connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Indoor Air Quality and Microbial Exposure and Occupational exposure and asthma will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Dietetics, Nutrition, and Education and Health and Medical Education connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Dietetics, Nutrition, and Education and Health and Medical Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13315",
-            "name": "Occupational Health and Safety in Workplaces",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2122116378"
-        ],
-        "research_question": "How are Indoor Air Quality and Microbial Exposure and Occupational Health and Safety in Workplaces connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Indoor Air Quality and Microbial Exposure and Occupational Health and Safety in Workplaces will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10990",
-            "name": "Infection Control and Ventilation",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2089734242"
-        ],
-        "research_question": "How are Indoor Air Quality and Microbial Exposure and Infection Control and Ventilation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Indoor Air Quality and Microbial Exposure and Infection Control and Ventilation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10265",
-            "name": "Multilingual Education and Policy",
+            "id": "https://openalex.org/T10802",
+            "name": "Judicial and Constitutional Studies",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10730",
-            "name": "Language Development and Disorders",
-            "field": "Psychology",
+            "id": "https://openalex.org/T13138",
+            "name": "Legal and Constitutional Studies",
+            "field": "Economics, Econometrics and Finance",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2108836181"
+          "https://openalex.org/W2089003389"
         ],
-        "research_question": "How are Multilingual Education and Policy and Language Development and Disorders connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Multilingual Education and Policy and Language Development and Disorders will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Judicial and Constitutional Studies and Legal and Constitutional Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Judicial and Constitutional Studies and Legal and Constitutional Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11541",
+            "name": "Neuroendocrine regulation and behavior",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10646",
+            "name": "Experimental Behavioral Economics Studies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2138559331"
+        ],
+        "research_question": "How are Neuroendocrine regulation and behavior and Experimental Behavioral Economics Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neuroendocrine regulation and behavior and Experimental Behavioral Economics Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4190,47 +4301,49 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 21,
-    "new_candidate_leads": 10,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 11,
     "selected_next_investigation": {
-      "id": "lead-c5a7c54bad6611c2",
-      "key": "https://openalex.org/T10150|https://openalex.org/T11900",
+      "id": "lead-c34d4937b364f570",
+      "key": "https://openalex.org/T10464|https://openalex.org/T12613",
       "topics": [
         {
-          "id": "https://openalex.org/T11900",
-          "name": "Fungal Plant Pathogen Control",
-          "field": "Agricultural and Biological Sciences",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T10464",
+          "name": "Crystal structures of chemical compounds",
+          "field": "Chemistry",
+          "domain": "Physical Sciences"
         },
         {
-          "id": "https://openalex.org/T10150",
-          "name": "Antifungal resistance and susceptibility",
-          "field": "Medicine",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T12613",
+          "name": "X-ray Diffraction in Crystallography",
+          "field": "Materials Science",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Fungal Plant Pathogen Control and Antifungal resistance and susceptibility associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Fungal Plant Pathogen Control and Antifungal resistance and susceptibility; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Crystal structures of chemical compounds and X-ray Diffraction in Crystallography associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Crystal structures of chemical compounds and X-ray Diffraction in Crystallography; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 7,
         "example_work_ids": [
-          "https://openalex.org/W1996611242",
-          "https://openalex.org/W2022525179",
-          "https://openalex.org/W2128354363"
+          "https://openalex.org/W1969360633",
+          "https://openalex.org/W2059205366",
+          "https://openalex.org/W2059020082",
+          "https://openalex.org/W2063334178",
+          "https://openalex.org/W2145538332"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": true,
+      "cross_domain": false,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7411,
+      "priority_score": 0.7416,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.683,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 1.0
+        "cross_domain_breadth": 0.55
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4266,31 +4379,105 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-c5a7c54bad6611c2",
-        "key": "https://openalex.org/T10150|https://openalex.org/T11900",
+        "id": "lead-c34d4937b364f570",
+        "key": "https://openalex.org/T10464|https://openalex.org/T12613",
         "topics": [
           {
-            "id": "https://openalex.org/T11900",
-            "name": "Fungal Plant Pathogen Control",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10464",
+            "name": "Crystal structures of chemical compounds",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10150",
-            "name": "Antifungal resistance and susceptibility",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T12613",
+            "name": "X-ray Diffraction in Crystallography",
+            "field": "Materials Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Fungal Plant Pathogen Control and Antifungal resistance and susceptibility associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Fungal Plant Pathogen Control and Antifungal resistance and susceptibility; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Crystal structures of chemical compounds and X-ray Diffraction in Crystallography associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Crystal structures of chemical compounds and X-ray Diffraction in Crystallography; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 7,
+          "example_work_ids": [
+            "https://openalex.org/W1969360633",
+            "https://openalex.org/W2059205366",
+            "https://openalex.org/W2059020082",
+            "https://openalex.org/W2063334178",
+            "https://openalex.org/W2145538332"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7416,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.683,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-ae851d0ba1c8aec1",
+        "key": "https://openalex.org/T13960|https://openalex.org/T14242",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14242",
+            "name": "Nutrition, Health, and Society Studies",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Dietetics, Nutrition, and Education and Nutrition, Health, and Society Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Dietetics, Nutrition, and Education and Nutrition, Health, and Society Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1996611242",
-            "https://openalex.org/W2022525179",
-            "https://openalex.org/W2128354363"
+            "https://openalex.org/W2181431062",
+            "https://openalex.org/W3037023841",
+            "https://openalex.org/W2760835678"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4338,383 +4525,240 @@
         }
       },
       {
-        "id": "lead-b075b54c3d02105d",
-        "key": "https://openalex.org/T11180|https://openalex.org/T11900",
+        "id": "lead-82012571d20d3d2e",
+        "key": "https://openalex.org/T10254|https://openalex.org/T13960",
         "topics": [
           {
-            "id": "https://openalex.org/T11900",
-            "name": "Fungal Plant Pathogen Control",
-            "field": "Agricultural and Biological Sciences",
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10254",
+            "name": "Innovations in Medical Education",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Dietetics, Nutrition, and Education and Innovations in Medical Education associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Dietetics, Nutrition, and Education and Innovations in Medical Education; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2973701221"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-2bc9c5e6359a304d",
+        "key": "https://openalex.org/T10646|https://openalex.org/T11541",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11541",
+            "name": "Neuroendocrine regulation and behavior",
+            "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11180",
-            "name": "Pesticide and Herbicide Environmental Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10646",
+            "name": "Experimental Behavioral Economics Studies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Fungal Plant Pathogen Control and Pesticide and Herbicide Environmental Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Fungal Plant Pathogen Control and Pesticide and Herbicide Environmental Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Neuroendocrine regulation and behavior and Experimental Behavioral Economics Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Neuroendocrine regulation and behavior and Experimental Behavioral Economics Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2138559331"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-14b582bcbf365859",
+        "key": "https://openalex.org/T13960|https://openalex.org/T14127",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14127",
+            "name": "Food Nutrient Composition and Product Development",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Dietetics, Nutrition, and Education and Food Nutrient Composition and Product Development associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Dietetics, Nutrition, and Education and Food Nutrient Composition and Product Development; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2224820565"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-c680426bbe9e8c57",
+        "key": "https://openalex.org/T13112|https://openalex.org/T13960",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13960",
+            "name": "Dietetics, Nutrition, and Education",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13112",
+            "name": "Nutrition and Health Studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Dietetics, Nutrition, and Education and Nutrition and Health Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Dietetics, Nutrition, and Education and Nutrition and Health Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2134652427",
-            "https://openalex.org/W1989966205"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-76a1008afeced82d",
-        "key": "https://openalex.org/T10021|https://openalex.org/T10265",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10265",
-            "name": "Multilingual Education and Policy",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10021",
-            "name": "EFL/ESL Teaching and Learning",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Multilingual Education and Policy and EFL/ESL Teaching and Learning associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Multilingual Education and Policy and EFL/ESL Teaching and Learning; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W3158860828",
-            "https://openalex.org/W2084302054",
-            "https://openalex.org/W2108836181"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-4039f6dfa85c0bc5",
-        "key": "https://openalex.org/T10990|https://openalex.org/T11002",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10990",
-            "name": "Infection Control and Ventilation",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Indoor Air Quality and Microbial Exposure and Infection Control and Ventilation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Indoor Air Quality and Microbial Exposure and Infection Control and Ventilation; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2089734242"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-33604f1709afcdcc",
-        "key": "https://openalex.org/T11002|https://openalex.org/T12208",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12208",
-            "name": "Occupational exposure and asthma",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Indoor Air Quality and Microbial Exposure and Occupational exposure and asthma associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Indoor Air Quality and Microbial Exposure and Occupational exposure and asthma; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2122116378"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-919641b6fbbf4a9e",
-        "key": "https://openalex.org/T11002|https://openalex.org/T13315",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13315",
-            "name": "Occupational Health and Safety in Workplaces",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Indoor Air Quality and Microbial Exposure and Occupational Health and Safety in Workplaces associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Indoor Air Quality and Microbial Exposure and Occupational Health and Safety in Workplaces; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2122116378"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-b3fbc2da172b5e44",
-        "key": "https://openalex.org/T11002|https://openalex.org/T12163",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11002",
-            "name": "Indoor Air Quality and Microbial Exposure",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12163",
-            "name": "Aerosol Filtration and Electrostatic Precipitation",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Indoor Air Quality and Microbial Exposure and Aerosol Filtration and Electrostatic Precipitation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Indoor Air Quality and Microbial Exposure and Aerosol Filtration and Electrostatic Precipitation; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2076485300",
-            "https://openalex.org/W1522135718"
+            "https://openalex.org/W2181431062",
+            "https://openalex.org/W2224820565"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4762,29 +4806,99 @@
         }
       },
       {
-        "id": "lead-9ba4403eda789c8c",
-        "key": "https://openalex.org/T10265|https://openalex.org/T10730",
+        "id": "lead-eb95473c22f565d2",
+        "key": "https://openalex.org/T10464|https://openalex.org/T10481",
         "topics": [
           {
-            "id": "https://openalex.org/T10265",
-            "name": "Multilingual Education and Policy",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10464",
+            "name": "Crystal structures of chemical compounds",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10730",
-            "name": "Language Development and Disorders",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10481",
+            "name": "Computer Graphics and Visualization Techniques",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Multilingual Education and Policy and Language Development and Disorders associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Multilingual Education and Policy and Language Development and Disorders; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Crystal structures of chemical compounds and Computer Graphics and Visualization Techniques associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Crystal structures of chemical compounds and Computer Graphics and Visualization Techniques; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2108836181"
+            "https://openalex.org/W2028056984"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6505,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-c256d0df5007801b",
+        "key": "https://openalex.org/T10802|https://openalex.org/T13138",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10802",
+            "name": "Judicial and Constitutional Studies",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13138",
+            "name": "Legal and Constitutional Studies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Judicial and Constitutional Studies and Legal and Constitutional Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Judicial and Constitutional Studies and Legal and Constitutional Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2089003389"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4833,8 +4947,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 86,
-      "distinct_hypothesis_keys_seen": 935,
+      "cycles_completed": 87,
+      "distinct_hypothesis_keys_seen": 946,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -4867,17 +4981,54 @@
   },
   "literature_screenings": [
     {
+      "indexed_work_count": 51,
+      "results": [
+        {
+          "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
+          "year": 2006,
+          "type": "article",
+          "doi": "https://doi.org/10.3390/ijerph2006030026",
+          "openalex_id": "https://openalex.org/W2151580544",
+          "cited_by_count": 31
+        },
+        {
+          "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
+          "year": 2026,
+          "type": "preprint",
+          "doi": "https://doi.org/10.2139/ssrn.7297638",
+          "openalex_id": "https://openalex.org/W7203551086",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
+          "year": 2003,
+          "type": "book",
+          "doi": "https://doi.org/10.1596/0-8213-5669-0",
+          "openalex_id": "https://openalex.org/W2504057722",
+          "cited_by_count": 26
+        },
+        {
+          "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
+          "year": 2023,
+          "type": "conference-paper",
+          "doi": "https://doi.org/10.1051/e3sconf/202345101016",
+          "openalex_id": "https://openalex.org/W4388936344",
+          "cited_by_count": 2
+        },
+        {
+          "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
+          "year": 2017,
+          "type": "article",
+          "doi": "https://doi.org/10.1080/13696998.2016.1277228",
+          "openalex_id": "https://openalex.org/W2562498195",
+          "cited_by_count": 44
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "infant_mortality",
         "life_expectancy"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     },
     {
       "variables": [
@@ -4906,17 +5057,54 @@
       }
     },
     {
+      "indexed_work_count": 444,
+      "results": [
+        {
+          "title": "Guinea: Background Appendices",
+          "year": 1995,
+          "type": "article",
+          "doi": "https://doi.org/10.5089/9781451815887.002",
+          "openalex_id": "https://openalex.org/W4251447449",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
+          "year": 2014,
+          "type": "preprint",
+          "doi": null,
+          "openalex_id": "https://openalex.org/W1495062917",
+          "cited_by_count": 5
+        },
+        {
+          "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+          "year": 2025,
+          "type": "article",
+          "doi": "https://doi.org/10.47895/amp.vi0.6790",
+          "openalex_id": "https://openalex.org/W4410047673",
+          "cited_by_count": 0
+        },
+        {
+          "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
+          "year": 2024,
+          "type": "article",
+          "doi": "https://doi.org/10.56279/ter.v14i1.175",
+          "openalex_id": "https://openalex.org/W4401018809",
+          "cited_by_count": 9
+        },
+        {
+          "title": "Human development index in a context of human development: Review on the western Balkans countries",
+          "year": 2020,
+          "type": "article",
+          "doi": "https://doi.org/10.1002/brb3.1755",
+          "openalex_id": "https://openalex.org/W3047671339",
+          "cited_by_count": 122
+        }
+      ],
+      "search_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
       "variables": [
         "life_expectancy",
         "literacy"
-      ],
-      "indexed_work_count": null,
-      "results": [],
-      "search_url": null,
-      "failure": {
-        "error_type": "HTTPError",
-        "message": "HTTP Error 429: Too Many Requests"
-      }
+      ]
     },
     {
       "variables": [
@@ -8079,43 +8267,38 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
+        "id": "openalex",
+        "name": "OpenAlex",
         "domains": [
+          "all_sciences",
+          "physics",
           "biology",
-          "public_health",
-          "climate",
-          "energy",
+          "psychology",
           "economics",
-          "demography",
-          "agriculture"
+          "computer_science"
         ],
-        "kind": "quantitative_data",
+        "kind": "literature",
         "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
         ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
         "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
         "id": "world_bank_wdi",
@@ -8143,52 +8326,6 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
-      {
-        "id": "gbif",
-        "name": "Global Biodiversity Information Facility",
-        "domains": [
-          "biology",
-          "ecology",
-          "biodiversity",
-          "environment"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "species",
-          "occurrence",
-          "wildlife",
-          "plants",
-          "animals"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.gbif.org/v1/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
-      },
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
         "id": "zenodo",
@@ -8232,16 +8369,16 @@
     "research_plan": {
       "selected_pair": [
         "gdp_per_capita",
-        "life_expectancy"
+        "infant_mortality"
       ],
-      "priority_score": 0.7591,
+      "priority_score": 0.7454,
       "selected_labels": [
         "GDP per capita (constant 2015 US$)",
-        "Life expectancy at birth (years)"
+        "Infant mortality (per 1,000 live births)"
       ],
-      "selection_score": 0.15182,
+      "selection_score": 0.14908,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8250,8 +8387,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 110,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 111,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
