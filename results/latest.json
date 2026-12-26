@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261226T131312Z",
-  "started_at": "2026-12-26T13:12:56.401278+00:00",
-  "completed_at": "2026-12-26T13:13:12.051791+00:00",
+  "run_id": "20261226T180949Z",
+  "started_at": "2026-12-26T18:09:11.641550+00:00",
+  "completed_at": "2026-12-26T18:09:49.197662+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T13:12:56.401278+00:00",
+      "retrieved_at": "2026-12-26T18:09:11.641550+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290029570,
-      "2022": 253906258,
-      "2021": 241950591,
-      "2020": 214937673,
-      "2019": 187085533,
-      "2018": 161085172,
-      "2017": 154189637,
-      "2016": 141226102,
-      "2015": 114213715,
-      "2014": 106929343,
-      "2013": 91837698,
-      "2012": 83589730,
-      "2011": 71364832,
-      "2010": 65503896,
+      "2023": 290029660,
+      "2022": 253906384,
+      "2021": 241950649,
+      "2020": 214937742,
+      "2019": 187085596,
+      "2018": 161085229,
+      "2017": 154189688,
+      "2016": 141226123,
+      "2015": 114213795,
+      "2014": 106929364,
+      "2013": 91837722,
+      "2012": 83589759,
+      "2011": 71364861,
+      "2010": 65503909,
       "2009": 56733447,
       "2008": 49353536,
-      "2007": 45526963,
-      "2006": 40600874,
-      "2005": 38091278,
-      "2004": 34089730,
-      "2003": 30681033,
-      "2002": 28832029,
-      "2001": 26216518,
-      "2000": 25617597
+      "2007": 45527040,
+      "2006": 40601049,
+      "2005": 38091733,
+      "2004": 34089748,
+      "2003": 30681047,
+      "2002": 28832032,
+      "2001": 26216519,
+      "2000": 25617768
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 61,
+    "new_topics_in_sample": 57,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10746",
-        "name": "Platelet Disorders and Treatments",
-        "description": "This cluster of papers focuses on platelet disorders, thrombosis mechanisms, and related conditions such as immune thrombocytopenic purpura and von Willebrand disease. It covers topics including platelet function, hemostasis, inflammation, megakaryocyte development, and the molecular mechanisms underlying thrombus formation.",
-        "works_count": 121133,
+        "id": "https://openalex.org/T11243",
+        "name": "Respiratory viral infections research",
+        "description": "This cluster of papers explores the epidemiology, pathogenesis, and clinical impact of respiratory viral infections, with a focus on Respiratory Syncytial Virus (RSV), Human Metapneumovirus, bronchiolitis, viral pneumonia, and influenza virus. It covers topics such as disease burden, vaccine development, host immune response, and the impact of these infections on different age groups.",
+        "works_count": 59479,
         "field": "Medicine",
-        "subfield": "Hematology",
+        "subfield": "Epidemiology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12854",
-        "name": "Neurology and Historical Studies",
-        "description": "This cluster of papers encompasses the historical evolution of neurological studies, from the pioneering work of Santiago Ramón y Cajal and Camillo Golgi to the exploration of neurological disorders, brain localization, neuron doctrine, and neuroanatomy milestones. It also delves into the development of electricity in neuroscience and the advancements in neurology training.",
-        "works_count": 78446,
+        "id": "https://openalex.org/T10423",
+        "name": "Neurobiology and Insect Physiology Research",
+        "description": "This cluster of papers focuses on the neuroscience and genetics of Drosophila melanogaster, particularly its olfactory system, insulin signaling, ionotropic receptors, memory formation, behavioral regulation, neuronal circuits, and metabolic regulation. The research covers a wide range of topics related to the molecular, anatomical, and functional organization of the fruit fly's nervous system.",
+        "works_count": 95946,
         "field": "Neuroscience",
-        "subfield": "Neurology",
+        "subfield": "Cellular and Molecular Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10791",
-        "name": "Advanced Control Systems Optimization",
-        "description": "This cluster of papers focuses on the application of Model Predictive Control (MPC) in industrial processes, covering topics such as optimization, robust control, stability analysis, and real-time implementation. It explores the use of MPC for handling nonlinear systems, distributed control strategies, and its application in various industrial settings.",
-        "works_count": 93095,
-        "field": "Engineering",
-        "subfield": "Control and Systems Engineering",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10127",
-        "name": "Banking stability, regulation, efficiency",
-        "description": "This cluster of papers explores various aspects of banking and finance, including liquidity, credit crunch, systemic risk, regulatory policies, monetary policy, small business lending, and the impact of financial crises on economic systems.",
-        "works_count": 305576,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Finance",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10693",
-        "name": "Blood transfusion and management",
-        "description": "This cluster of papers focuses on the effects of blood transfusion, including the use of tranexamic acid, in various clinical scenarios such as trauma, cardiac surgery, and critical care. It explores the impact of transfusion on outcomes such as mortality, morbidity, and complications related to anemia and hemorrhage. Additionally, it delves into strategies for perioperative management and the occurrence of transfusion-related acute lung injury.",
-        "works_count": 116682,
-        "field": "Medicine",
-        "subfield": "Hematology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11346",
-        "name": "Mast cells and histamine",
-        "description": "This cluster of papers explores the diverse roles of mast cells in allergic disease, immune responses, and inflammation. It covers topics such as the activation and regulation of mast cells, their interactions with other immune cells, their involvement in allergic and non-allergic immune responses, and their significance in diseases such as mastocytosis. The cluster also delves into the molecular mechanisms, signaling pathways, and therapeutic implications related to mast cell biology.",
-        "works_count": 64465,
-        "field": "Immunology and Microbiology",
-        "subfield": "Immunology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11666",
-        "name": "Color Science and Applications",
-        "description": "This cluster of papers focuses on research related to color constancy, colorimetry, spectral reflectance, illuminant estimation, halftoning, LED lighting, spectral imaging, gamut mapping, and the application of neural networks in color science.",
-        "works_count": 69198,
-        "field": "Physics and Astronomy",
-        "subfield": "Atomic and Molecular Physics, and Optics",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13072",
-        "name": "Contemporary Christian Leadership and Education",
-        "description": "This cluster of papers covers a wide range of topics related to Christian education, church leadership, and ministry in the context of contemporary challenges such as the COVID-19 pandemic. It includes discussions on biblical interpretation, spiritual formation, pastoral care, missionary work, and the impact of cultural context on religious practices.",
-        "works_count": 204533,
-        "field": "Arts and Humanities",
-        "subfield": "Religious studies",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10599",
-        "name": "Reconstructive Surgery and Microvascular Techniques",
-        "description": "This cluster of papers focuses on advancements in microsurgical reconstruction techniques, particularly in the areas of head and neck reconstruction, breast reconstruction, and mandibular reconstruction. The papers cover topics such as free flap and perforator flap surgeries, vascular anatomy, donor-site complications, and surgical outcomes.",
-        "works_count": 101941,
-        "field": "Medicine",
-        "subfield": "Surgery",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11086",
-        "name": "Parasitic Infections and Diagnostics",
-        "description": "This cluster of papers focuses on the epidemiology, molecular characterization, and public health implications of parasitic diseases caused by Cryptosporidium, Giardia, and Microsporidia. It covers topics such as zoonotic transmission, waterborne transmission, genomic characterization, and the burden of disease associated with these parasitic infections.",
-        "works_count": 52471,
-        "field": "Immunology and Microbiology",
-        "subfield": "Parasitology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11152",
-        "name": "Stochastic processes and statistical mechanics",
-        "description": "This cluster of papers explores the scaling limits, conformal invariance, and nonequilibrium statistical mechanics of interacting particle systems, including random walks, percolation models, coalescent processes, and branching processes. It also delves into the properties of Gaussian free fields and stochastic Loewner evolution.",
-        "works_count": 65914,
+        "id": "https://openalex.org/T11012",
+        "name": "Gas Dynamics and Kinetic Theory",
+        "description": "This cluster of papers focuses on mathematical and computational aspects of collisional kinetic theory, with applications to rarefied gas flows, hypersonic aerothermodynamics, and thermal protection systems. It covers topics such as the Boltzmann equation, numerical methods for kinetic equations, gas-surface interactions, microflows, and ablation properties of materials.",
+        "works_count": 87514,
         "field": "Mathematics",
-        "subfield": "Mathematical Physics",
+        "subfield": "Applied Mathematics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11432",
-        "name": "Gender Politics and Representation",
-        "description": "This cluster of papers explores the representation and impact of women in political decision-making, including studies on gender quotas, feminist theory, voting behavior, and the intersectionality of gender with other social categories. It also delves into the concept of descriptive representation and its effects on policy outcomes, as well as the global governance of gender issues.",
-        "works_count": 87474,
+        "id": "https://openalex.org/T10712",
+        "name": "Library Science and Information Literacy",
+        "description": "This cluster of papers explores the concepts and practices of information literacy, digital literacy, and library instruction in the context of higher education. It delves into topics such as information behavior of different generations, critical thinking skills, user-centered design of academic libraries, and the impact of digital technologies on research and learning. The papers also discuss the evolving role of academic librarians, assessment of information literacy skills, and the challenges and opportunities for integrating information literacy into the curriculum.",
+        "works_count": 195798,
         "field": "Social Sciences",
-        "subfield": "Gender Studies",
+        "subfield": "Library and Information Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11227",
+        "name": "Diabetic Foot Ulcer Assessment and Management",
+        "description": "This cluster of papers focuses on the prevention and management of diabetic foot ulcers, a common complication of diabetes. It covers topics such as neuropathy, hyperbaric oxygen therapy, amputation, wound healing, infection, and epidemiology related to diabetic foot ulcers.",
+        "works_count": 57993,
+        "field": "Medicine",
+        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12789",
+        "name": "Planarian Biology and Electrostimulation",
+        "description": "This cluster of papers explores the molecular mechanisms underlying planarian regeneration, focusing on topics such as stem cells, bioelectric signals, wound healing, gene expression, and the effects of electrical stimulation. It delves into the role of neoblasts, genome analysis, and the regulation of regeneration polarity.",
+        "works_count": 15844,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10741",
+        "name": "Video Coding and Compression Technologies",
+        "description": "This cluster of papers encompasses advancements in video coding standards and techniques, including H.264/AVC, High Efficiency Video Coding (HEVC), Scalable Video Coding, motion estimation algorithms, depth image-based rendering for 3D-TV, and error resilience techniques. It also involves rate-distortion analysis, transform coding, and the application of video coding in various contexts such as wireless transmission and virtual reality.",
+        "works_count": 82697,
+        "field": "Computer Science",
+        "subfield": "Signal Processing",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13727",
+        "name": "Linguistic and Sociocultural Studies",
+        "description": "This cluster of papers explores the intersection of language, society, and culture, with a focus on sociolinguistics, language diversity, youth language, and language attitudes. It delves into topics such as multilingualism, language policy, urban linguistics, minority languages, and the role of language in political discourse.",
+        "works_count": 181881,
+        "field": "Social Sciences",
+        "subfield": "Linguistics and Language",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11172",
+        "name": "Dermatologic Treatments and Research",
+        "description": "This cluster of papers focuses on the pathophysiology, treatment strategies, and management of skin scarring, including hypertrophic scarring, keloids, and melasma. It explores various interventions such as fractional photothermolysis, radiofrequency treatment, and collagen induction therapy for dermal remodeling and scar reduction.",
+        "works_count": 56996,
+        "field": "Medicine",
+        "subfield": "Dermatology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13506",
+        "name": "Botanical Research and Chemistry",
+        "description": "This cluster of papers explores the evolution, nutritional evaluation, and health benefits of lupin seeds, focusing on secondary metabolites, protein crops, quinolizidine alkaloids, and molecular phylogeny. It also delves into the genomic insights, antioxidant activity, and marker development related to lupin seeds.",
+        "works_count": 15176,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Ecology, Evolution, Behavior and Systematics",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12971",
+        "name": "Material Properties and Processing",
+        "description": "This cluster of papers focuses on the mechanics and properties of paper materials, including fiber network deformation, elastic-plastic behavior, moisture diffusion, inkjet coating, vibration analysis, and packaging technology. It explores the structural design and performance testing of corrugated board packages, as well as the influence of various factors on the mechanical behavior of paper-based materials.",
+        "works_count": 67258,
+        "field": "Engineering",
+        "subfield": "Industrial and Manufacturing Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12373",
+        "name": "Linguistic research and analysis",
+        "description": "This cluster of papers covers a wide range of topics related to language discourse and communication studies, including discourse analysis, language variation, text linguistics, sociolinguistics, communication practices, phraseology, multimodality, standardization of language, cultural semiotics, and digital communication.",
+        "works_count": 148981,
+        "field": "Arts and Humanities",
+        "subfield": "Language and Linguistics",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,171 +4069,301 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10791",
-            "name": "Advanced Control Systems Optimization",
-            "field": "Engineering",
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10963",
-            "name": "Advanced Optimization Algorithms Research",
+            "id": "https://openalex.org/T12044",
+            "name": "Advanced Physical and Chemical Molecular Interactions",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W70668290",
+          "https://openalex.org/W1538135945",
+          "https://openalex.org/W2169704717",
+          "https://openalex.org/W1982001674",
+          "https://openalex.org/W1565774502"
+        ],
+        "research_question": "How are Gas Dynamics and Kinetic Theory and Advanced Physical and Chemical Molecular Interactions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gas Dynamics and Kinetic Theory and Advanced Physical and Chemical Molecular Interactions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
             "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13951",
+            "name": "Fluid Mechanics Fundamentals and Applications",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W2131947874",
+          "https://openalex.org/W2169704717",
+          "https://openalex.org/W1982001674",
+          "https://openalex.org/W1565774502"
+        ],
+        "research_question": "How are Gas Dynamics and Kinetic Theory and Fluid Mechanics Fundamentals and Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gas Dynamics and Kinetic Theory and Fluid Mechanics Fundamentals and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10781",
+            "name": "Low-Pressure Plasma Processing and Diagnostics",
+            "field": "Engineering",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1978956894",
-          "https://openalex.org/W1561941139",
-          "https://openalex.org/W2073787051"
+          "https://openalex.org/W2066060292",
+          "https://openalex.org/W70668290",
+          "https://openalex.org/W2026650271"
         ],
-        "research_question": "How are Advanced Control Systems Optimization and Advanced Optimization Algorithms Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Control Systems Optimization and Advanced Optimization Algorithms Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Gas Dynamics and Kinetic Theory and Low-Pressure Plasma Processing and Diagnostics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gas Dynamics and Kinetic Theory and Low-Pressure Plasma Processing and Diagnostics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10791",
-            "name": "Advanced Control Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10712",
+            "name": "Library Science and Information Literacy",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10545",
-            "name": "Optimization and Variational Analysis",
+            "id": "https://openalex.org/T10286",
+            "name": "Information Retrieval and Search Behavior",
             "field": "Computer Science",
             "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W86205303",
+          "https://openalex.org/W2153505326",
+          "https://openalex.org/W147600422"
+        ],
+        "research_question": "How are Library Science and Information Literacy and Information Retrieval and Search Behavior connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Library Science and Information Literacy and Information Retrieval and Search Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10676",
+            "name": "Genetics, Aging, and Longevity in Model Organisms",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2098432798",
-          "https://openalex.org/W4302609762"
+          "https://openalex.org/W1944127002",
+          "https://openalex.org/W2159565935"
         ],
-        "research_question": "How are Advanced Control Systems Optimization and Optimization and Variational Analysis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Control Systems Optimization and Optimization and Variational Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Neurobiology and Insect Physiology Research and Genetics, Aging, and Longevity in Model Organisms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurobiology and Insect Physiology Research and Genetics, Aging, and Longevity in Model Organisms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10791",
-            "name": "Advanced Control Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10142",
-            "name": "Formal Methods in Verification",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2560504659"
-        ],
-        "research_question": "How are Advanced Control Systems Optimization and Formal Methods in Verification connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Control Systems Optimization and Formal Methods in Verification will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10127",
-            "name": "Banking stability, regulation, efficiency",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12544",
-            "name": "Working Capital and Financial Performance",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2143841915"
-        ],
-        "research_question": "How are Banking stability, regulation, efficiency and Working Capital and Financial Performance connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Banking stability, regulation, efficiency and Working Capital and Financial Performance will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12854",
-            "name": "Neurology and Historical Studies",
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
             "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13201",
-            "name": "Infectious Encephalopathies and Encephalitis",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10702",
+            "name": "Insect and Arachnid Ecology and Behavior",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W857238335"
+          "https://openalex.org/W105893388",
+          "https://openalex.org/W2118917307"
         ],
-        "research_question": "How are Neurology and Historical Studies and Infectious Encephalopathies and Encephalitis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Neurology and Historical Studies and Infectious Encephalopathies and Encephalitis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Neurobiology and Insect Physiology Research and Insect and Arachnid Ecology and Behavior connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurobiology and Insect Physiology Research and Insect and Arachnid Ecology and Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12854",
-            "name": "Neurology and Historical Studies",
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11603",
+            "name": "Dust and Plasma Wave Phenomena",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2066060292"
+        ],
+        "research_question": "How are Gas Dynamics and Kinetic Theory and Dust and Plasma Wave Phenomena connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gas Dynamics and Kinetic Theory and Dust and Plasma Wave Phenomena will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12261",
+            "name": "Statistical Mechanics and Entropy",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1538135945"
+        ],
+        "research_question": "How are Gas Dynamics and Kinetic Theory and Statistical Mechanics and Entropy connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gas Dynamics and Kinetic Theory and Statistical Mechanics and Entropy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12077",
+            "name": "Vacuum and Plasma Arcs",
+            "field": "Physics and Astronomy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2026650271"
+        ],
+        "research_question": "How are Gas Dynamics and Kinetic Theory and Vacuum and Plasma Arcs connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gas Dynamics and Kinetic Theory and Vacuum and Plasma Arcs will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10712",
+            "name": "Library Science and Information Literacy",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10206",
+            "name": "Meta-analysis and systematic reviews",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2033494546"
+        ],
+        "research_question": "How are Library Science and Information Literacy and Meta-analysis and systematic reviews connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Library Science and Information Literacy and Meta-analysis and systematic reviews will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
             "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13533",
-            "name": "Medical Case Reports and Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11179",
+            "name": "Nematode management and characterization studies",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W857238335"
+          "https://openalex.org/W1944127002"
         ],
-        "research_question": "How are Neurology and Historical Studies and Medical Case Reports and Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Neurology and Historical Studies and Medical Case Reports and Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Neurobiology and Insect Physiology Research and Nematode management and characterization studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurobiology and Insect Physiology Research and Nematode management and characterization studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10746",
-            "name": "Platelet Disorders and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11570",
-            "name": "Periodontal Regeneration and Treatments",
-            "field": "Dentistry",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T14411",
+            "name": "Undergraduate Neuroscience Education and Research",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2094891357"
+          "https://openalex.org/W2160938187"
         ],
-        "research_question": "How are Platelet Disorders and Treatments and Periodontal Regeneration and Treatments connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Platelet Disorders and Treatments and Periodontal Regeneration and Treatments will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Neurobiology and Insect Physiology Research and Undergraduate Neuroscience Education and Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Neurobiology and Insect Physiology Research and Undergraduate Neuroscience Education and Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4243,7 +4373,12 @@
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
       "topic_links": [],
-      "dataset_search": []
+      "dataset_search": [
+        {
+          "topic": "Gas Dynamics and Kinetic Theory",
+          "error": "TimeoutError"
+        }
+      ]
     }
   },
   "autonomous_research": {
@@ -4255,47 +4390,47 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 17,
-    "new_candidate_leads": 7,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-8aae20be0d2b46a2",
-      "key": "https://openalex.org/T10791|https://openalex.org/T10963",
+      "id": "lead-7332847ce8055107",
+      "key": "https://openalex.org/T10286|https://openalex.org/T10712",
       "topics": [
         {
-          "id": "https://openalex.org/T10791",
-          "name": "Advanced Control Systems Optimization",
-          "field": "Engineering",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10712",
+          "name": "Library Science and Information Literacy",
+          "field": "Social Sciences",
+          "domain": "Social Sciences"
         },
         {
-          "id": "https://openalex.org/T10963",
-          "name": "Advanced Optimization Algorithms Research",
-          "field": "Mathematics",
+          "id": "https://openalex.org/T10286",
+          "name": "Information Retrieval and Search Behavior",
+          "field": "Computer Science",
           "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Advanced Control Systems Optimization and Advanced Optimization Algorithms Research associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Advanced Control Systems Optimization and Advanced Optimization Algorithms Research; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Library Science and Information Literacy and Information Retrieval and Search Behavior associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Library Science and Information Literacy and Information Retrieval and Search Behavior; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1978956894",
-          "https://openalex.org/W1561941139",
-          "https://openalex.org/W2073787051"
+          "https://openalex.org/W86205303",
+          "https://openalex.org/W2153505326",
+          "https://openalex.org/W147600422"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.6961,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
         "literature_signal": 0.455,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4331,31 +4466,250 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-8aae20be0d2b46a2",
-        "key": "https://openalex.org/T10791|https://openalex.org/T10963",
+        "id": "lead-7332847ce8055107",
+        "key": "https://openalex.org/T10286|https://openalex.org/T10712",
         "topics": [
           {
-            "id": "https://openalex.org/T10791",
-            "name": "Advanced Control Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10712",
+            "name": "Library Science and Information Literacy",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10963",
-            "name": "Advanced Optimization Algorithms Research",
-            "field": "Mathematics",
+            "id": "https://openalex.org/T10286",
+            "name": "Information Retrieval and Search Behavior",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Advanced Control Systems Optimization and Advanced Optimization Algorithms Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Advanced Control Systems Optimization and Advanced Optimization Algorithms Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Library Science and Information Literacy and Information Retrieval and Search Behavior associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Library Science and Information Literacy and Information Retrieval and Search Behavior; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1978956894",
-            "https://openalex.org/W1561941139",
-            "https://openalex.org/W2073787051"
+            "https://openalex.org/W86205303",
+            "https://openalex.org/W2153505326",
+            "https://openalex.org/W147600422"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-c43f17761b7f211e",
+        "key": "https://openalex.org/T11012|https://openalex.org/T12044",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12044",
+            "name": "Advanced Physical and Chemical Molecular Interactions",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Gas Dynamics and Kinetic Theory and Advanced Physical and Chemical Molecular Interactions associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Gas Dynamics and Kinetic Theory and Advanced Physical and Chemical Molecular Interactions; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 5,
+          "example_work_ids": [
+            "https://openalex.org/W70668290",
+            "https://openalex.org/W1538135945",
+            "https://openalex.org/W2169704717",
+            "https://openalex.org/W1982001674",
+            "https://openalex.org/W1565774502"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7227,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.589,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-251c9420e3513af8",
+        "key": "https://openalex.org/T11012|https://openalex.org/T13951",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13951",
+            "name": "Fluid Mechanics Fundamentals and Applications",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Gas Dynamics and Kinetic Theory and Fluid Mechanics Fundamentals and Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Gas Dynamics and Kinetic Theory and Fluid Mechanics Fundamentals and Applications; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W2131947874",
+            "https://openalex.org/W2169704717",
+            "https://openalex.org/W1982001674",
+            "https://openalex.org/W1565774502"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7107,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-b28fcd907857bd77",
+        "key": "https://openalex.org/T10781|https://openalex.org/T11012",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11012",
+            "name": "Gas Dynamics and Kinetic Theory",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10781",
+            "name": "Low-Pressure Plasma Processing and Diagnostics",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Gas Dynamics and Kinetic Theory and Low-Pressure Plasma Processing and Diagnostics associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Gas Dynamics and Kinetic Theory and Low-Pressure Plasma Processing and Diagnostics; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W2066060292",
+            "https://openalex.org/W70668290",
+            "https://openalex.org/W2026650271"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4403,29 +4757,29 @@
         }
       },
       {
-        "id": "lead-ad0cc96a150931b6",
-        "key": "https://openalex.org/T12854|https://openalex.org/T13201",
+        "id": "lead-beac49a0c2775b66",
+        "key": "https://openalex.org/T10423|https://openalex.org/T14411",
         "topics": [
           {
-            "id": "https://openalex.org/T12854",
-            "name": "Neurology and Historical Studies",
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
             "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13201",
-            "name": "Infectious Encephalopathies and Encephalitis",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T14411",
+            "name": "Undergraduate Neuroscience Education and Research",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Neurology and Historical Studies and Infectious Encephalopathies and Encephalitis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Neurology and Historical Studies and Infectious Encephalopathies and Encephalitis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Neurobiology and Insect Physiology Research and Undergraduate Neuroscience Education and Research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Neurobiology and Insect Physiology Research and Undergraduate Neuroscience Education and Research; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W857238335"
+            "https://openalex.org/W2160938187"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4473,100 +4827,30 @@
         }
       },
       {
-        "id": "lead-bdd496a72ea83db5",
-        "key": "https://openalex.org/T12854|https://openalex.org/T13533",
+        "id": "lead-8f75af2b24f90e70",
+        "key": "https://openalex.org/T10423|https://openalex.org/T10676",
         "topics": [
           {
-            "id": "https://openalex.org/T12854",
-            "name": "Neurology and Historical Studies",
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
             "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13533",
-            "name": "Medical Case Reports and Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10676",
+            "name": "Genetics, Aging, and Longevity in Model Organisms",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Neurology and Historical Studies and Medical Case Reports and Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Neurology and Historical Studies and Medical Case Reports and Studies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W857238335"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-8654099ef2effb25",
-        "key": "https://openalex.org/T10545|https://openalex.org/T10791",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10791",
-            "name": "Advanced Control Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10545",
-            "name": "Optimization and Variational Analysis",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Advanced Control Systems Optimization and Optimization and Variational Analysis associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Advanced Control Systems Optimization and Optimization and Variational Analysis; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Neurobiology and Insect Physiology Research and Genetics, Aging, and Longevity in Model Organisms associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Neurobiology and Insect Physiology Research and Genetics, Aging, and Longevity in Model Organisms; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2098432798",
-            "https://openalex.org/W4302609762"
+            "https://openalex.org/W1944127002",
+            "https://openalex.org/W2159565935"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4614,29 +4898,100 @@
         }
       },
       {
-        "id": "lead-6966d6107f00b797",
-        "key": "https://openalex.org/T10127|https://openalex.org/T12544",
+        "id": "lead-976ad004a47bfbc3",
+        "key": "https://openalex.org/T10423|https://openalex.org/T10702",
         "topics": [
           {
-            "id": "https://openalex.org/T10127",
-            "name": "Banking stability, regulation, efficiency",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T10423",
+            "name": "Neurobiology and Insect Physiology Research",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10702",
+            "name": "Insect and Arachnid Ecology and Behavior",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Neurobiology and Insect Physiology Research and Insect and Arachnid Ecology and Behavior associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Neurobiology and Insect Physiology Research and Insect and Arachnid Ecology and Behavior; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W105893388",
+            "https://openalex.org/W2118917307"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-17925c66908ccca7",
+        "key": "https://openalex.org/T10206|https://openalex.org/T10712",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10712",
+            "name": "Library Science and Information Literacy",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T12544",
-            "name": "Working Capital and Financial Performance",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T10206",
+            "name": "Meta-analysis and systematic reviews",
+            "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Banking stability, regulation, efficiency and Working Capital and Financial Performance associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Banking stability, regulation, efficiency and Working Capital and Financial Performance; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Library Science and Information Literacy and Meta-analysis and systematic reviews associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Library Science and Information Literacy and Meta-analysis and systematic reviews; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2143841915"
+            "https://openalex.org/W2033494546"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4647,212 +5002,6 @@
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-b8a9c4ef00922a29",
-        "key": "https://openalex.org/T10142|https://openalex.org/T10791",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10791",
-            "name": "Advanced Control Systems Optimization",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10142",
-            "name": "Formal Methods in Verification",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Advanced Control Systems Optimization and Formal Methods in Verification associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Advanced Control Systems Optimization and Formal Methods in Verification; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2560504659"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-4f2c12d4457f95e2",
-        "key": "https://openalex.org/T10746|https://openalex.org/T11570",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10746",
-            "name": "Platelet Disorders and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11570",
-            "name": "Periodontal Regeneration and Treatments",
-            "field": "Dentistry",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Platelet Disorders and Treatments and Periodontal Regeneration and Treatments associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Platelet Disorders and Treatments and Periodontal Regeneration and Treatments; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2094891357"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "quant-96f51a764b8910f5",
-        "key": "quant:gdp_per_capita|health_spending",
-        "topics": [
-          {
-            "name": "GDP per capita (constant 2015 US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          },
-          {
-            "name": "Current health expenditure per capita (US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
-          }
-        ],
-        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
-        "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
-        "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4891,8 +5040,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 91,
-      "distinct_hypothesis_keys_seen": 980,
+      "cycles_completed": 92,
+      "distinct_hypothesis_keys_seen": 992,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8281,39 +8430,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Current health expenditure per capita (US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
-      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8340,6 +8466,82 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "pubmed",
+        "name": "PubMed / NCBI E-utilities",
+        "domains": [
+          "biology",
+          "medicine",
+          "public_health",
+          "neuroscience",
+          "psychology"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "clinical",
+          "disease",
+          "health",
+          "medical",
+          "brain",
+          "mental health"
+        ],
+        "access": "public_api",
+        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
       },
       {
         "id": "zenodo",
@@ -8382,17 +8584,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "gdp_per_capita",
-        "literacy"
+        "health_spending",
+        "unemployment"
       ],
-      "priority_score": 0.7176,
+      "priority_score": 0.7126,
       "selected_labels": [
-        "GDP per capita (constant 2015 US$)",
-        "Adult literacy rate (%)"
+        "Current health expenditure per capita (US$)",
+        "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.14352,
+      "selection_score": 0.14252,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Current health expenditure per capita (US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8401,8 +8603,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 115,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 116,
+    "next_question": "Does the association between Current health expenditure per capita (US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
