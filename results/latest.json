@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261226T000517Z",
-  "started_at": "2026-12-26T00:05:03.381721+00:00",
-  "completed_at": "2026-12-26T00:05:17.626639+00:00",
+  "run_id": "20261226T055851Z",
+  "started_at": "2026-12-26T05:58:33.847013+00:00",
+  "completed_at": "2026-12-26T05:58:51.196785+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T00:05:03.381721+00:00",
+      "retrieved_at": "2026-12-26T05:58:33.847013+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290029382,
-      "2022": 253906243,
-      "2021": 241950460,
-      "2020": 214937624,
-      "2019": 187085491,
-      "2018": 161085093,
-      "2017": 154189519,
-      "2016": 141225900,
-      "2015": 114213090,
-      "2014": 106929169,
-      "2013": 91837599,
-      "2012": 83589611,
-      "2011": 71364700,
-      "2010": 65503803,
-      "2009": 56733352,
-      "2008": 49353505,
-      "2007": 45526913,
-      "2006": 40600693,
-      "2005": 38091106,
-      "2004": 34089679,
-      "2003": 30680969,
-      "2002": 28831940,
-      "2001": 26216431,
-      "2000": 25617580
+      "2023": 290029570,
+      "2022": 253906258,
+      "2021": 241950591,
+      "2020": 214937673,
+      "2019": 187085533,
+      "2018": 161085172,
+      "2017": 154189637,
+      "2016": 141226102,
+      "2015": 114213715,
+      "2014": 106929343,
+      "2013": 91837698,
+      "2012": 83589730,
+      "2011": 71364832,
+      "2010": 65503896,
+      "2009": 56733447,
+      "2008": 49353536,
+      "2007": 45526963,
+      "2006": 40600874,
+      "2005": 38091278,
+      "2004": 34089730,
+      "2003": 30681033,
+      "2002": 28832029,
+      "2001": 26216518,
+      "2000": 25617597
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,115 +3948,115 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 64,
+    "new_topics_in_sample": 59,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T11629",
-        "name": "Birth, Development, and Health",
-        "description": "This cluster of papers explores the developmental origins of adult health and disease, focusing on the impact of in utero and early-life conditions on long-term health outcomes. The research covers topics such as fetal programming, metabolic syndrome, epigenetic mechanisms, catch-up growth, hypertension risk associated with low birth weight, and the role of glucocorticoid programming in chronic disease development.",
-        "works_count": 51589,
-        "field": "Medicine",
-        "subfield": "Pediatrics, Perinatology and Child Health",
+        "id": "https://openalex.org/T11396",
+        "name": "Artificial Intelligence in Healthcare",
+        "description": "This cluster of papers focuses on the application of machine learning, big data analytics, and data mining techniques in healthcare and medicine. It covers topics such as medical diagnosis, classification models, heart disease prediction, and the use of support vector machines and logistic regression. The cluster emphasizes the potential of machine learning in improving healthcare outcomes through advanced data analysis.",
+        "works_count": 108971,
+        "field": "Health Professions",
+        "subfield": "Health Information Management",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12061",
-        "name": "Axon Guidance and Neuronal Signaling",
-        "description": "This cluster of papers explores the molecular mechanisms and signaling pathways involved in axon guidance, neuronal polarity, and vascular patterning. It covers a wide range of topics including the roles of Eph receptors, Semaphorins, Netrins, and their interactions in regulating growth cone dynamics and neural development. The papers also delve into the involvement of receptor tyrosine kinases in these processes.",
-        "works_count": 23115,
-        "field": "Neuroscience",
-        "subfield": "Cellular and Molecular Neuroscience",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13859",
-        "name": "Organic Chemistry Synthesis Methods",
-        "description": "This cluster of papers focuses on recent developments in organic synthesis, particularly in the areas of cyclization reactions, enol ethers, furanones, butenolides, and total synthesis. The research also covers the synthesis of antibacterial agents, domino reactions, Lewis acid catalyzed reactions, regioselective synthesis, and the synthesis of various heterocyclic compounds.",
-        "works_count": 105382,
-        "field": "Chemistry",
-        "subfield": "Organic Chemistry",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13133",
-        "name": "Architecture and Art History Studies",
-        "description": "This cluster of papers explores the intersection of architectural geometry, artistic representation, and mathematical theory, focusing on topics such as perspective, Renaissance art, historical cartography, anamorphic images, gothic architecture, and proportional analysis. It delves into the application of geometric principles in architectural design and the representation of cultural heritage through visual practices.",
-        "works_count": 125859,
-        "field": "Arts and Humanities",
-        "subfield": "Visual Arts and Performing Arts",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11713",
-        "name": "Genital Health and Disease",
-        "description": "This cluster of papers focuses on the role of male circumcision in reducing the risk of HIV infection, preventing penile cancer, and addressing related conditions such as human papillomavirus infection and lichen sclerosus. It also explores the impact of circumcision on sexually transmitted infections and the surgical management of penile health.",
-        "works_count": 42430,
-        "field": "Medicine",
-        "subfield": "Surgery",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13218",
-        "name": "Sesame and Sesamin Research",
-        "description": "This cluster of papers represents a comprehensive exploration of the properties and potential health benefits of sesame seeds and oil. The research covers topics such as antioxidant activity, nutraceutical functions, genome sequencing, effects on blood pressure and lipid profiles, cancer prevention, and dietary supplementation. It also delves into the chemical composition, genetic analysis, and therapeutic applications of sesame.",
-        "works_count": 12432,
+        "id": "https://openalex.org/T13008",
+        "name": "Agricultural Practices and Plant Genetics",
+        "description": "This cluster of papers focuses on the genetic diversity, breeding, and nutritional properties of okra (Abelmoschus esculentus). It covers topics such as genetic variability, antioxidant properties, phenotypic diversity, path analysis, combining ability, and heterosis in okra. The papers also discuss the nutritional quality and potential health benefits of okra.",
+        "works_count": 16838,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10648",
-        "name": "Virtual Reality Applications and Impacts",
-        "description": "This cluster of papers explores the concept of virtual presence and embodiment in virtual reality (VR) research. It delves into topics such as presence, embodiment, virtual reality technology, immersion, body ownership, peripersonal space, self-representation, cybersickness, social interaction, and learning outcomes in VR environments.",
-        "works_count": 91963,
-        "field": "Computer Science",
-        "subfield": "Human-Computer Interaction",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12542",
-        "name": "Second Language Learning and Teaching",
-        "description": "This cluster of papers focuses on the implementation, impact, challenges, and benefits of English-medium instruction (EMI) and Content and Language Integrated Learning (CLIL) in higher education. It explores topics such as language policy, teacher training, academic language development, student perceptions, and the effects of EMI on content learning. The cluster also delves into the complexities of multilingualism and the globalization of higher education.",
-        "works_count": 106724,
-        "field": "Social Sciences",
-        "subfield": "Linguistics and Language",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12096",
-        "name": "Ectopic Pregnancy Diagnosis and Management",
-        "description": "This cluster of papers focuses on the diagnosis and management of ectopic pregnancies, including those implanted in the cesarean scar, tubal ectopic pregnancies, and other unusual locations. It covers topics such as ultrasound diagnosis, medical treatment with methotrexate, risk factors, reproductive outcomes, and the implications of early pregnancy events.",
-        "works_count": 36393,
-        "field": "Medicine",
-        "subfield": "Obstetrics and Gynecology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12944",
-        "name": "Animal Nutrition and Health",
-        "description": "This cluster of papers covers a wide range of topics related to agricultural biotechnology, nutrition, and environmental sustainability. It includes studies on heavy metal pollution in soils, safety of food crops, nutritional programming, livestock health, fermented milk products, animal husbandry, meat quality, genetic markers in breeding, and sustainable agriculture practices.",
-        "works_count": 11026,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Animal Science and Zoology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10723",
-        "name": "Advanced Welding Techniques Analysis",
-        "description": "This cluster of papers focuses on the advances in friction stir welding and processing, with an emphasis on microstructure, tool design, joining techniques for different materials, heat generation, mechanical properties, intermetallic compounds, and numerical modeling.",
-        "works_count": 76446,
+        "id": "https://openalex.org/T11372",
+        "name": "Hydraulic and Pneumatic Systems",
+        "description": "This cluster of papers focuses on the control and optimization of hydraulic systems, including adaptive and robust control strategies for hydraulic actuators, real-time simulation, modeling of system dynamics, and feedback control in electro-hydraulic systems.",
+        "works_count": 103833,
         "field": "Engineering",
         "subfield": "Mechanical Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13162",
-        "name": "African Studies and Ethnography",
-        "description": "This cluster of papers explores governance, social movements, healthcare, and political dynamics in various African countries. It covers topics such as urban protest, media pluralism, ethnic relations, decentralization, and youth employment. The papers provide insights into the complexities of governance and social dynamics in Africa.",
-        "works_count": 95201,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
+        "id": "https://openalex.org/T14002",
+        "name": "Art, Technology, and Culture",
+        "description": "This cluster of papers explores the intersection of art and technology in modern society, covering topics such as interdisciplinary collaboration, digital media, innovation, education, mathematics, science, interactive art, and cultural heritage. It delves into the impact of technology on artistic expression, the role of art in technological advancements, and the evolving relationship between traditional art forms and modern technology.",
+        "works_count": 100813,
+        "field": "Arts and Humanities",
+        "subfield": "Visual Arts and Performing Arts",
         "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10634",
+        "name": "Food Allergy and Anaphylaxis Research",
+        "description": "This cluster of papers focuses on the diagnosis and management of food allergy, with an emphasis on anaphylaxis, allergen immunotherapy, peanut allergy, epidemiology, and prevalence in children. It covers topics such as IgE-mediated reactions, clinical features, oral immunotherapy, and the impact of food allergy on quality of life.",
+        "works_count": 91979,
+        "field": "Medicine",
+        "subfield": "Immunology and Allergy",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13238",
+        "name": "Hawthorn (Crataegus) Biology and Pharmacology",
+        "description": "This cluster of papers focuses on the effects of hawthorn, particularly its antioxidant properties and its potential roles in cardiovascular disease and heart failure. The papers also cover phylogenetic analysis, pharmacological studies, and the use of hawthorn in herbal medicine.",
+        "works_count": 9163,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11242",
+        "name": "Nuclear Materials and Properties",
+        "description": "This cluster of papers focuses on the development and properties of advanced materials for nuclear fuel, including accident tolerant fuels, fuel cladding, thermophysical properties, oxidation resistance, behavior under high temperature and irradiation, hydrogen embrittlement, and fission product release.",
+        "works_count": 77841,
+        "field": "Materials Science",
+        "subfield": "Materials Chemistry",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10708",
+        "name": "Mindfulness and Compassion Interventions",
+        "description": "This cluster of papers explores the role of mindfulness, self-compassion, and acceptance and commitment therapy in promoting psychological well-being. It delves into the mechanisms of mindfulness, its effects on emotion regulation, stress reduction, and cognitive flexibility, as well as its applications in various interventions such as meditation and cognitive therapy.",
+        "works_count": 100391,
+        "field": "Psychology",
+        "subfield": "Clinical Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11194",
+        "name": "Ocular Diseases and Behçet’s Syndrome",
+        "description": "This cluster of papers focuses on the epidemiology, diagnosis, and management of ocular inflammatory diseases, particularly uveitis and Behçet's disease. It covers topics such as the use of immunosuppressive drugs, anti-TNF therapy, and interferon alpha2a therapy in the treatment of these conditions. Additionally, it discusses the epidemiological patterns and prevalence of ocular inflammatory diseases, including their association with juvenile idiopathic arthritis.",
+        "works_count": 74552,
+        "field": "Medicine",
+        "subfield": "Ophthalmology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11196",
+        "name": "Non-Invasive Vital Sign Monitoring",
+        "description": "This cluster of papers focuses on advancements in non-contact physiological monitoring technology, including photoplethysmography, remote monitoring, wearable sensors, pulse oximetry, respiratory rate measurement, Doppler radar, heart rate variability, continuous blood pressure estimation, motion artifact reduction, and smart healthcare applications.",
+        "works_count": 76192,
+        "field": "Engineering",
+        "subfield": "Biomedical Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T14485",
+        "name": "Language Acquisition and Education",
+        "description": "This cluster of papers covers a wide range of topics related to education, learning strategies, language acquisition, and the use of technology in teaching. It includes research on improving students' skills, literacy development, and the impact of various teaching methods on learning outcomes.",
+        "works_count": 100261,
+        "field": "Social Sciences",
+        "subfield": "Education",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10312",
+        "name": "Health, Nursing, Elderly Care",
+        "description": "This cluster of papers explores the evolution, challenges, and innovations in the healthcare system in Brazil. It covers topics such as the Brazilian health system, primary care, chronic diseases, quality of life, community-based care, aging population, health policy, social determinants of health, and healthcare access.",
+        "works_count": 37767,
+        "field": "Health Professions",
+        "subfield": "General Health Professions",
+        "domain": "Health Sciences"
       }
     ],
     "scientific_domains_represented": [
@@ -4069,174 +4069,299 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12061",
-            "name": "Axon Guidance and Neuronal Signaling",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10268",
-            "name": "Developmental Biology and Gene Regulation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11636",
+            "name": "Artificial Intelligence in Healthcare and Education",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W2006229889",
-          "https://openalex.org/W2035595755",
-          "https://openalex.org/W1979890518",
-          "https://openalex.org/W2033712349",
-          "https://openalex.org/W2046968637"
+          "https://openalex.org/W2120751691",
+          "https://openalex.org/W2177870565",
+          "https://openalex.org/W2083780116",
+          "https://openalex.org/W2082302018"
         ],
-        "research_question": "How are Axon Guidance and Neuronal Signaling and Developmental Biology and Gene Regulation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Axon Guidance and Neuronal Signaling and Developmental Biology and Gene Regulation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Artificial Intelligence in Healthcare and Artificial Intelligence in Healthcare and Education connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Artificial Intelligence in Healthcare and Artificial Intelligence in Healthcare and Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
+            "id": "https://openalex.org/T14002",
+            "name": "Art, Technology, and Culture",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
+            "id": "https://openalex.org/T14254",
+            "name": "Digital Media and Visual Art",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2026354691",
-          "https://openalex.org/W1538436959",
-          "https://openalex.org/W1531418779"
+          "https://openalex.org/W1562317776",
+          "https://openalex.org/W4380769213",
+          "https://openalex.org/W4253189101"
         ],
-        "research_question": "How are Architecture and Art History Studies and Architecture, Modernity, and Design connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture and Art History Studies and Architecture, Modernity, and Design will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Art, Technology, and Culture and Digital Media and Visual Art connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art, Technology, and Culture and Digital Media and Visual Art will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13702",
+            "name": "Machine Learning in Healthcare",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2177870565",
+          "https://openalex.org/W2083780116",
+          "https://openalex.org/W2995098893"
+        ],
+        "research_question": "How are Artificial Intelligence in Healthcare and Machine Learning in Healthcare connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Artificial Intelligence in Healthcare and Machine Learning in Healthcare will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T14002",
+            "name": "Art, Technology, and Culture",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10948",
-            "name": "Advanced Combinatorial Mathematics",
+            "id": "https://openalex.org/T10738",
+            "name": "Posthumanist Ethics and Activism",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2094668430",
+          "https://openalex.org/W2065450758"
+        ],
+        "research_question": "How are Art, Technology, and Culture and Posthumanist Ethics and Activism connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art, Technology, and Culture and Posthumanist Ethics and Activism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14280",
+            "name": "Big Data Technologies and Applications",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2120751691",
+          "https://openalex.org/W2082302018"
+        ],
+        "research_question": "How are Artificial Intelligence in Healthcare and Big Data Technologies and Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Artificial Intelligence in Healthcare and Big Data Technologies and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14374",
+            "name": "Statistical Methods in Epidemiology",
             "field": "Mathematics",
             "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1958243038"
+          "https://openalex.org/W1981976602",
+          "https://openalex.org/W2121394390"
         ],
-        "research_question": "How are Architecture and Art History Studies and Advanced Combinatorial Mathematics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture and Art History Studies and Advanced Combinatorial Mathematics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Artificial Intelligence in Healthcare and Statistical Methods in Epidemiology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Artificial Intelligence in Healthcare and Statistical Methods in Epidemiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13518",
-            "name": "Architecture and Computational Design",
-            "field": "Engineering",
+            "id": "https://openalex.org/T13373",
+            "name": "Data Mining and Machine Learning Applications",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W560630400"
+          "https://openalex.org/W2949767632",
+          "https://openalex.org/W2995098893"
         ],
-        "research_question": "How are Architecture and Art History Studies and Architecture and Computational Design connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Architecture and Art History Studies and Architecture and Computational Design will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Artificial Intelligence in Healthcare and Data Mining and Machine Learning Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Artificial Intelligence in Healthcare and Data Mining and Machine Learning Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12061",
-            "name": "Axon Guidance and Neuronal Signaling",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T13008",
+            "name": "Agricultural Practices and Plant Genetics",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10422",
-            "name": "Angiogenesis and VEGF in Cancer",
+            "id": "https://openalex.org/T11468",
+            "name": "Genetic Mapping and Diversity in Plants and Animals",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2035595755"
+          "https://openalex.org/W4244576109"
         ],
-        "research_question": "How are Axon Guidance and Neuronal Signaling and Angiogenesis and VEGF in Cancer connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Axon Guidance and Neuronal Signaling and Angiogenesis and VEGF in Cancer will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Agricultural Practices and Plant Genetics and Genetic Mapping and Diversity in Plants and Animals connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Agricultural Practices and Plant Genetics and Genetic Mapping and Diversity in Plants and Animals will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11629",
-            "name": "Birth, Development, and Health",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T13008",
+            "name": "Agricultural Practices and Plant Genetics",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10596",
-            "name": "Child Nutrition and Water Access",
+            "id": "https://openalex.org/T10594",
+            "name": "Genetic and phenotypic traits in livestock",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W4244576109"
+        ],
+        "research_question": "How are Agricultural Practices and Plant Genetics and Genetic and phenotypic traits in livestock connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Agricultural Practices and Plant Genetics and Genetic and phenotypic traits in livestock will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13008",
+            "name": "Agricultural Practices and Plant Genetics",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13479",
+            "name": "Food Science and Nutritional Studies",
             "field": "Nursing",
             "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2075623847"
+          "https://openalex.org/W3126106648"
         ],
-        "research_question": "How are Birth, Development, and Health and Child Nutrition and Water Access connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Birth, Development, and Health and Child Nutrition and Water Access will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Agricultural Practices and Plant Genetics and Food Science and Nutritional Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Agricultural Practices and Plant Genetics and Food Science and Nutritional Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11629",
-            "name": "Birth, Development, and Health",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T14002",
+            "name": "Art, Technology, and Culture",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T14393",
-            "name": "Health, Environment, Cognitive Aging",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T13696",
+            "name": "Technology's Impact on Media",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2114949397"
+          "https://openalex.org/W4380769213"
         ],
-        "research_question": "How are Birth, Development, and Health and Health, Environment, Cognitive Aging connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Birth, Development, and Health and Health, Environment, Cognitive Aging will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Art, Technology, and Culture and Technology's Impact on Media connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art, Technology, and Culture and Technology's Impact on Media will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T14002",
+            "name": "Art, Technology, and Culture",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12325",
+            "name": "Urban Design and Spatial Analysis",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2026000422"
+        ],
+        "research_question": "How are Art, Technology, and Culture and Urban Design and Spatial Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art, Technology, and Culture and Urban Design and Spatial Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4258,49 +4383,47 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 17,
-    "new_candidate_leads": 6,
+    "candidate_leads_generated": 22,
+    "new_candidate_leads": 11,
     "selected_next_investigation": {
-      "id": "lead-cef5cb591dca7091",
-      "key": "https://openalex.org/T10268|https://openalex.org/T12061",
+      "id": "lead-0f813cd9f5e6575b",
+      "key": "https://openalex.org/T11396|https://openalex.org/T13702",
       "topics": [
         {
-          "id": "https://openalex.org/T12061",
-          "name": "Axon Guidance and Neuronal Signaling",
-          "field": "Neuroscience",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T11396",
+          "name": "Artificial Intelligence in Healthcare",
+          "field": "Health Professions",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T10268",
-          "name": "Developmental Biology and Gene Regulation",
-          "field": "Biochemistry, Genetics and Molecular Biology",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T13702",
+          "name": "Machine Learning in Healthcare",
+          "field": "Computer Science",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Axon Guidance and Neuronal Signaling and Developmental Biology and Gene Regulation associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Axon Guidance and Neuronal Signaling and Developmental Biology and Gene Regulation; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Artificial Intelligence in Healthcare and Machine Learning in Healthcare associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Artificial Intelligence in Healthcare and Machine Learning in Healthcare; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2006229889",
-          "https://openalex.org/W2035595755",
-          "https://openalex.org/W1979890518",
-          "https://openalex.org/W2033712349",
-          "https://openalex.org/W2046968637"
+          "https://openalex.org/W2177870565",
+          "https://openalex.org/W2083780116",
+          "https://openalex.org/W2995098893"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
-      "cross_domain": false,
+      "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7227,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.455,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
-        "cross_domain_breadth": 0.55
+        "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
         "alternative_explanations": [
@@ -4336,464 +4459,40 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-cef5cb591dca7091",
-        "key": "https://openalex.org/T10268|https://openalex.org/T12061",
+        "id": "lead-0f813cd9f5e6575b",
+        "key": "https://openalex.org/T11396|https://openalex.org/T13702",
         "topics": [
           {
-            "id": "https://openalex.org/T12061",
-            "name": "Axon Guidance and Neuronal Signaling",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10268",
-            "name": "Developmental Biology and Gene Regulation",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Axon Guidance and Neuronal Signaling and Developmental Biology and Gene Regulation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Axon Guidance and Neuronal Signaling and Developmental Biology and Gene Regulation; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 5,
-          "example_work_ids": [
-            "https://openalex.org/W2006229889",
-            "https://openalex.org/W2035595755",
-            "https://openalex.org/W1979890518",
-            "https://openalex.org/W2033712349",
-            "https://openalex.org/W2046968637"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7227,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.589,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-67679f5c2ec00492",
-        "key": "https://openalex.org/T10948|https://openalex.org/T13133",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10948",
-            "name": "Advanced Combinatorial Mathematics",
-            "field": "Mathematics",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Architecture and Art History Studies and Advanced Combinatorial Mathematics associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture and Art History Studies and Advanced Combinatorial Mathematics; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1958243038"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-f4d46fa88fee80d2",
-        "key": "https://openalex.org/T11629|https://openalex.org/T14393",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11629",
-            "name": "Birth, Development, and Health",
-            "field": "Medicine",
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T14393",
-            "name": "Health, Environment, Cognitive Aging",
-            "field": "Environmental Science",
+            "id": "https://openalex.org/T13702",
+            "name": "Machine Learning in Healthcare",
+            "field": "Computer Science",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Birth, Development, and Health and Health, Environment, Cognitive Aging associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Birth, Development, and Health and Health, Environment, Cognitive Aging; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2114949397"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-5afba26f27aaabfb",
-        "key": "https://openalex.org/T13133|https://openalex.org/T13518",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13518",
-            "name": "Architecture and Computational Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Architecture and Art History Studies and Architecture and Computational Design associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture and Art History Studies and Architecture and Computational Design; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W560630400"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-4764a35f565b9e6b",
-        "key": "https://openalex.org/T10422|https://openalex.org/T12061",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12061",
-            "name": "Axon Guidance and Neuronal Signaling",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10422",
-            "name": "Angiogenesis and VEGF in Cancer",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Axon Guidance and Neuronal Signaling and Angiogenesis and VEGF in Cancer associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Axon Guidance and Neuronal Signaling and Angiogenesis and VEGF in Cancer; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2035595755"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-9f68eec4b8c016e3",
-        "key": "https://openalex.org/T10596|https://openalex.org/T11629",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11629",
-            "name": "Birth, Development, and Health",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10596",
-            "name": "Child Nutrition and Water Access",
-            "field": "Nursing",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Birth, Development, and Health and Child Nutrition and Water Access associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Birth, Development, and Health and Child Nutrition and Water Access; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2075623847"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-3e133f6383ab2872",
-        "key": "https://openalex.org/T12188|https://openalex.org/T13133",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13133",
-            "name": "Architecture and Art History Studies",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12188",
-            "name": "Architecture, Modernity, and Design",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Architecture and Art History Studies and Architecture, Modernity, and Design associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Architecture and Art History Studies and Architecture, Modernity, and Design; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Artificial Intelligence in Healthcare and Machine Learning in Healthcare associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Artificial Intelligence in Healthcare and Machine Learning in Healthcare; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2026354691",
-            "https://openalex.org/W1538436959",
-            "https://openalex.org/W1531418779"
+            "https://openalex.org/W2177870565",
+            "https://openalex.org/W2083780116",
+            "https://openalex.org/W2995098893"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.4861,
+        "priority_score": 0.7411,
         "priority_components": {
-          "novelty_to_agent_memory": 0.15,
+          "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
@@ -4832,35 +4531,465 @@
         }
       },
       {
-        "id": "quant-96f51a764b8910f5",
-        "key": "quant:gdp_per_capita|health_spending",
+        "id": "lead-cfbf002032e3a2ee",
+        "key": "https://openalex.org/T14002|https://openalex.org/T14254",
         "topics": [
           {
-            "name": "GDP per capita (constant 2015 US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
+            "id": "https://openalex.org/T14002",
+            "name": "Art, Technology, and Culture",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
           },
           {
-            "name": "Current health expenditure per capita (US$)",
-            "field": "Existing quantitative analysis",
-            "domain": "Cross-country indicators"
+            "id": "https://openalex.org/T14254",
+            "name": "Digital Media and Visual Art",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
-        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
-        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
+        "research_question": "Under what measurable conditions, if any, are Art, Technology, and Culture and Digital Media and Visual Art associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Art, Technology, and Culture and Digital Media and Visual Art; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 0,
-          "example_work_ids": [],
-          "interpretation": "Quantitative lead from the existing exploratory pipeline."
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W1562317776",
+            "https://openalex.org/W4380769213",
+            "https://openalex.org/W4253189101"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-77dccab54ec62eb7",
+        "key": "https://openalex.org/T11396|https://openalex.org/T13373",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13373",
+            "name": "Data Mining and Machine Learning Applications",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Artificial Intelligence in Healthcare and Data Mining and Machine Learning Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Artificial Intelligence in Healthcare and Data Mining and Machine Learning Applications; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2949767632",
+            "https://openalex.org/W2995098893"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-548f47e69760949e",
+        "key": "https://openalex.org/T11396|https://openalex.org/T14280",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14280",
+            "name": "Big Data Technologies and Applications",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Artificial Intelligence in Healthcare and Big Data Technologies and Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Artificial Intelligence in Healthcare and Big Data Technologies and Applications; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2120751691",
+            "https://openalex.org/W2082302018"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-30f6bdb1e2097563",
+        "key": "https://openalex.org/T11396|https://openalex.org/T14374",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11396",
+            "name": "Artificial Intelligence in Healthcare",
+            "field": "Health Professions",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14374",
+            "name": "Statistical Methods in Epidemiology",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Artificial Intelligence in Healthcare and Statistical Methods in Epidemiology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Artificial Intelligence in Healthcare and Statistical Methods in Epidemiology; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W1981976602",
+            "https://openalex.org/W2121394390"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-709d9d0250818913",
+        "key": "https://openalex.org/T13008|https://openalex.org/T13479",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13008",
+            "name": "Agricultural Practices and Plant Genetics",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13479",
+            "name": "Food Science and Nutritional Studies",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Agricultural Practices and Plant Genetics and Food Science and Nutritional Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Practices and Plant Genetics and Food Science and Nutritional Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W3126106648"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-5222ff1519ea7b96",
+        "key": "https://openalex.org/T10738|https://openalex.org/T14002",
+        "topics": [
+          {
+            "id": "https://openalex.org/T14002",
+            "name": "Art, Technology, and Culture",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10738",
+            "name": "Posthumanist Ethics and Activism",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Art, Technology, and Culture and Posthumanist Ethics and Activism associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Art, Technology, and Culture and Posthumanist Ethics and Activism; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2094668430",
+            "https://openalex.org/W2065450758"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
-        "status": "quantitative_research_lead_not_causal",
-        "priority_score": 0.35,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
         "priority_components": {
-          "novelty_to_agent_memory": 0.15,
-          "literature_signal": 0.0,
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-2c823721e34184fd",
+        "key": "https://openalex.org/T10594|https://openalex.org/T13008",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13008",
+            "name": "Agricultural Practices and Plant Genetics",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10594",
+            "name": "Genetic and phenotypic traits in livestock",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Agricultural Practices and Plant Genetics and Genetic and phenotypic traits in livestock associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Agricultural Practices and Plant Genetics and Genetic and phenotypic traits in livestock; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W4244576109"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6505,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4899,8 +5028,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 89,
-      "distinct_hypothesis_keys_seen": 962,
+      "cycles_completed": 90,
+      "distinct_hypothesis_keys_seen": 973,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8289,14 +8418,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Adult literacy rate (%) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8350,6 +8479,59 @@
         "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "pubmed",
+        "name": "PubMed / NCBI E-utilities",
+        "domains": [
+          "biology",
+          "medicine",
+          "public_health",
+          "neuroscience",
+          "psychology"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "clinical",
+          "disease",
+          "health",
+          "medical",
+          "brain",
+          "mental health"
+        ],
+        "access": "public_api",
+        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
+      },
+      {
         "id": "zenodo",
         "name": "Zenodo Open Research Data",
         "domains": [
@@ -8390,17 +8572,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "literacy",
-        "unemployment"
+        "health_spending",
+        "literacy"
       ],
-      "priority_score": 0.7364,
+      "priority_score": 0.736,
       "selected_labels": [
-        "Adult literacy rate (%)",
-        "Unemployment (% of labor force)"
+        "Current health expenditure per capita (US$)",
+        "Adult literacy rate (%)"
       ],
-      "selection_score": 0.14728,
+      "selection_score": 0.1472,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Adult literacy rate (%) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8409,8 +8591,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 113,
-    "next_question": "Does the association between Adult literacy rate (%) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 114,
+    "next_question": "Does the association between Current health expenditure per capita (US$) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
