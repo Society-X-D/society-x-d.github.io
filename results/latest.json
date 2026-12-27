@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261227T161554Z",
-  "started_at": "2026-12-27T16:15:36.429935+00:00",
-  "completed_at": "2026-12-27T16:15:54.985960+00:00",
+  "run_id": "20261227T204655Z",
+  "started_at": "2026-12-27T20:46:30.889752+00:00",
+  "completed_at": "2026-12-27T20:46:55.116269+00:00",
   "runtime": {
     "python": "3.12.16",
-    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
+    "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43"
   },
   "research_scope": {
     "start_year": 2000,
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T16:15:36.429935+00:00",
+      "retrieved_at": "2026-12-27T20:46:30.889752+00:00",
       "provider": "World Bank"
     }
   },
@@ -84,7 +84,7 @@
       "2022": 253906432,
       "2021": 241950671,
       "2020": 214947232,
-      "2019": 187101319,
+      "2019": 187108923,
       "2018": 161085313,
       "2017": 154190115,
       "2016": 141226135,
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 56,
+    "new_topics_in_sample": 59,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10277",
-        "name": "Vitamin D Research Studies",
-        "description": "This cluster of papers focuses on the evaluation, treatment, and prevention of vitamin D deficiency, as well as its impact on various health outcomes such as bone health, cancer, cardiovascular disease, and the immune system. The papers also cover topics like supplementation, epidemiology, genetic determinants, and the role of vitamin D in specific conditions like diabetes and multiple sclerosis.",
-        "works_count": 100560,
+        "id": "https://openalex.org/T11116",
+        "name": "Trauma, Hemostasis, Coagulopathy, Resuscitation",
+        "description": "This cluster of papers focuses on the management of fluid resuscitation, coagulopathy, and hemorrhage in trauma and critical care settings. It covers topics such as the use of albumin and crystalloids, thromboelastography, glycocalyx damage, and the impact of different resuscitation strategies on patient outcomes, particularly in cases of massive transfusion and sepsis.",
+        "works_count": 41855,
         "field": "Medicine",
-        "subfield": "Endocrinology, Diabetes and Metabolism",
+        "subfield": "Critical Care and Intensive Care Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12533",
-        "name": "Aldose Reductase and Taurine",
-        "description": "This cluster of papers explores the cellular response to osmotic stress, with a focus on the role of aldose reductase, taurine, and the aldo-keto reductase superfamily in conditions such as diabetes, inflammation, and oxidative stress. It also delves into the implications for mitochondrial function, neuroprotection, and cardiovascular health.",
-        "works_count": 16100,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Cell Biology",
+        "id": "https://openalex.org/T10174",
+        "name": "Animal Behavior and Reproduction",
+        "description": "This cluster of papers explores the evolutionary ecology of animal behavior and traits, focusing on topics such as phenotypic plasticity, natural selection, evolutionary dynamics, mate choice, reproductive strategies, genetic variation, adaptive evolution, life history trade-offs, and ecological interactions.",
+        "works_count": 150383,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Ecology, Evolution, Behavior and Systematics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10016",
-        "name": "Adsorption and biosorption for pollutant removal",
-        "description": "This cluster of papers focuses on the adsorption of contaminants in water and wastewater, with a specific emphasis on surface area evaluation, pore size distribution, biochar as a sorbent, removal of heavy metals and dyes, use of nanomaterials, and biosorption techniques. The papers cover various aspects of adsorption kinetics, isotherm models, low-cost adsorbents, and the application of different materials for efficient water treatment.",
-        "works_count": 234179,
-        "field": "Environmental Science",
-        "subfield": "Water Science and Technology",
+        "id": "https://openalex.org/T10274",
+        "name": "Heterocyclic Compound Synthesis and Bioactivity",
+        "description": "This cluster of papers focuses on the synthesis, biological activities, and therapeutic potential of heterocyclic compounds, particularly in the context of drug discovery. The research covers a wide range of applications, including the development of anticancer agents, tubulin inhibitors, vascular targeting agents, and anti-inflammatory/antioxidant compounds.",
+        "works_count": 121402,
+        "field": "Chemistry",
+        "subfield": "Organic Chemistry",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11657",
-        "name": "Digital and Traditional Archives Management",
-        "description": "This cluster of papers explores the interdisciplinary field of archival science, focusing on digital preservation, records management, information culture, and the role of archives in shaping memory and identity. It delves into topics such as community archives, postcolonial archives, and the challenges of preserving electronic records. The papers also discuss the impact of archival activism and the evolving role of archives in contemporary society.",
-        "works_count": 294879,
-        "field": "Arts and Humanities",
-        "subfield": "Conservation",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12741",
-        "name": "Maternal and Neonatal Healthcare",
-        "description": "This cluster of papers focuses on maternal and child health in Brazil, with an emphasis on prenatal care, neonatal mortality, birth cohort studies, health inequalities, and the impact of social determinants on maternal and child health outcomes. The papers also evaluate the quality of health information systems and address public health interventions to improve maternal and child health in Brazil.",
-        "works_count": 85864,
-        "field": "Medicine",
-        "subfield": "Pediatrics, Perinatology and Child Health",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12672",
-        "name": "Phagocytosis and Immune Regulation",
-        "description": "This cluster of papers focuses on the mechanisms and regulation of apoptotic cell clearance, including the role of CD47, phagocytosis, TAM receptors, efferocytosis, and the implications for cancer immunotherapy. It explores the involvement of various molecules and pathways in the recognition and removal of apoptotic cells by phagocytes, shedding light on potential therapeutic targets for immune-related diseases.",
-        "works_count": 15098,
-        "field": "Immunology and Microbiology",
-        "subfield": "Immunology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10669",
-        "name": "Freshwater macroinvertebrate diversity and ecology",
-        "description": "This cluster of papers focuses on the influence of land use on stream ecosystems, covering topics such as freshwater biodiversity, aquatic insects, ecosystem functioning, river restoration, metacommunity structure, macroinvertebrate communities, nutrient enrichment, and biomonitoring. The papers explore the impacts of multiple stressors, climate change, drought, and urbanization on stream ecosystems, as well as the role of reference conditions in assessing ecological integrity.",
-        "works_count": 132153,
-        "field": "Environmental Science",
-        "subfield": "Ecology",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12853",
-        "name": "Historical Geography and Geographical Thought",
-        "description": "This cluster of papers explores the intersection of geography and public policy within academic discourse, addressing issues such as the globalization of research, the impact of Anglo-American hegemony, the role of critical geography, and the historical development of geographical knowledge. It also delves into the interdisciplinary nature of geography and its relationship with research policy.",
-        "works_count": 117080,
+        "id": "https://openalex.org/T12658",
+        "name": "Language and Culture",
+        "description": "This cluster of papers explores the intersection of language and culture in multicultural contexts, covering topics such as multilingualism, ethnolinguistics, cultural identity, media discourse, sociolinguistics, and lexicography. It delves into the complexities of language use, communication, and cultural representation in diverse communities.",
+        "works_count": 112103,
         "field": "Social Sciences",
-        "subfield": "Geography, Planning and Development",
+        "subfield": "Linguistics and Language",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11174",
-        "name": "Pediatric Urology and Nephrology Studies",
-        "description": "This cluster of papers focuses on the diagnosis, management, and long-term outcomes of urinary tract infections (UTIs) in pediatric patients, with an emphasis on conditions such as vesicoureteral reflux, antibiotic prophylaxis, renal scarring, febrile infants, pyeloplasty, and hydronephrosis. It also covers the use of robotic surgery in pediatric urology.",
-        "works_count": 69114,
+        "id": "https://openalex.org/T13201",
+        "name": "Infectious Encephalopathies and Encephalitis",
+        "description": "This cluster of papers focuses on the association between influenza virus infection and various neurological complications, including encephalopathy, encephalitis, and related syndromes. The research covers a wide range of topics such as MRI imaging findings, cytokine responses, metronidazole-induced toxicity, and the clinical manifestations of acute necrotizing encephalopathy.",
+        "works_count": 32615,
         "field": "Medicine",
-        "subfield": "Pediatrics, Perinatology and Child Health",
+        "subfield": "Infectious Diseases",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12817",
-        "name": "Pharmacological Effects of Natural Compounds",
-        "description": "This cluster of papers focuses on the pharmacological effects of licorice roots, particularly the bioactive compounds such as glycyrrhizin. The research covers a wide range of topics including antiviral and anti-inflammatory properties, hepatoprotective and antioxidant effects, as well as potential applications in cancer treatment. Additionally, the cluster explores the historical and traditional uses of licorice in herbal medicine.",
-        "works_count": 7839,
+        "id": "https://openalex.org/T10920",
+        "name": "Advanced Drug Delivery Systems",
+        "description": "This cluster of papers focuses on the development and application of mucosal drug delivery systems, with a particular emphasis on chitosan-based nanoparticles, polymeric microspheres, mucoadhesive formulations, and targeted delivery to ocular and nasal tissues. The research covers various aspects of drug release mechanisms, biodegradability, immune responses, and the potential for delivering peptides and proteins via mucosal routes.",
+        "works_count": 115162,
         "field": "Pharmacology, Toxicology and Pharmaceutics",
-        "subfield": "Pharmacology",
+        "subfield": "Pharmaceutical Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10440",
-        "name": "Advanced Thermoelectric Materials and Devices",
-        "description": "This cluster of papers focuses on the advances in thermoelectric materials research, including high-performance nanostructured bulk alloys, high-temperature figure of merit, and applications in energy harvesting and waste heat recovery.",
-        "works_count": 84933,
-        "field": "Materials Science",
-        "subfield": "Materials Chemistry",
+        "id": "https://openalex.org/T10424",
+        "name": "Electric Power System Optimization",
+        "description": "This cluster of papers focuses on the operation and optimization of electricity markets, with a particular emphasis on unit commitment, economic dispatch, renewable energy integration, market power, transmission expansion planning, stochastic optimization, wind power forecasting, ancillary services, electricity market reform, and price volatility.",
+        "works_count": 119872,
+        "field": "Engineering",
+        "subfield": "Electrical and Electronic Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12717",
-        "name": "Space exploration and regulation",
-        "description": "This cluster of papers encompasses a wide range of topics related to space exploration, governance, and the commercialization of space activities. It covers issues such as space tourism, satellite programs, space policy, sustainability of outer space activities, geopolitics of outer space, and the development of international space law. The cluster also delves into the globalization of space activities, space diplomacy, and the challenges and opportunities associated with the commercial space industry.",
-        "works_count": 99574,
+        "id": "https://openalex.org/T11464",
+        "name": "Homelessness and Social Issues",
+        "description": "This cluster of papers explores the impact of homelessness on health, with a focus on mental illness, substance abuse, and the effectiveness of interventions such as Housing First. It also examines the challenges faced by homeless individuals in accessing healthcare and the prevalence of HIV risk behaviors among this population.",
+        "works_count": 76993,
         "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
+        "subfield": "Sociology and Political Science",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12379",
+        "name": "Cancer Diagnosis and Treatment",
+        "description": "This cluster of papers focuses on the diagnosis, treatment, and molecular characterization of Cancer of Unknown Primary (CUP) site. It includes research on metastatic patterns, molecular profiling to identify tissue of origin, immunohistochemical markers, diagnostic algorithms, and clinical management strategies.",
+        "works_count": 20459,
+        "field": "Medicine",
+        "subfield": "Oncology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10581",
+        "name": "Neural dynamics and brain function",
+        "description": "This cluster of papers explores the dynamics of neuronal oscillations, synchronization, and neural activity in cortical networks. It investigates the role of gamma rhythms, interneurons, and sensory processing, as well as their implications for working memory, neural synchrony, and cognitive functions.",
+        "works_count": 96077,
+        "field": "Neuroscience",
+        "subfield": "Cognitive Neuroscience",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10575",
+        "name": "Wireless Communication Networks Research",
+        "description": "This cluster of papers focuses on efficient power control, resource allocation, and interference suppression techniques in wireless networks, particularly CDMA systems. It also addresses topics such as multiuser detection, QoS provisioning, and call admission control for mobile communications. The research emphasizes the optimization of wireless network performance through intelligent power management and allocation.",
+        "works_count": 80574,
+        "field": "Computer Science",
+        "subfield": "Computer Networks and Communications",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13795",
+        "name": "Language, Communication, and Linguistic Studies",
+        "description": "This cluster of papers explores the complexities of intercultural communication in various contexts, including education and business. It delves into topics such as language, cultural competence, media discourse, professional identity, and the challenges and strategies of cross-cultural communication. The influence of globalization on communication and the development of linguistic and cultural skills are also central themes.",
+        "works_count": 58001,
+        "field": "Social Sciences",
+        "subfield": "Communication",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,292 +4069,300 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11252",
+            "name": "Evolutionary Game Theory and Cooperation",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 6,
+        "example_work_ids": [
+          "https://openalex.org/W4255627481",
+          "https://openalex.org/W1967829443",
+          "https://openalex.org/W1977320179",
+          "https://openalex.org/W1490421035",
+          "https://openalex.org/W4237542790"
+        ],
+        "research_question": "How are Animal Behavior and Reproduction and Evolutionary Game Theory and Cooperation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Animal Behavior and Reproduction and Evolutionary Game Theory and Cooperation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11118",
+            "name": "Evolutionary Psychology and Human Behavior",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W4255627481",
+          "https://openalex.org/W1967829443",
+          "https://openalex.org/W1977320179",
+          "https://openalex.org/W1490421035",
+          "https://openalex.org/W2150460060"
+        ],
+        "research_question": "How are Animal Behavior and Reproduction and Evolutionary Psychology and Human Behavior connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Animal Behavior and Reproduction and Evolutionary Psychology and Human Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10274",
+            "name": "Heterocyclic Compound Synthesis and Bioactivity",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W3016762617",
+          "https://openalex.org/W2045809294",
+          "https://openalex.org/W2164460325"
+        ],
+        "research_question": "How are Heterocyclic Compound Synthesis and Bioactivity and Computational Drug Discovery Methods connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Heterocyclic Compound Synthesis and Bioactivity and Computational Drug Discovery Methods will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T12658",
+            "name": "Language and Culture",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T13166",
-            "name": "Information Science, Archives and Information Policy",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T12373",
+            "name": "Linguistic research and analysis",
+            "field": "Arts and Humanities",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2067436631",
-          "https://openalex.org/W192925043",
-          "https://openalex.org/W2002077363"
+          "https://openalex.org/W1502207819",
+          "https://openalex.org/W1582672254",
+          "https://openalex.org/W619752832"
         ],
-        "research_question": "How are Digital and Traditional Archives Management and Information Science, Archives and Information Policy connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital and Traditional Archives Management and Information Science, Archives and Information Policy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Language and Culture and Linguistic research and analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Language and Culture and Linguistic research and analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13551",
-            "name": "Biochemical effects in animals",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2177909750",
-          "https://openalex.org/W1538917871"
-        ],
-        "research_question": "How are Aldose Reductase and Taurine and Biochemical effects in animals connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Aldose Reductase and Taurine and Biochemical effects in animals will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11104",
-            "name": "Memory, Trauma, and Commemoration",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2067436631",
-          "https://openalex.org/W2002077363"
-        ],
-        "research_question": "How are Digital and Traditional Archives Management and Memory, Trauma, and Commemoration connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital and Traditional Archives Management and Memory, Trauma, and Commemoration will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10016",
-            "name": "Adsorption and biosorption for pollutant removal",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13604",
-            "name": "Adsorption, diffusion, and thermodynamic properties of materials",
-            "field": "Chemistry",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1984953206"
-        ],
-        "research_question": "How are Adsorption and biosorption for pollutant removal and Adsorption, diffusion, and thermodynamic properties of materials connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Adsorption and biosorption for pollutant removal and Adsorption, diffusion, and thermodynamic properties of materials will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10016",
-            "name": "Adsorption and biosorption for pollutant removal",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14054",
-            "name": "Humic Substances and Bio-Organic Studies",
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10199",
+            "name": "Wildlife Ecology and Conservation",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1993612803"
+          "https://openalex.org/W2165111556"
         ],
-        "research_question": "How are Adsorption and biosorption for pollutant removal and Humic Substances and Bio-Organic Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Adsorption and biosorption for pollutant removal and Humic Substances and Bio-Organic Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Animal Behavior and Reproduction and Wildlife Ecology and Conservation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Animal Behavior and Reproduction and Wildlife Ecology and Conservation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10401",
-            "name": "Diabetes Treatment and Management",
+            "id": "https://openalex.org/T11913",
+            "name": "Animal Ecology and Behavior Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2165111556"
+        ],
+        "research_question": "How are Animal Behavior and Reproduction and Animal Ecology and Behavior Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Animal Behavior and Reproduction and Animal Ecology and Behavior Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11764",
+            "name": "Evolution and Genetic Dynamics",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2322715144"
+        ],
+        "research_question": "How are Animal Behavior and Reproduction and Evolution and Genetic Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Animal Behavior and Reproduction and Evolution and Genetic Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10274",
+            "name": "Heterocyclic Compound Synthesis and Bioactivity",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10678",
+            "name": "Inflammatory mediators and NSAID effects",
             "field": "Medicine",
             "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W4363677540"
+          "https://openalex.org/W2033498682"
         ],
-        "research_question": "How are Aldose Reductase and Taurine and Diabetes Treatment and Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Aldose Reductase and Taurine and Diabetes Treatment and Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Heterocyclic Compound Synthesis and Bioactivity and Inflammatory mediators and NSAID effects connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Heterocyclic Compound Synthesis and Bioactivity and Inflammatory mediators and NSAID effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10274",
+            "name": "Heterocyclic Compound Synthesis and Bioactivity",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10027",
-            "name": "Diabetes, Cardiovascular Risks, and Lipoproteins",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T12257",
+            "name": "Bioactive natural compounds",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W4363677540"
+          "https://openalex.org/W2613820968"
         ],
-        "research_question": "How are Aldose Reductase and Taurine and Diabetes, Cardiovascular Risks, and Lipoproteins connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Aldose Reductase and Taurine and Diabetes, Cardiovascular Risks, and Lipoproteins will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Heterocyclic Compound Synthesis and Bioactivity and Bioactive natural compounds connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Heterocyclic Compound Synthesis and Bioactivity and Bioactive natural compounds will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10560",
-            "name": "Diabetes Management and Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1969488647"
-        ],
-        "research_question": "How are Aldose Reductase and Taurine and Diabetes Management and Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Aldose Reductase and Taurine and Diabetes Management and Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13818",
-            "name": "Cultural Studies and Colonialism",
+            "id": "https://openalex.org/T12658",
+            "name": "Language and Culture",
             "field": "Social Sciences",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12694",
+            "name": "Categorization, perception, and language",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2126064827"
+          "https://openalex.org/W4388346577"
         ],
-        "research_question": "How are Digital and Traditional Archives Management and Cultural Studies and Colonialism connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital and Traditional Archives Management and Cultural Studies and Colonialism will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Language and Culture and Categorization, perception, and language connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Language and Culture and Categorization, perception, and language will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10149",
-            "name": "Anthropological Studies and Insights",
+            "id": "https://openalex.org/T12658",
+            "name": "Language and Culture",
             "field": "Social Sciences",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11454",
+            "name": "Cultural Differences and Values",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2126064827"
+          "https://openalex.org/W4388346577"
         ],
-        "research_question": "How are Digital and Traditional Archives Management and Anthropological Studies and Insights connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital and Traditional Archives Management and Anthropological Studies and Insights will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Language and Culture and Cultural Differences and Values connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Language and Culture and Cultural Differences and Values will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
+            "id": "https://openalex.org/T12658",
+            "name": "Language and Culture",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11024",
-            "name": "Information Systems Theories and Implementation",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T10383",
+            "name": "Language, Discourse, Communication Strategies",
+            "field": "Arts and Humanities",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2019920685"
+          "https://openalex.org/W1589922002"
         ],
-        "research_question": "How are Digital and Traditional Archives Management and Information Systems Theories and Implementation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital and Traditional Archives Management and Information Systems Theories and Implementation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12734",
-            "name": "Information Systems and Technology Applications",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2019920685"
-        ],
-        "research_question": "How are Digital and Traditional Archives Management and Information Systems and Technology Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital and Traditional Archives Management and Information Systems and Technology Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Language and Culture and Language, Discourse, Communication Strategies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Language and Culture and Language, Discourse, Communication Strategies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4379,40 +4387,43 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-57a489424f6d66e8",
-      "key": "https://openalex.org/T12533|https://openalex.org/T13551",
+      "id": "lead-f12d56588d3ecfd7",
+      "key": "https://openalex.org/T10174|https://openalex.org/T11252",
       "topics": [
         {
-          "id": "https://openalex.org/T12533",
-          "name": "Aldose Reductase and Taurine",
-          "field": "Biochemistry, Genetics and Molecular Biology",
+          "id": "https://openalex.org/T10174",
+          "name": "Animal Behavior and Reproduction",
+          "field": "Agricultural and Biological Sciences",
           "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T13551",
-          "name": "Biochemical effects in animals",
-          "field": "Medicine",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T11252",
+          "name": "Evolutionary Game Theory and Cooperation",
+          "field": "Social Sciences",
+          "domain": "Social Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Aldose Reductase and Taurine and Biochemical effects in animals associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Aldose Reductase and Taurine and Biochemical effects in animals; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Animal Behavior and Reproduction and Evolutionary Game Theory and Cooperation associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Animal Behavior and Reproduction and Evolutionary Game Theory and Cooperation; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 6,
         "example_work_ids": [
-          "https://openalex.org/W2177909750",
-          "https://openalex.org/W1538917871"
+          "https://openalex.org/W4255627481",
+          "https://openalex.org/W1967829443",
+          "https://openalex.org/W1977320179",
+          "https://openalex.org/W1490421035",
+          "https://openalex.org/W4237542790"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7222,
+      "priority_score": 0.7778,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.361,
+        "literature_signal": 0.639,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4451,40 +4462,43 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-57a489424f6d66e8",
-        "key": "https://openalex.org/T12533|https://openalex.org/T13551",
+        "id": "lead-f12d56588d3ecfd7",
+        "key": "https://openalex.org/T10174|https://openalex.org/T11252",
         "topics": [
           {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13551",
-            "name": "Biochemical effects in animals",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11252",
+            "name": "Evolutionary Game Theory and Cooperation",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Aldose Reductase and Taurine and Biochemical effects in animals associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Aldose Reductase and Taurine and Biochemical effects in animals; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Animal Behavior and Reproduction and Evolutionary Game Theory and Cooperation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Animal Behavior and Reproduction and Evolutionary Game Theory and Cooperation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 6,
           "example_work_ids": [
-            "https://openalex.org/W2177909750",
-            "https://openalex.org/W1538917871"
+            "https://openalex.org/W4255627481",
+            "https://openalex.org/W1967829443",
+            "https://openalex.org/W1977320179",
+            "https://openalex.org/W1490421035",
+            "https://openalex.org/W4237542790"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.7778,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.639,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4522,31 +4536,177 @@
         }
       },
       {
-        "id": "lead-b5369a1b042b5291",
-        "key": "https://openalex.org/T11657|https://openalex.org/T13166",
+        "id": "lead-a5d8694f87e91609",
+        "key": "https://openalex.org/T10174|https://openalex.org/T11118",
         "topics": [
           {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13166",
-            "name": "Information Science, Archives and Information Policy",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T11118",
+            "name": "Evolutionary Psychology and Human Behavior",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Digital and Traditional Archives Management and Information Science, Archives and Information Policy associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Digital and Traditional Archives Management and Information Science, Archives and Information Policy; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Animal Behavior and Reproduction and Evolutionary Psychology and Human Behavior associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Animal Behavior and Reproduction and Evolutionary Psychology and Human Behavior; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 5,
+          "example_work_ids": [
+            "https://openalex.org/W4255627481",
+            "https://openalex.org/W1967829443",
+            "https://openalex.org/W1977320179",
+            "https://openalex.org/W1490421035",
+            "https://openalex.org/W2150460060"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7677,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.589,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-b53cac0c01b0e1ae",
+        "key": "https://openalex.org/T10211|https://openalex.org/T10274",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10274",
+            "name": "Heterocyclic Compound Synthesis and Bioactivity",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10211",
+            "name": "Computational Drug Discovery Methods",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Heterocyclic Compound Synthesis and Bioactivity and Computational Drug Discovery Methods associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Heterocyclic Compound Synthesis and Bioactivity and Computational Drug Discovery Methods; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2067436631",
-            "https://openalex.org/W192925043",
-            "https://openalex.org/W2002077363"
+            "https://openalex.org/W3016762617",
+            "https://openalex.org/W2045809294",
+            "https://openalex.org/W2164460325"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7411,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-25d35ba1ed46b29c",
+        "key": "https://openalex.org/T12373|https://openalex.org/T12658",
+        "topics": [
+          {
+            "id": "https://openalex.org/T12658",
+            "name": "Language and Culture",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12373",
+            "name": "Linguistic research and analysis",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Language and Culture and Linguistic research and analysis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Language and Culture and Linguistic research and analysis; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W1502207819",
+            "https://openalex.org/W1582672254",
+            "https://openalex.org/W619752832"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4594,393 +4754,252 @@
         }
       },
       {
-        "id": "lead-a3a0afc1fda7b9ae",
-        "key": "https://openalex.org/T10016|https://openalex.org/T14054",
+        "id": "lead-d5385586040de7a3",
+        "key": "https://openalex.org/T10174|https://openalex.org/T10199",
         "topics": [
           {
-            "id": "https://openalex.org/T10016",
-            "name": "Adsorption and biosorption for pollutant removal",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14054",
-            "name": "Humic Substances and Bio-Organic Studies",
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Adsorption and biosorption for pollutant removal and Humic Substances and Bio-Organic Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Adsorption and biosorption for pollutant removal and Humic Substances and Bio-Organic Studies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1993612803"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-9ed6e6c436a0c9bc",
-        "key": "https://openalex.org/T10027|https://openalex.org/T12533",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10027",
-            "name": "Diabetes, Cardiovascular Risks, and Lipoproteins",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Aldose Reductase and Taurine and Diabetes, Cardiovascular Risks, and Lipoproteins associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Aldose Reductase and Taurine and Diabetes, Cardiovascular Risks, and Lipoproteins; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W4363677540"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-eacff8f96fad3d01",
-        "key": "https://openalex.org/T10401|https://openalex.org/T12533",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10401",
-            "name": "Diabetes Treatment and Management",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Aldose Reductase and Taurine and Diabetes Treatment and Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Aldose Reductase and Taurine and Diabetes Treatment and Management; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W4363677540"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-7fff2859a9aeee73",
-        "key": "https://openalex.org/T10560|https://openalex.org/T12533",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12533",
-            "name": "Aldose Reductase and Taurine",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10560",
-            "name": "Diabetes Management and Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Aldose Reductase and Taurine and Diabetes Management and Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Aldose Reductase and Taurine and Diabetes Management and Research; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1969488647"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-ff9fb6d95deadfb0",
-        "key": "https://openalex.org/T11104|https://openalex.org/T11657",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11657",
-            "name": "Digital and Traditional Archives Management",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11104",
-            "name": "Memory, Trauma, and Commemoration",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Digital and Traditional Archives Management and Memory, Trauma, and Commemoration associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Digital and Traditional Archives Management and Memory, Trauma, and Commemoration; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2067436631",
-            "https://openalex.org/W2002077363"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-0f99f7ab368c4448",
-        "key": "https://openalex.org/T10016|https://openalex.org/T13604",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10016",
-            "name": "Adsorption and biosorption for pollutant removal",
+            "id": "https://openalex.org/T10199",
+            "name": "Wildlife Ecology and Conservation",
             "field": "Environmental Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13604",
-            "name": "Adsorption, diffusion, and thermodynamic properties of materials",
-            "field": "Chemistry",
-            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Adsorption and biosorption for pollutant removal and Adsorption, diffusion, and thermodynamic properties of materials associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Adsorption and biosorption for pollutant removal and Adsorption, diffusion, and thermodynamic properties of materials; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Animal Behavior and Reproduction and Wildlife Ecology and Conservation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Animal Behavior and Reproduction and Wildlife Ecology and Conservation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1984953206"
+            "https://openalex.org/W2165111556"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6505,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
           "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d3cbcad8da9e0c45",
+        "key": "https://openalex.org/T10174|https://openalex.org/T11913",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10174",
+            "name": "Animal Behavior and Reproduction",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11913",
+            "name": "Animal Ecology and Behavior Studies",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Animal Behavior and Reproduction and Animal Ecology and Behavior Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Animal Behavior and Reproduction and Animal Ecology and Behavior Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2165111556"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-b873343ac350b99d",
+        "key": "https://openalex.org/T10274|https://openalex.org/T10678",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10274",
+            "name": "Heterocyclic Compound Synthesis and Bioactivity",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10678",
+            "name": "Inflammatory mediators and NSAID effects",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Heterocyclic Compound Synthesis and Bioactivity and Inflammatory mediators and NSAID effects associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Heterocyclic Compound Synthesis and Bioactivity and Inflammatory mediators and NSAID effects; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2033498682"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-f8c327e73a4bff98",
+        "key": "https://openalex.org/T10274|https://openalex.org/T12257",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10274",
+            "name": "Heterocyclic Compound Synthesis and Bioactivity",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12257",
+            "name": "Bioactive natural compounds",
+            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Heterocyclic Compound Synthesis and Bioactivity and Bioactive natural compounds associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Heterocyclic Compound Synthesis and Bioactivity and Bioactive natural compounds; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2613820968"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -5016,8 +5035,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 96,
-      "distinct_hypothesis_keys_seen": 1040,
+      "cycles_completed": 97,
+      "distinct_hypothesis_keys_seen": 1052,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8406,43 +8425,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "world_bank_wdi",
-        "name": "World Bank World Development Indicators",
-        "domains": [
-          "economics",
-          "demography",
-          "public_health",
-          "environment",
-          "development"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "literacy",
-          "gross domestic product",
-          "mortality",
-          "unemployment",
-          "health expenditure",
-          "urbanization",
-          "country indicators"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.worldbank.org/v2/",
-        "auth_required": false,
-        "integration_status": "active",
-        "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
       {
         "id": "openalex",
         "name": "OpenAlex",
@@ -8495,29 +8487,31 @@
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
-        "id": "pubmed",
-        "name": "PubMed / NCBI E-utilities",
+        "id": "world_bank_wdi",
+        "name": "World Bank World Development Indicators",
         "domains": [
-          "biology",
-          "medicine",
+          "economics",
+          "demography",
           "public_health",
-          "neuroscience",
-          "psychology"
+          "environment",
+          "development"
         ],
-        "kind": "literature",
+        "kind": "quantitative_data",
         "keywords": [
-          "clinical",
-          "disease",
-          "health",
-          "medical",
-          "brain",
-          "mental health"
+          "life expectancy",
+          "literacy",
+          "gross domestic product",
+          "mortality",
+          "unemployment",
+          "health expenditure",
+          "urbanization",
+          "country indicators"
         ],
         "access": "public_api",
-        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+        "endpoint": "https://api.worldbank.org/v2/",
         "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
+        "integration_status": "active",
+        "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
         "id": "zenodo",
@@ -8551,7 +8545,7 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22GDP+per+capita+%28constant+2015+US%24%29%22+AND+%22Current+health+expenditure+per+capita+%28US%24%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "query_url": null,
     "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
@@ -8561,16 +8555,16 @@
     "research_plan": {
       "selected_pair": [
         "gdp_per_capita",
-        "health_spending"
+        "urban_population"
       ],
-      "priority_score": 0.9847,
+      "priority_score": 0.966,
       "selected_labels": [
         "GDP per capita (constant 2015 US$)",
-        "Current health expenditure per capita (US$)"
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.140671,
+      "selection_score": 0.138,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8579,8 +8573,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 120,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 121,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
