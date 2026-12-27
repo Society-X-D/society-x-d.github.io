@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261226T215525Z",
-  "started_at": "2026-12-26T21:54:48.886152+00:00",
-  "completed_at": "2026-12-26T21:55:25.584296+00:00",
+  "run_id": "20261227T013348Z",
+  "started_at": "2026-12-27T01:33:31.113665+00:00",
+  "completed_at": "2026-12-27T01:33:48.680854+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-26T21:54:48.886152+00:00",
+      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
       "provider": "World Bank"
     }
   },
@@ -100,8 +100,8 @@
       "2006": 40601049,
       "2005": 38091733,
       "2004": 34089748,
-      "2003": 30681047,
-      "2002": 28832032,
+      "2003": 30681048,
+      "2002": 28832034,
       "2001": 26216519,
       "2000": 25617768
     },
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 53,
+    "new_topics_in_sample": 52,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T11554",
-        "name": "Vascular Procedures and Complications",
-        "description": "This cluster of papers focuses on vascular access for coronary procedures, comparing radial and femoral approaches, as well as the management of vascular trauma and complications. It includes studies on percutaneous coronary intervention, arterial injuries, pseudoaneurysms, and the use of vascular closure devices to prevent complications. The cluster also covers topics such as hemostasis, access site bleeding, and outcomes of different access approaches in various patient populations.",
-        "works_count": 50473,
+        "id": "https://openalex.org/T10202",
+        "name": "Lung Cancer Diagnosis and Treatment",
+        "description": "This cluster of papers focuses on the diagnosis and treatment of lung cancer, including topics such as CT screening, radiotherapy, chemotherapy, tumor staging, adjuvant therapy, positron emission tomography, stereotactic body radiation therapy, non-small cell lung cancer, and pulmonary nodules.",
+        "works_count": 202039,
         "field": "Medicine",
-        "subfield": "Surgery",
+        "subfield": "Pulmonary and Respiratory Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11353",
-        "name": "Venomous Animal Envenomation and Studies",
-        "description": "This cluster of papers focuses on the evolution, composition, and effects of snake venoms, as well as the development of antivenom treatments. It covers topics such as envenoming, toxin proteomics, phospholipases A2, metalloproteinases, and the impact on hemostasis. The papers also explore the evolutionary origins and diversity of snake venom components.",
-        "works_count": 63964,
-        "field": "Pharmacology, Toxicology and Pharmaceutics",
-        "subfield": "Toxicology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10111",
-        "name": "Remote Sensing in Agriculture",
-        "description": "This cluster of papers focuses on the use of remote sensing technology, particularly MODIS and Landsat data, for monitoring vegetation dynamics, phenology, and biomass estimation in response to global change and climate variability. The papers also explore the application of machine learning techniques for land cover classification and the assessment of ecological responses to environmental change.",
-        "works_count": 152658,
-        "field": "Environmental Science",
-        "subfield": "Ecology",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10298",
-        "name": "Urban Transport and Accessibility",
-        "description": "This cluster of papers explores the influence of the built environment on active travel, focusing on factors such as neighborhood walkability, accessibility, and environmental correlates. It delves into the impact of urban design, transportation infrastructure, and health impact assessments on promoting physical activity through active modes of travel.",
-        "works_count": 115276,
-        "field": "Social Sciences",
-        "subfield": "Transportation",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11710",
-        "name": "Biomedical Text Mining and Ontologies",
-        "description": "This cluster of papers focuses on the development and application of biomedical ontologies, text mining, and natural language processing techniques to extract and integrate knowledge from biomedical literature. It encompasses topics such as gene annotation, disease integration, phenotype ontology, data integration, and the use of semantic web technologies in knowledge management.",
-        "works_count": 41349,
-        "field": "Medicine",
-        "subfield": "Health Informatics",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10914",
-        "name": "Tactile and Sensory Interactions",
-        "description": "This cluster of papers explores tactile perception, cross-modal plasticity, and the neural mechanisms underlying sensory substitution. It covers topics such as haptic interfaces, sensory substitution devices, neural reorganization following sensory loss, pleasant touch perception, and the activation of visual cortex in blind individuals. The research also delves into the use of Braille reading, vibrotactile displays, and auditory localization in the context of tactile perception.",
-        "works_count": 61618,
-        "field": "Neuroscience",
-        "subfield": "Cognitive Neuroscience",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10808",
-        "name": "Electric and Hybrid Vehicle Technologies",
-        "description": "This cluster of papers explores the state of the art in electric and hybrid vehicles, focusing on energy storage systems, power management strategies, control strategies, and optimization techniques. It covers a wide range of topics including supercapacitors, battery life optimization, fuel cell vehicles, and various aspects of vehicle propulsion systems.",
-        "works_count": 81143,
-        "field": "Engineering",
-        "subfield": "Automotive Engineering",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13684",
-        "name": "Political Dynamics in Latin America",
-        "description": "This cluster of papers covers a wide range of topics related to political science, including electoral processes, democracy, human rights, political parties, electoral governance, public policy, social movements, constitutionalism, transparency, and international law.",
-        "works_count": 68692,
-        "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14384",
-        "name": "Ophthalmology and Visual Health Research",
-        "description": "This cluster of papers focuses on ophthalmology education and training methods, particularly related to ophthalmoscopy, fundus photography, and clinical skills. It explores the use of simulation, virtual reality, and telemedicine in improving education for medical students and practitioners. The papers also discuss the challenges and opportunities in the current ophthalmology curriculum.",
-        "works_count": 39414,
-        "field": "Medicine",
-        "subfield": "Ophthalmology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11979",
-        "name": "Garlic and Onion Studies",
-        "description": "This cluster of papers focuses on the biological properties, health benefits, and potential therapeutic uses of garlic and its bioactive compounds. It covers topics such as antioxidant effects, cardiovascular health, cancer prevention, antimicrobial properties, and the chemistry of sulfur compounds in garlic.",
-        "works_count": 41036,
+        "id": "https://openalex.org/T13214",
+        "name": "Powdery Mildew Fungal Diseases",
+        "description": "This cluster of papers focuses on the study of powdery mildew fungi, their genetic analysis, resistance mechanisms, epidemiology, molecular phylogeny, host-pathogen interactions, and ontogenic resistance. The research covers various plant species affected by powdery mildews, with a particular emphasis on grapevine.",
+        "works_count": 19923,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10824",
-        "name": "Image Retrieval and Classification Techniques",
-        "description": "This cluster of papers focuses on shape matching, object recognition, and content-based image retrieval using techniques such as local binary patterns, feature descriptors, and rotation-invariant methods. It also explores the application of these methods in medical imaging, semantic relevance modeling, and machine learning for image annotation.",
-        "works_count": 77671,
+        "id": "https://openalex.org/T10430",
+        "name": "Software Engineering Techniques and Practices",
+        "description": "This cluster of papers focuses on agile software development, empirical studies, requirements engineering, global software development, systematic literature reviews, project risk management, pair programming, software process improvement, user feedback, and continuous integration in the context of software engineering research.",
+        "works_count": 194122,
         "field": "Computer Science",
-        "subfield": "Computer Vision and Pattern Recognition",
+        "subfield": "Information Systems",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12766",
-        "name": "Interdisciplinary Research and Collaboration",
-        "description": "This cluster of papers explores the theory, practice, and challenges of interdisciplinary research, team science, and transdisciplinarity. It covers topics such as evaluation, funding, collaboration, education, and the role of philosophical dialogue in fostering collaborative science. The papers also delve into the barriers and strategies for successful interdisciplinary research in various fields, including health research.",
-        "works_count": 65841,
+        "id": "https://openalex.org/T10970",
+        "name": "Team Dynamics and Performance",
+        "description": "This cluster of papers explores the temporal dynamics, cognitive processes, and performance outcomes of team collaboration, with a focus on shared mental models, virtual teams, transactive memory systems, and group communication. It delves into the challenges and strategies for effective teamwork in global, virtual, and distributed settings, emphasizing the importance of leadership, knowledge sharing, and cognitive diversity in enhancing team effectiveness.",
+        "works_count": 93981,
+        "field": "Psychology",
+        "subfield": "Social Psychology",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10563",
+        "name": "Corneal surgery and disorders",
+        "description": "This cluster of papers focuses on the biomechanical properties of the cornea, with a specific emphasis on conditions such as keratoconus and related treatments like collagen crosslinking. It also covers topics such as corneal transplantation, intraocular pressure measurement, and the impact of riboflavin-ultraviolet-A treatment. Additionally, it explores advancements in refractive surgery techniques and their effects on corneal biomechanics.",
+        "works_count": 97955,
+        "field": "Medicine",
+        "subfield": "Ophthalmology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12344",
+        "name": "Silicon Effects in Agriculture",
+        "description": "This cluster of papers explores the role of silicon in plant biology and ecology, focusing on its uptake, transport, and effects on plant stress resistance, including drought and salt tolerance, as well as its impact on phytolith formation and the biogeochemical cycle. The papers also investigate silicon's influence on alleviating heavy metal toxicity and its interactions with pathogens.",
+        "works_count": 15267,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10544",
+        "name": "Glass properties and applications",
+        "description": "This cluster of papers covers a wide range of topics in glass science and technology, including structural analysis, optical properties, rare-earth doped materials, nuclear waste immobilization, spectroscopic studies, amorphous materials, crystal nucleation, high-resolution NMR, and fiber lasers.",
+        "works_count": 131826,
+        "field": "Materials Science",
+        "subfield": "Ceramics and Composites",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13593",
+        "name": "Viking Age and Medieval Scandinavia",
+        "description": "This cluster of papers explores various aspects of the Viking Age, including diaspora, identity, settlements, material culture, religion, and cultural exchange in Scandinavia and neighboring regions. It delves into the archaeological, historical, and cultural dimensions of this pivotal period in medieval history.",
+        "works_count": 75141,
         "field": "Arts and Humanities",
-        "subfield": "History and Philosophy of Science",
+        "subfield": "History",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11363",
+        "name": "Dental Radiography and Imaging",
+        "description": "This cluster of papers focuses on the application of Cone-Beam Computed Tomography (CBCT) in dentistry, particularly in dental imaging, radiation dosimetry, maxillofacial radiology, dental implantology, and the diagnosis and treatment of periodontal disease. It also explores the use of artificial intelligence for dental image diagnostics, anatomical landmark detection, and the impact of CBCT on third molar surgery and osteoporosis assessment.",
+        "works_count": 75698,
+        "field": "Dentistry",
+        "subfield": "Oral Surgery",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12976",
+        "name": "Magnetic and Electromagnetic Effects",
+        "description": "This cluster of papers explores the influence of magnetic fields on various biological systems, including the effects on water treatment, seed germination, plant growth, calcium carbonate precipitation, biochemical changes, irrigation water, electromagnetic stimulation, photosynthetic pigments, and soil moisture.",
+        "works_count": 13490,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Agronomy and Crop Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13645",
+        "name": "Thermodynamic and Structural Properties of Metals and Alloys",
+        "description": "This cluster of papers focuses on the thermodynamic and transport properties of liquid alloys, including surface tension, thermal conductivity, density, phase diagrams, superconducting state parameters, electrical resistivity, and diffusion coefficients. The research covers a wide range of alloy systems and temperature ranges, aiming to understand the behavior and characteristics of liquid alloys.",
+        "works_count": 71814,
+        "field": "Materials Science",
+        "subfield": "Metals and Alloys",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10991",
+        "name": "Game Theory and Voting Systems",
+        "description": "This cluster of papers focuses on mechanism design, matching theory, and coalition formation in economics. It explores topics such as school choice, judgment aggregation, stability in matching markets, rank aggregation methods, and the application of game theory to economic design. The papers also delve into voting procedures, the Shapley value, and the intricacies of coalition formation.",
+        "works_count": 71162,
+        "field": "Economics, Econometrics and Finance",
+        "subfield": "Economics and Econometrics",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,302 +4069,296 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10332",
-            "name": "Amphibian and Reptile Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2117250036",
-          "https://openalex.org/W4211091111",
-          "https://openalex.org/W1842209614",
-          "https://openalex.org/W4211220845"
-        ],
-        "research_question": "How are Venomous Animal Envenomation and Studies and Amphibian and Reptile Biology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Venomous Animal Envenomation and Studies and Amphibian and Reptile Biology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11635",
-            "name": "Poisoning and overdose treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2117250036",
-          "https://openalex.org/W4211091111",
-          "https://openalex.org/W1842209614",
-          "https://openalex.org/W4211220845"
-        ],
-        "research_question": "How are Venomous Animal Envenomation and Studies and Poisoning and overdose treatments connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Venomous Animal Envenomation and Studies and Poisoning and overdose treatments will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13890",
-            "name": "Remote Sensing and Land Use",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T10006",
+            "name": "Job Satisfaction and Organizational Behavior",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2725897987",
-          "https://openalex.org/W2063623478",
-          "https://openalex.org/W1662323679"
+          "https://openalex.org/W1981712955",
+          "https://openalex.org/W2137834155",
+          "https://openalex.org/W2116544216"
         ],
-        "research_question": "How are Remote Sensing in Agriculture and Remote Sensing and Land Use connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Remote Sensing in Agriculture and Remote Sensing and Land Use will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Team Dynamics and Performance and Job Satisfaction and Organizational Behavior connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Job Satisfaction and Organizational Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10689",
-            "name": "Remote-Sensing Image Classification",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2725897987",
-          "https://openalex.org/W2113410727",
-          "https://openalex.org/W1964217023"
-        ],
-        "research_question": "How are Remote Sensing in Agriculture and Remote-Sensing Image Classification connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Remote Sensing in Agriculture and Remote-Sensing Image Classification will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11164",
-            "name": "Remote Sensing and LiDAR Applications",
+            "id": "https://openalex.org/T13214",
+            "name": "Powdery Mildew Fungal Diseases",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12668",
+            "name": "Yeasts and Rust Fungi Studies",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2063623478",
-          "https://openalex.org/W1978617972"
+          "https://openalex.org/W2176276523",
+          "https://openalex.org/W2112343742"
         ],
-        "research_question": "How are Remote Sensing in Agriculture and Remote Sensing and LiDAR Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Remote Sensing in Agriculture and Remote Sensing and LiDAR Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Powdery Mildew Fungal Diseases and Yeasts and Rust Fungi Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Powdery Mildew Fungal Diseases and Yeasts and Rust Fungi Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12019",
-            "name": "Calibration and Measurement Techniques",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2113410727",
-          "https://openalex.org/W2056435747"
-        ],
-        "research_question": "How are Remote Sensing in Agriculture and Calibration and Measurement Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Remote Sensing in Agriculture and Calibration and Measurement Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10298",
-            "name": "Urban Transport and Accessibility",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11014",
-            "name": "Agglomeration and Urban Systems",
-            "field": "Economics, Econometrics and Finance",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2101834443",
-          "https://openalex.org/W1973573843"
-        ],
-        "research_question": "How are Urban Transport and Accessibility and Agglomeration and Urban Systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Urban Transport and Accessibility and Agglomeration and Urban Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10298",
-            "name": "Urban Transport and Accessibility",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10352",
-            "name": "Physical Activity and Health",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2136775986",
-          "https://openalex.org/W2029777978"
-        ],
-        "research_question": "How are Urban Transport and Accessibility and Physical Activity and Health connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Urban Transport and Accessibility and Physical Activity and Health will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12983",
-            "name": "Satellite Image Processing and Photogrammetry",
+            "id": "https://openalex.org/T10430",
+            "name": "Software Engineering Techniques and Practices",
             "field": "Computer Science",
             "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10206",
+            "name": "Meta-analysis and systematic reviews",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2056435747"
+          "https://openalex.org/W1975675278",
+          "https://openalex.org/W2106956101"
         ],
-        "research_question": "How are Remote Sensing in Agriculture and Satellite Image Processing and Photogrammetry connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Remote Sensing in Agriculture and Satellite Image Processing and Photogrammetry will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Software Engineering Techniques and Practices and Meta-analysis and systematic reviews connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Software Engineering Techniques and Practices and Meta-analysis and systematic reviews will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T14028",
-            "name": "Healthcare and Venom Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T13163",
+            "name": "Organizational Learning and Leadership",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2012907151"
+          "https://openalex.org/W2156435103",
+          "https://openalex.org/W2116544216"
         ],
-        "research_question": "How are Venomous Animal Envenomation and Studies and Healthcare and Venom Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Venomous Animal Envenomation and Studies and Healthcare and Venom Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Team Dynamics and Performance and Organizational Learning and Leadership connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Organizational Learning and Leadership will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10634",
-            "name": "Food Allergy and Anaphylaxis Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10314",
+            "name": "Social and Intergroup Psychology",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2012907151"
+          "https://openalex.org/W2118847637",
+          "https://openalex.org/W2119162261"
         ],
-        "research_question": "How are Venomous Animal Envenomation and Studies and Food Allergy and Anaphylaxis Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Venomous Animal Envenomation and Studies and Food Allergy and Anaphylaxis Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Team Dynamics and Performance and Social and Intergroup Psychology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Social and Intergroup Psychology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10344",
+            "name": "Management and Organizational Studies",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2103756065",
+          "https://openalex.org/W1971373602"
+        ],
+        "research_question": "How are Team Dynamics and Performance and Management and Organizational Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Management and Organizational Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12751",
+            "name": "Leadership and Management in Organizations",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W1981712955",
+          "https://openalex.org/W2137834155"
+        ],
+        "research_question": "How are Team Dynamics and Performance and Leadership and Management in Organizations connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Leadership and Management in Organizations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13214",
+            "name": "Powdery Mildew Fungal Diseases",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11844",
-            "name": "Lipid metabolism and biosynthesis",
+            "id": "https://openalex.org/T13220",
+            "name": "Plant and Fungal Interactions Research",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2104161044"
+        ],
+        "research_question": "How are Powdery Mildew Fungal Diseases and Plant and Fungal Interactions Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Powdery Mildew Fungal Diseases and Plant and Fungal Interactions Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13214",
+            "name": "Powdery Mildew Fungal Diseases",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10878",
+            "name": "CRISPR and Genetic Engineering",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2077755739"
+          "https://openalex.org/W2612614002"
         ],
-        "research_question": "How are Venomous Animal Envenomation and Studies and Lipid metabolism and biosynthesis connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Venomous Animal Envenomation and Studies and Lipid metabolism and biosynthesis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Powdery Mildew Fungal Diseases and CRISPR and Genetic Engineering connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Powdery Mildew Fungal Diseases and CRISPR and Genetic Engineering will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10430",
+            "name": "Software Engineering Techniques and Practices",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13051",
+            "name": "Qualitative Comparative Analysis Research",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2162739315"
+        ],
+        "research_question": "How are Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10430",
+            "name": "Software Engineering Techniques and Practices",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14013",
+            "name": "Legal Language and Interpretation",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1744779065"
+        ],
+        "research_question": "How are Software Engineering Techniques and Practices and Legal Language and Interpretation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Software Engineering Techniques and Practices and Legal Language and Interpretation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11466",
+            "name": "Innovative Education and Learning Practices",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2156435103"
+        ],
+        "research_question": "How are Team Dynamics and Performance and Innovative Education and Learning Practices connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Innovative Education and Learning Practices will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4374,12 +4368,7 @@
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
       "topic_links": [],
-      "dataset_search": [
-        {
-          "topic": "Vascular Procedures and Complications",
-          "error": "TimeoutError"
-        }
-      ]
+      "dataset_search": []
     }
   },
   "autonomous_research": {
@@ -4394,42 +4383,40 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-e28174f7045bf86b",
-      "key": "https://openalex.org/T11353|https://openalex.org/T11635",
+      "id": "lead-9b00b2a82a4bda5d",
+      "key": "https://openalex.org/T10206|https://openalex.org/T10430",
       "topics": [
         {
-          "id": "https://openalex.org/T11353",
-          "name": "Venomous Animal Envenomation and Studies",
-          "field": "Pharmacology, Toxicology and Pharmaceutics",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T10430",
+          "name": "Software Engineering Techniques and Practices",
+          "field": "Computer Science",
+          "domain": "Physical Sciences"
         },
         {
-          "id": "https://openalex.org/T11635",
-          "name": "Poisoning and overdose treatments",
-          "field": "Medicine",
-          "domain": "Health Sciences"
+          "id": "https://openalex.org/T10206",
+          "name": "Meta-analysis and systematic reviews",
+          "field": "Decision Sciences",
+          "domain": "Social Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Venomous Animal Envenomation and Studies and Poisoning and overdose treatments associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Venomous Animal Envenomation and Studies and Poisoning and overdose treatments; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Meta-analysis and systematic reviews associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Meta-analysis and systematic reviews; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 4,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2117250036",
-          "https://openalex.org/W4211091111",
-          "https://openalex.org/W1842209614",
-          "https://openalex.org/W4211220845"
+          "https://openalex.org/W1975675278",
+          "https://openalex.org/W2106956101"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7557,
+      "priority_score": 0.7222,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.529,
+        "literature_signal": 0.361,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4468,391 +4455,102 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-e28174f7045bf86b",
-        "key": "https://openalex.org/T11353|https://openalex.org/T11635",
+        "id": "lead-9b00b2a82a4bda5d",
+        "key": "https://openalex.org/T10206|https://openalex.org/T10430",
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11635",
-            "name": "Poisoning and overdose treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Venomous Animal Envenomation and Studies and Poisoning and overdose treatments associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Venomous Animal Envenomation and Studies and Poisoning and overdose treatments; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W2117250036",
-            "https://openalex.org/W4211091111",
-            "https://openalex.org/W1842209614",
-            "https://openalex.org/W4211220845"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-97cfaa3e0abd9890",
-        "key": "https://openalex.org/T10111|https://openalex.org/T13890",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13890",
-            "name": "Remote Sensing and Land Use",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Remote Sensing in Agriculture and Remote Sensing and Land Use associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Remote Sensing in Agriculture and Remote Sensing and Land Use; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2725897987",
-            "https://openalex.org/W2063623478",
-            "https://openalex.org/W1662323679"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-22364b47680cb34a",
-        "key": "https://openalex.org/T10111|https://openalex.org/T11164",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11164",
-            "name": "Remote Sensing and LiDAR Applications",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Remote Sensing in Agriculture and Remote Sensing and LiDAR Applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Remote Sensing in Agriculture and Remote Sensing and LiDAR Applications; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2063623478",
-            "https://openalex.org/W1978617972"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-2cd3abd8a964da66",
-        "key": "https://openalex.org/T10298|https://openalex.org/T10352",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10298",
-            "name": "Urban Transport and Accessibility",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10352",
-            "name": "Physical Activity and Health",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Urban Transport and Accessibility and Physical Activity and Health associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Urban Transport and Accessibility and Physical Activity and Health; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2136775986",
-            "https://openalex.org/W2029777978"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-d248f82cdf787b03",
-        "key": "https://openalex.org/T10332|https://openalex.org/T11353",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10332",
-            "name": "Amphibian and Reptile Biology",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Venomous Animal Envenomation and Studies and Amphibian and Reptile Biology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Venomous Animal Envenomation and Studies and Amphibian and Reptile Biology; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W2117250036",
-            "https://openalex.org/W4211091111",
-            "https://openalex.org/W1842209614",
-            "https://openalex.org/W4211220845"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-83926844e57c60c2",
-        "key": "https://openalex.org/T10111|https://openalex.org/T10689",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10111",
-            "name": "Remote Sensing in Agriculture",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10689",
-            "name": "Remote-Sensing Image Classification",
+            "id": "https://openalex.org/T10430",
+            "name": "Software Engineering Techniques and Practices",
             "field": "Computer Science",
             "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10206",
+            "name": "Meta-analysis and systematic reviews",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Remote Sensing in Agriculture and Remote-Sensing Image Classification associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Remote Sensing in Agriculture and Remote-Sensing Image Classification; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Meta-analysis and systematic reviews associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Meta-analysis and systematic reviews; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W1975675278",
+            "https://openalex.org/W2106956101"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-da5d7a7c2f155452",
+        "key": "https://openalex.org/T10006|https://openalex.org/T10970",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10006",
+            "name": "Job Satisfaction and Organizational Behavior",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Job Satisfaction and Organizational Behavior associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Job Satisfaction and Organizational Behavior; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2725897987",
-            "https://openalex.org/W2113410727",
-            "https://openalex.org/W1964217023"
+            "https://openalex.org/W1981712955",
+            "https://openalex.org/W2137834155",
+            "https://openalex.org/W2116544216"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4900,29 +4598,29 @@
         }
       },
       {
-        "id": "lead-f35e57be6ae1a4e7",
-        "key": "https://openalex.org/T10634|https://openalex.org/T11353",
+        "id": "lead-587f52223f5e90c4",
+        "key": "https://openalex.org/T10430|https://openalex.org/T13051",
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10430",
+            "name": "Software Engineering Techniques and Practices",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10634",
-            "name": "Food Allergy and Anaphylaxis Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T13051",
+            "name": "Qualitative Comparative Analysis Research",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Venomous Animal Envenomation and Studies and Food Allergy and Anaphylaxis Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Venomous Animal Envenomation and Studies and Food Allergy and Anaphylaxis Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2012907151"
+            "https://openalex.org/W2162739315"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4970,29 +4668,29 @@
         }
       },
       {
-        "id": "lead-1fe94d729a11f04b",
-        "key": "https://openalex.org/T11353|https://openalex.org/T14028",
+        "id": "lead-c1f4ab1c55ba7627",
+        "key": "https://openalex.org/T10430|https://openalex.org/T14013",
         "topics": [
           {
-            "id": "https://openalex.org/T11353",
-            "name": "Venomous Animal Envenomation and Studies",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10430",
+            "name": "Software Engineering Techniques and Practices",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T14028",
-            "name": "Healthcare and Venom Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T14013",
+            "name": "Legal Language and Interpretation",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Venomous Animal Envenomation and Studies and Healthcare and Venom Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Venomous Animal Envenomation and Studies and Healthcare and Venom Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Legal Language and Interpretation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Legal Language and Interpretation; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2012907151"
+            "https://openalex.org/W1744779065"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5038,11 +4736,295 @@
             "Human domain review and independent replication are required before strong claims."
           ]
         }
+      },
+      {
+        "id": "lead-56af56336ff127cf",
+        "key": "https://openalex.org/T10314|https://openalex.org/T10970",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10314",
+            "name": "Social and Intergroup Psychology",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Social and Intergroup Psychology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Social and Intergroup Psychology; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2118847637",
+            "https://openalex.org/W2119162261"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-33c724388278aa34",
+        "key": "https://openalex.org/T10344|https://openalex.org/T10970",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10344",
+            "name": "Management and Organizational Studies",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Management and Organizational Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Management and Organizational Studies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2103756065",
+            "https://openalex.org/W1971373602"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-b9b4fc4416698df1",
+        "key": "https://openalex.org/T10970|https://openalex.org/T12751",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12751",
+            "name": "Leadership and Management in Organizations",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Leadership and Management in Organizations associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Leadership and Management in Organizations; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W1981712955",
+            "https://openalex.org/W2137834155"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-dc2fae0c956755c9",
+        "key": "https://openalex.org/T10970|https://openalex.org/T13163",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10970",
+            "name": "Team Dynamics and Performance",
+            "field": "Psychology",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13163",
+            "name": "Organizational Learning and Leadership",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Organizational Learning and Leadership associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Organizational Learning and Leadership; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2156435103",
+            "https://openalex.org/W2116544216"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6772,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
       }
     ],
     "memory": {
-      "cycles_completed": 93,
-      "distinct_hypothesis_keys_seen": 1004,
+      "cycles_completed": 94,
+      "distinct_hypothesis_keys_seen": 1016,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8431,43 +8413,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "world_bank_wdi",
-        "name": "World Bank World Development Indicators",
-        "domains": [
-          "economics",
-          "demography",
-          "public_health",
-          "environment",
-          "development"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "literacy",
-          "gross domestic product",
-          "mortality",
-          "unemployment",
-          "health expenditure",
-          "urbanization",
-          "country indicators"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.worldbank.org/v2/",
-        "auth_required": false,
-        "integration_status": "active",
-        "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
       {
         "id": "our_world_in_data",
         "name": "Our World in Data",
@@ -8495,6 +8450,33 @@
         "auth_required": false,
         "integration_status": "catalogued",
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "world_bank_wdi",
+        "name": "World Bank World Development Indicators",
+        "domains": [
+          "economics",
+          "demography",
+          "public_health",
+          "environment",
+          "development"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "literacy",
+          "gross domestic product",
+          "mortality",
+          "unemployment",
+          "health expenditure",
+          "urbanization",
+          "country indicators"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.worldbank.org/v2/",
+        "auth_required": false,
+        "integration_status": "active",
+        "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
         "id": "gbif",
@@ -8574,49 +8556,8 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
-    "results": [
-      {
-        "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
-        "year": 2006,
-        "type": "article",
-        "doi": "https://doi.org/10.3390/ijerph2006030026",
-        "openalex_id": "https://openalex.org/W2151580544",
-        "cited_by_count": 31
-      },
-      {
-        "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
-        "year": 2026,
-        "type": "preprint",
-        "doi": "https://doi.org/10.2139/ssrn.7297638",
-        "openalex_id": "https://openalex.org/W7203551086",
-        "cited_by_count": 0
-      },
-      {
-        "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
-        "year": 2003,
-        "type": "book",
-        "doi": "https://doi.org/10.1596/0-8213-5669-0",
-        "openalex_id": "https://openalex.org/W2504057722",
-        "cited_by_count": 26
-      },
-      {
-        "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
-        "year": 2023,
-        "type": "conference-paper",
-        "doi": "https://doi.org/10.1051/e3sconf/202345101016",
-        "openalex_id": "https://openalex.org/W4388936344",
-        "cited_by_count": 2
-      },
-      {
-        "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
-        "year": 2017,
-        "type": "article",
-        "doi": "https://doi.org/10.1080/13696998.2016.1277228",
-        "openalex_id": "https://openalex.org/W2562498195",
-        "cited_by_count": 44
-      }
-    ],
+    "query_url": null,
+    "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8624,17 +8565,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
-        "life_expectancy"
+        "life_expectancy",
+        "urban_population"
       ],
-      "priority_score": 0.9969,
+      "priority_score": 0.9941,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
-        "Life expectancy at birth (years)"
+        "Life expectancy at birth (years)",
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.142414,
+      "selection_score": 0.142014,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8643,8 +8584,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 117,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 118,
+    "next_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
