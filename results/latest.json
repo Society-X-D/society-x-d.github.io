@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261227T013348Z",
-  "started_at": "2026-12-27T01:33:31.113665+00:00",
-  "completed_at": "2026-12-27T01:33:48.680854+00:00",
+  "run_id": "20261227T085422Z",
+  "started_at": "2026-12-27T08:54:04.086719+00:00",
+  "completed_at": "2026-12-27T08:54:22.767011+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-27T01:33:31.113665+00:00",
+      "retrieved_at": "2026-12-27T08:54:04.086719+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290029660,
-      "2022": 253906384,
-      "2021": 241950649,
-      "2020": 214937742,
-      "2019": 187085596,
-      "2018": 161085229,
-      "2017": 154189688,
-      "2016": 141226123,
-      "2015": 114213795,
-      "2014": 106929364,
-      "2013": 91837722,
-      "2012": 83589759,
-      "2011": 71364861,
-      "2010": 65503909,
-      "2009": 56733447,
-      "2008": 49353536,
-      "2007": 45527040,
-      "2006": 40601049,
-      "2005": 38091733,
-      "2004": 34089748,
-      "2003": 30681048,
-      "2002": 28832034,
-      "2001": 26216519,
-      "2000": 25617768
+      "2023": 290029703,
+      "2022": 253906427,
+      "2021": 241950670,
+      "2020": 214937770,
+      "2019": 187085624,
+      "2018": 161085312,
+      "2017": 154190112,
+      "2016": 141226135,
+      "2015": 114213812,
+      "2014": 106929401,
+      "2013": 91837747,
+      "2012": 83589865,
+      "2011": 71365155,
+      "2010": 65504309,
+      "2009": 56733694,
+      "2008": 49353548,
+      "2007": 45527044,
+      "2006": 40601234,
+      "2005": 38091882,
+      "2004": 34089819,
+      "2003": 30681071,
+      "2002": 28832049,
+      "2001": 26216532,
+      "2000": 25617786
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 52,
+    "new_topics_in_sample": 62,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10202",
-        "name": "Lung Cancer Diagnosis and Treatment",
-        "description": "This cluster of papers focuses on the diagnosis and treatment of lung cancer, including topics such as CT screening, radiotherapy, chemotherapy, tumor staging, adjuvant therapy, positron emission tomography, stereotactic body radiation therapy, non-small cell lung cancer, and pulmonary nodules.",
-        "works_count": 202039,
+        "id": "https://openalex.org/T10365",
+        "name": "Gastrointestinal motility and disorders",
+        "description": "This cluster of papers explores the complex landscape of functional bowel disorders, with a focus on conditions such as irritable bowel syndrome, constipation, and gastroparesis. It delves into the role of microbiota, enteric nervous system, and intestinal permeability in these disorders, as well as the potential therapeutic impact of probiotics and serotonin signaling. Additionally, the cluster addresses the prevalence, epidemiology, and global burden of functional gastrointestinal disorders.",
+        "works_count": 181171,
         "field": "Medicine",
-        "subfield": "Pulmonary and Respiratory Medicine",
+        "subfield": "Gastroenterology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T13214",
-        "name": "Powdery Mildew Fungal Diseases",
-        "description": "This cluster of papers focuses on the study of powdery mildew fungi, their genetic analysis, resistance mechanisms, epidemiology, molecular phylogeny, host-pathogen interactions, and ontogenic resistance. The research covers various plant species affected by powdery mildews, with a particular emphasis on grapevine.",
-        "works_count": 19923,
+        "id": "https://openalex.org/T10733",
+        "name": "Wheat and Barley Genetics and Pathology",
+        "description": "This cluster of papers focuses on the genetic diversity, breeding, and genomics of wheat, with an emphasis on disease resistance, yield potential, polyploid wheat, QTL mapping, and genome sequencing. It covers topics such as the impact of environmental factors on wheat grain development, the role of genes in conferring resistance to fungal pathogens, and the use of advanced breeding technologies to improve crop productivity.",
+        "works_count": 705418,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10430",
-        "name": "Software Engineering Techniques and Practices",
-        "description": "This cluster of papers focuses on agile software development, empirical studies, requirements engineering, global software development, systematic literature reviews, project risk management, pair programming, software process improvement, user feedback, and continuous integration in the context of software engineering research.",
-        "works_count": 194122,
-        "field": "Computer Science",
-        "subfield": "Information Systems",
+        "id": "https://openalex.org/T13806",
+        "name": "Mathematical and Computational Methods",
+        "description": "This cluster of papers covers a wide range of topics related to mathematical modeling, including interpolation, partial fractions, differential equations, numerical analysis, computational mathematics, algorithms, nonlinear dynamics, and mathematical education. The papers explore applications of mathematical modeling in various fields such as physics, engineering, economics, and law.",
+        "works_count": 129491,
+        "field": "Mathematics",
+        "subfield": "Modeling and Simulation",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10970",
-        "name": "Team Dynamics and Performance",
-        "description": "This cluster of papers explores the temporal dynamics, cognitive processes, and performance outcomes of team collaboration, with a focus on shared mental models, virtual teams, transactive memory systems, and group communication. It delves into the challenges and strategies for effective teamwork in global, virtual, and distributed settings, emphasizing the importance of leadership, knowledge sharing, and cognitive diversity in enhancing team effectiveness.",
-        "works_count": 93981,
-        "field": "Psychology",
-        "subfield": "Social Psychology",
+        "id": "https://openalex.org/T11793",
+        "name": "Recreation, Leisure, Wilderness Management",
+        "description": "This cluster of papers explores the relationship between leisure activities and subjective well-being, including the constraints, involvement, and health benefits associated with various forms of recreation. It also delves into the impact of tourism and the experiences of individuals with disabilities in leisure pursuits.",
+        "works_count": 126215,
+        "field": "Business, Management and Accounting",
+        "subfield": "Tourism, Leisure and Hospitality Management",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10563",
-        "name": "Corneal surgery and disorders",
-        "description": "This cluster of papers focuses on the biomechanical properties of the cornea, with a specific emphasis on conditions such as keratoconus and related treatments like collagen crosslinking. It also covers topics such as corneal transplantation, intraocular pressure measurement, and the impact of riboflavin-ultraviolet-A treatment. Additionally, it explores advancements in refractive surgery techniques and their effects on corneal biomechanics.",
-        "works_count": 97955,
+        "id": "https://openalex.org/T14134",
+        "name": "Classical Anatomy and Histology",
+        "description": "This cluster of papers explores the evolution, usage, and controversies surrounding anatomical nomenclature, including the debate over the use of eponyms, the influence of Latin and Greek terminology, the importance of Terminologia Anatomica, and the role of histology and histochemistry in morphological analysis. It also discusses the need for global uniformity in scientific publications and highlights the challenges and inconsistencies in anatomical terminology in clinical practice.",
+        "works_count": 124667,
         "field": "Medicine",
-        "subfield": "Ophthalmology",
+        "subfield": "Anatomy",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12344",
-        "name": "Silicon Effects in Agriculture",
-        "description": "This cluster of papers explores the role of silicon in plant biology and ecology, focusing on its uptake, transport, and effects on plant stress resistance, including drought and salt tolerance, as well as its impact on phytolith formation and the biogeochemical cycle. The papers also investigate silicon's influence on alleviating heavy metal toxicity and its interactions with pathogens.",
-        "works_count": 15267,
+        "id": "https://openalex.org/T10520",
+        "name": "Mycotoxins in Agriculture and Food",
+        "description": "This cluster of papers focuses on the research and impact of mycotoxins, particularly aflatoxin, on human and animal health, food safety, regulations, detoxification methods, and the influence of climate change. It also addresses the toxicology of various mycotoxins, fungal pathogens, and the assessment of health risks associated with mycotoxin exposure.",
+        "works_count": 103074,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10544",
-        "name": "Glass properties and applications",
-        "description": "This cluster of papers covers a wide range of topics in glass science and technology, including structural analysis, optical properties, rare-earth doped materials, nuclear waste immobilization, spectroscopic studies, amorphous materials, crystal nucleation, high-resolution NMR, and fiber lasers.",
-        "works_count": 131826,
-        "field": "Materials Science",
-        "subfield": "Ceramics and Composites",
+        "id": "https://openalex.org/T10689",
+        "name": "Remote-Sensing Image Classification",
+        "description": "This cluster of papers focuses on the advances in hyperspectral image analysis, remote sensing, and classification. It covers topics such as deep learning, change detection, spectral unmixing, feature extraction, and object-based analysis for remote sensing applications.",
+        "works_count": 119225,
+        "field": "Computer Science",
+        "subfield": "Computer Vision and Pattern Recognition",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13593",
-        "name": "Viking Age and Medieval Scandinavia",
-        "description": "This cluster of papers explores various aspects of the Viking Age, including diaspora, identity, settlements, material culture, religion, and cultural exchange in Scandinavia and neighboring regions. It delves into the archaeological, historical, and cultural dimensions of this pivotal period in medieval history.",
-        "works_count": 75141,
+        "id": "https://openalex.org/T10907",
+        "name": "International Student and Expatriate Challenges",
+        "description": "This cluster of papers focuses on intercultural management within multinational organizations, exploring topics such as intercultural competence, cultural intelligence, expatriate adjustment, cross-cultural training, and the impact of international experience on individuals and organizations. It also delves into the challenges and benefits associated with international students and study abroad programs in fostering cultural sensitivity and understanding. The research emphasizes the importance of effectively navigating language diversity and developing global leadership capabilities.",
+        "works_count": 108790,
+        "field": "Social Sciences",
+        "subfield": "Communication",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12831",
+        "name": "School Health and Nursing Education",
+        "description": "This cluster of papers focuses on the comprehensive approach to promoting health in school settings, encompassing aspects such as school nursing practice, mental health support, capacity building, and creating healthy environments within schools and youth sports clubs. The research emphasizes the importance of integrating health promotion into education and addressing the diverse needs of students through a settings-based approach.",
+        "works_count": 103118,
+        "field": "Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10873",
+        "name": "Bacterial Infections and Vaccines",
+        "description": "This cluster of papers focuses on the epidemiology, pathogenesis, and clinical management of bacterial meningitis, with a specific emphasis on Neisseria meningitidis and pertussis. It covers topics such as vaccine development, outer membrane vesicles, immunity, molecular mechanisms of infection, and global epidemiology.",
+        "works_count": 96828,
+        "field": "Immunology and Microbiology",
+        "subfield": "Microbiology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10661",
+        "name": "biodegradable polymer synthesis and properties",
+        "description": "This cluster of papers focuses on the development, synthesis, properties, and applications of biodegradable polymers such as polylactic acid (PLA) and polyhydroxyalkanoates. It covers topics including sustainable polymers, tissue engineering materials, ring-opening polymerization, biomedical applications, nanocomposites, and the production of green plastics.",
+        "works_count": 96933,
+        "field": "Materials Science",
+        "subfield": "Biomaterials",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12585",
+        "name": "North African History and Literature",
+        "description": "This cluster of papers explores the complex legacy of French colonialism in North Africa, particularly focusing on Algeria. It delves into topics such as the Algerian War, colonial identity, postcolonial literature, North African history, decolonization, Berber culture, the French empire, colonial law, Amazigh activism, and memory studies.",
+        "works_count": 93333,
         "field": "Arts and Humanities",
         "subfield": "History",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11363",
-        "name": "Dental Radiography and Imaging",
-        "description": "This cluster of papers focuses on the application of Cone-Beam Computed Tomography (CBCT) in dentistry, particularly in dental imaging, radiation dosimetry, maxillofacial radiology, dental implantology, and the diagnosis and treatment of periodontal disease. It also explores the use of artificial intelligence for dental image diagnostics, anatomical landmark detection, and the impact of CBCT on third molar surgery and osteoporosis assessment.",
-        "works_count": 75698,
-        "field": "Dentistry",
-        "subfield": "Oral Surgery",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12976",
-        "name": "Magnetic and Electromagnetic Effects",
-        "description": "This cluster of papers explores the influence of magnetic fields on various biological systems, including the effects on water treatment, seed germination, plant growth, calcium carbonate precipitation, biochemical changes, irrigation water, electromagnetic stimulation, photosynthetic pigments, and soil moisture.",
-        "works_count": 13490,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Agronomy and Crop Science",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13645",
-        "name": "Thermodynamic and Structural Properties of Metals and Alloys",
-        "description": "This cluster of papers focuses on the thermodynamic and transport properties of liquid alloys, including surface tension, thermal conductivity, density, phase diagrams, superconducting state parameters, electrical resistivity, and diffusion coefficients. The research covers a wide range of alloy systems and temperature ranges, aiming to understand the behavior and characteristics of liquid alloys.",
-        "works_count": 71814,
-        "field": "Materials Science",
-        "subfield": "Metals and Alloys",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10991",
-        "name": "Game Theory and Voting Systems",
-        "description": "This cluster of papers focuses on mechanism design, matching theory, and coalition formation in economics. It explores topics such as school choice, judgment aggregation, stability in matching markets, rank aggregation methods, and the application of game theory to economic design. The papers also delve into voting procedures, the Shapley value, and the intricacies of coalition formation.",
-        "works_count": 71162,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Economics and Econometrics",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,296 +4069,299 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
+            "id": "https://openalex.org/T10733",
+            "name": "Wheat and Barley Genetics and Pathology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10434",
+            "name": "Chromosomal and Genetic Variations",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W1980195730",
+          "https://openalex.org/W2886785109",
+          "https://openalex.org/W2102222071",
+          "https://openalex.org/W2980276927"
+        ],
+        "research_question": "How are Wheat and Barley Genetics and Pathology and Chromosomal and Genetic Variations connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Wheat and Barley Genetics and Pathology and Chromosomal and Genetic Variations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10006",
-            "name": "Job Satisfaction and Organizational Behavior",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T13296",
+            "name": "Sociology, History and Politics of Sport",
+            "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W1981712955",
-          "https://openalex.org/W2137834155",
-          "https://openalex.org/W2116544216"
+          "https://openalex.org/W1963931180",
+          "https://openalex.org/W4383377649",
+          "https://openalex.org/W2336228280"
         ],
-        "research_question": "How are Team Dynamics and Performance and Job Satisfaction and Organizational Behavior connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Job Satisfaction and Organizational Behavior will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Recreation, Leisure, Wilderness Management and Sociology, History and Politics of Sport connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Recreation, Leisure, Wilderness Management and Sociology, History and Politics of Sport will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13214",
-            "name": "Powdery Mildew Fungal Diseases",
+            "id": "https://openalex.org/T10733",
+            "name": "Wheat and Barley Genetics and Pathology",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12668",
-            "name": "Yeasts and Rust Fungi Studies",
-            "field": "Immunology and Microbiology",
+            "id": "https://openalex.org/T11468",
+            "name": "Genetic Mapping and Diversity in Plants and Animals",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2176276523",
-          "https://openalex.org/W2112343742"
+          "https://openalex.org/W1980195730",
+          "https://openalex.org/W2102222071",
+          "https://openalex.org/W1568479515"
         ],
-        "research_question": "How are Powdery Mildew Fungal Diseases and Yeasts and Rust Fungi Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Powdery Mildew Fungal Diseases and Yeasts and Rust Fungi Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Wheat and Barley Genetics and Pathology and Genetic Mapping and Diversity in Plants and Animals connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Wheat and Barley Genetics and Pathology and Genetic Mapping and Diversity in Plants and Animals will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10430",
-            "name": "Software Engineering Techniques and Practices",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T13806",
+            "name": "Mathematical and Computational Methods",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10206",
-            "name": "Meta-analysis and systematic reviews",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13650",
+            "name": "Computational Physics and Python Applications",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1975675278",
-          "https://openalex.org/W2106956101"
+          "https://openalex.org/W1738124305",
+          "https://openalex.org/W2325850497"
         ],
-        "research_question": "How are Software Engineering Techniques and Practices and Meta-analysis and systematic reviews connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Software Engineering Techniques and Practices and Meta-analysis and systematic reviews will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Mathematical and Computational Methods and Computational Physics and Python Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Mathematical and Computational Methods and Computational Physics and Python Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13163",
-            "name": "Organizational Learning and Leadership",
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
             "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11998",
+            "name": "Youth Development and Social Support",
+            "field": "Psychology",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2156435103",
-          "https://openalex.org/W2116544216"
+          "https://openalex.org/W1963931180",
+          "https://openalex.org/W1999787143"
         ],
-        "research_question": "How are Team Dynamics and Performance and Organizational Learning and Leadership connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Organizational Learning and Leadership will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Recreation, Leisure, Wilderness Management and Youth Development and Social Support connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Recreation, Leisure, Wilderness Management and Youth Development and Social Support will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10314",
-            "name": "Social and Intergroup Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2118847637",
-          "https://openalex.org/W2119162261"
-        ],
-        "research_question": "How are Team Dynamics and Performance and Social and Intergroup Psychology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Social and Intergroup Psychology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10344",
-            "name": "Management and Organizational Studies",
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
             "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2103756065",
-          "https://openalex.org/W1971373602"
-        ],
-        "research_question": "How are Team Dynamics and Performance and Management and Organizational Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Management and Organizational Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T12751",
-            "name": "Leadership and Management in Organizations",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T11542",
+            "name": "Behavioral Health and Interventions",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1981712955",
-          "https://openalex.org/W2137834155"
+          "https://openalex.org/W1826164527",
+          "https://openalex.org/W2094942945"
         ],
-        "research_question": "How are Team Dynamics and Performance and Leadership and Management in Organizations connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Leadership and Management in Organizations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Recreation, Leisure, Wilderness Management and Behavioral Health and Interventions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Recreation, Leisure, Wilderness Management and Behavioral Health and Interventions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13214",
-            "name": "Powdery Mildew Fungal Diseases",
+            "id": "https://openalex.org/T10733",
+            "name": "Wheat and Barley Genetics and Pathology",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13220",
-            "name": "Plant and Fungal Interactions Research",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10140",
+            "name": "Food composition and properties",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           }
         ],
-        "coassigned_work_count": 1,
+        "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2104161044"
+          "https://openalex.org/W2161187187",
+          "https://openalex.org/W4237938708"
         ],
-        "research_question": "How are Powdery Mildew Fungal Diseases and Plant and Fungal Interactions Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Powdery Mildew Fungal Diseases and Plant and Fungal Interactions Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Wheat and Barley Genetics and Pathology and Food composition and properties connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Wheat and Barley Genetics and Pathology and Food composition and properties will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13214",
-            "name": "Powdery Mildew Fungal Diseases",
-            "field": "Agricultural and Biological Sciences",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10365",
+            "name": "Gastrointestinal motility and disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10878",
-            "name": "CRISPR and Genetic Engineering",
+            "id": "https://openalex.org/T10066",
+            "name": "Gut microbiota and health",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2612614002"
+          "https://openalex.org/W2145189896"
         ],
-        "research_question": "How are Powdery Mildew Fungal Diseases and CRISPR and Genetic Engineering connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Powdery Mildew Fungal Diseases and CRISPR and Genetic Engineering will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Gastrointestinal motility and disorders and Gut microbiota and health connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gastrointestinal motility and disorders and Gut microbiota and health will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10430",
-            "name": "Software Engineering Techniques and Practices",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T13806",
+            "name": "Mathematical and Computational Methods",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T13051",
-            "name": "Qualitative Comparative Analysis Research",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10792",
+            "name": "Matrix Theory and Algorithms",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2162739315"
+          "https://openalex.org/W1708197474"
         ],
-        "research_question": "How are Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Mathematical and Computational Methods and Matrix Theory and Algorithms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Mathematical and Computational Methods and Matrix Theory and Algorithms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10430",
-            "name": "Software Engineering Techniques and Practices",
-            "field": "Computer Science",
+            "id": "https://openalex.org/T13806",
+            "name": "Mathematical and Computational Methods",
+            "field": "Mathematics",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T14013",
-            "name": "Legal Language and Interpretation",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10928",
+            "name": "Probabilistic and Robust Engineering Design",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1744779065"
+          "https://openalex.org/W3106932903"
         ],
-        "research_question": "How are Software Engineering Techniques and Practices and Legal Language and Interpretation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Software Engineering Techniques and Practices and Legal Language and Interpretation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Mathematical and Computational Methods and Probabilistic and Robust Engineering Design connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Mathematical and Computational Methods and Probabilistic and Robust Engineering Design will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13806",
+            "name": "Mathematical and Computational Methods",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11466",
-            "name": "Innovative Education and Learning Practices",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11697",
+            "name": "Numerical Methods and Algorithms",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2156435103"
+          "https://openalex.org/W2170120409"
         ],
-        "research_question": "How are Team Dynamics and Performance and Innovative Education and Learning Practices connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Team Dynamics and Performance and Innovative Education and Learning Practices will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Mathematical and Computational Methods and Numerical Methods and Algorithms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Mathematical and Computational Methods and Numerical Methods and Algorithms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10898",
+            "name": "Pro-Environmental Behavior and Attitudes",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1826164527"
+        ],
+        "research_question": "How are Recreation, Leisure, Wilderness Management and Pro-Environmental Behavior and Attitudes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Recreation, Leisure, Wilderness Management and Pro-Environmental Behavior and Attitudes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4383,30 +4386,30 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-9b00b2a82a4bda5d",
-      "key": "https://openalex.org/T10206|https://openalex.org/T10430",
+      "id": "lead-965430de671b9fe1",
+      "key": "https://openalex.org/T10140|https://openalex.org/T10733",
       "topics": [
         {
-          "id": "https://openalex.org/T10430",
-          "name": "Software Engineering Techniques and Practices",
-          "field": "Computer Science",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10733",
+          "name": "Wheat and Barley Genetics and Pathology",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T10206",
-          "name": "Meta-analysis and systematic reviews",
-          "field": "Decision Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T10140",
+          "name": "Food composition and properties",
+          "field": "Nursing",
+          "domain": "Health Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Meta-analysis and systematic reviews associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Meta-analysis and systematic reviews; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Wheat and Barley Genetics and Pathology and Food composition and properties associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Wheat and Barley Genetics and Pathology and Food composition and properties; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1975675278",
-          "https://openalex.org/W2106956101"
+          "https://openalex.org/W2161187187",
+          "https://openalex.org/W4237938708"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
@@ -4455,30 +4458,30 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-9b00b2a82a4bda5d",
-        "key": "https://openalex.org/T10206|https://openalex.org/T10430",
+        "id": "lead-965430de671b9fe1",
+        "key": "https://openalex.org/T10140|https://openalex.org/T10733",
         "topics": [
           {
-            "id": "https://openalex.org/T10430",
-            "name": "Software Engineering Techniques and Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10733",
+            "name": "Wheat and Barley Genetics and Pathology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10206",
-            "name": "Meta-analysis and systematic reviews",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10140",
+            "name": "Food composition and properties",
+            "field": "Nursing",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Meta-analysis and systematic reviews associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Meta-analysis and systematic reviews; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Wheat and Barley Genetics and Pathology and Food composition and properties associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Wheat and Barley Genetics and Pathology and Food composition and properties; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1975675278",
-            "https://openalex.org/W2106956101"
+            "https://openalex.org/W2161187187",
+            "https://openalex.org/W4237938708"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4526,31 +4529,104 @@
         }
       },
       {
-        "id": "lead-da5d7a7c2f155452",
-        "key": "https://openalex.org/T10006|https://openalex.org/T10970",
+        "id": "lead-96e3035233c3bc77",
+        "key": "https://openalex.org/T10434|https://openalex.org/T10733",
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10733",
+            "name": "Wheat and Barley Genetics and Pathology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10006",
-            "name": "Job Satisfaction and Organizational Behavior",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10434",
+            "name": "Chromosomal and Genetic Variations",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Job Satisfaction and Organizational Behavior associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Job Satisfaction and Organizational Behavior; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Wheat and Barley Genetics and Pathology and Chromosomal and Genetic Variations associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Wheat and Barley Genetics and Pathology and Chromosomal and Genetic Variations; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W1980195730",
+            "https://openalex.org/W2886785109",
+            "https://openalex.org/W2102222071",
+            "https://openalex.org/W2980276927"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7107,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-30a7e27933e237e7",
+        "key": "https://openalex.org/T10733|https://openalex.org/T11468",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10733",
+            "name": "Wheat and Barley Genetics and Pathology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11468",
+            "name": "Genetic Mapping and Diversity in Plants and Animals",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Wheat and Barley Genetics and Pathology and Genetic Mapping and Diversity in Plants and Animals associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Wheat and Barley Genetics and Pathology and Genetic Mapping and Diversity in Plants and Animals; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W1981712955",
-            "https://openalex.org/W2137834155",
-            "https://openalex.org/W2116544216"
+            "https://openalex.org/W1980195730",
+            "https://openalex.org/W2102222071",
+            "https://openalex.org/W1568479515"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4598,29 +4674,101 @@
         }
       },
       {
-        "id": "lead-587f52223f5e90c4",
-        "key": "https://openalex.org/T10430|https://openalex.org/T13051",
+        "id": "lead-8fec4a80a3bbbba8",
+        "key": "https://openalex.org/T11793|https://openalex.org/T13296",
         "topics": [
           {
-            "id": "https://openalex.org/T10430",
-            "name": "Software Engineering Techniques and Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T13051",
-            "name": "Qualitative Comparative Analysis Research",
+            "id": "https://openalex.org/T13296",
+            "name": "Sociology, History and Politics of Sport",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Qualitative Comparative Analysis Research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Recreation, Leisure, Wilderness Management and Sociology, History and Politics of Sport associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Recreation, Leisure, Wilderness Management and Sociology, History and Politics of Sport; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W1963931180",
+            "https://openalex.org/W4383377649",
+            "https://openalex.org/W2336228280"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-d80328481feae14f",
+        "key": "https://openalex.org/T10066|https://openalex.org/T10365",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10365",
+            "name": "Gastrointestinal motility and disorders",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10066",
+            "name": "Gut microbiota and health",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Gastrointestinal motility and disorders and Gut microbiota and health associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Gastrointestinal motility and disorders and Gut microbiota and health; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2162739315"
+            "https://openalex.org/W2145189896"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4668,29 +4816,29 @@
         }
       },
       {
-        "id": "lead-c1f4ab1c55ba7627",
-        "key": "https://openalex.org/T10430|https://openalex.org/T14013",
+        "id": "lead-bae166f1e3cdd250",
+        "key": "https://openalex.org/T10898|https://openalex.org/T11793",
         "topics": [
           {
-            "id": "https://openalex.org/T10430",
-            "name": "Software Engineering Techniques and Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T14013",
-            "name": "Legal Language and Interpretation",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10898",
+            "name": "Pro-Environmental Behavior and Attitudes",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Software Engineering Techniques and Practices and Legal Language and Interpretation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Software Engineering Techniques and Practices and Legal Language and Interpretation; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Recreation, Leisure, Wilderness Management and Pro-Environmental Behavior and Attitudes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Recreation, Leisure, Wilderness Management and Pro-Environmental Behavior and Attitudes; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1744779065"
+            "https://openalex.org/W1826164527"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4738,30 +4886,30 @@
         }
       },
       {
-        "id": "lead-56af56336ff127cf",
-        "key": "https://openalex.org/T10314|https://openalex.org/T10970",
+        "id": "lead-f420feee4c18e7e4",
+        "key": "https://openalex.org/T11542|https://openalex.org/T11793",
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10314",
-            "name": "Social and Intergroup Psychology",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T11542",
+            "name": "Behavioral Health and Interventions",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Social and Intergroup Psychology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Social and Intergroup Psychology; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Recreation, Leisure, Wilderness Management and Behavioral Health and Interventions associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Recreation, Leisure, Wilderness Management and Behavioral Health and Interventions; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2118847637",
-            "https://openalex.org/W2119162261"
+            "https://openalex.org/W1826164527",
+            "https://openalex.org/W2094942945"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4809,172 +4957,30 @@
         }
       },
       {
-        "id": "lead-33c724388278aa34",
-        "key": "https://openalex.org/T10344|https://openalex.org/T10970",
+        "id": "lead-fca11a0d3afa2af1",
+        "key": "https://openalex.org/T11793|https://openalex.org/T11998",
         "topics": [
           {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
+            "id": "https://openalex.org/T11793",
+            "name": "Recreation, Leisure, Wilderness Management",
+            "field": "Business, Management and Accounting",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10344",
-            "name": "Management and Organizational Studies",
-            "field": "Business, Management and Accounting",
+            "id": "https://openalex.org/T11998",
+            "name": "Youth Development and Social Support",
+            "field": "Psychology",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Management and Organizational Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Management and Organizational Studies; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Recreation, Leisure, Wilderness Management and Youth Development and Social Support associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Recreation, Leisure, Wilderness Management and Youth Development and Social Support; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2103756065",
-            "https://openalex.org/W1971373602"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-b9b4fc4416698df1",
-        "key": "https://openalex.org/T10970|https://openalex.org/T12751",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12751",
-            "name": "Leadership and Management in Organizations",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Leadership and Management in Organizations associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Leadership and Management in Organizations; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W1981712955",
-            "https://openalex.org/W2137834155"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-dc2fae0c956755c9",
-        "key": "https://openalex.org/T10970|https://openalex.org/T13163",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10970",
-            "name": "Team Dynamics and Performance",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13163",
-            "name": "Organizational Learning and Leadership",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Team Dynamics and Performance and Organizational Learning and Leadership associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Team Dynamics and Performance and Organizational Learning and Leadership; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2156435103",
-            "https://openalex.org/W2116544216"
+            "https://openalex.org/W1963931180",
+            "https://openalex.org/W1999787143"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5023,8 +5029,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 94,
-      "distinct_hypothesis_keys_seen": 1016,
+      "cycles_completed": 95,
+      "distinct_hypothesis_keys_seen": 1028,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8413,44 +8419,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8479,29 +8457,6 @@
         "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
-        "id": "gbif",
-        "name": "Global Biodiversity Information Facility",
-        "domains": [
-          "biology",
-          "ecology",
-          "biodiversity",
-          "environment"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "species",
-          "occurrence",
-          "wildlife",
-          "plants",
-          "animals"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.gbif.org/v1/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
-      },
-      {
         "id": "openalex",
         "name": "OpenAlex",
         "domains": [
@@ -8523,6 +8478,34 @@
         "auth_required": false,
         "integration_status": "active_literature_only",
         "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
         "id": "zenodo",
@@ -8565,17 +8548,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "life_expectancy",
+        "infant_mortality",
         "urban_population"
       ],
-      "priority_score": 0.9941,
+      "priority_score": 0.9892,
       "selected_labels": [
-        "Life expectancy at birth (years)",
+        "Infant mortality (per 1,000 live births)",
         "Urban population (% of total)"
       ],
-      "selection_score": 0.142014,
+      "selection_score": 0.141314,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8584,8 +8567,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 118,
-    "next_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 119,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
