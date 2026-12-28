@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261228T081451Z",
-  "started_at": "2026-12-28T08:14:26.402973+00:00",
-  "completed_at": "2026-12-28T08:14:51.241149+00:00",
+  "run_id": "20261228T191320Z",
+  "started_at": "2026-12-28T19:12:38.845677+00:00",
+  "completed_at": "2026-12-28T19:13:20.064290+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-28T08:14:26.402973+00:00",
+      "retrieved_at": "2026-12-28T19:12:38.845677+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290047484,
-      "2022": 253906317,
-      "2021": 241950753,
-      "2020": 214947459,
-      "2019": 187109053,
-      "2018": 161085554,
-      "2017": 154190133,
-      "2016": 141226175,
-      "2015": 114213410,
-      "2014": 106929447,
-      "2013": 91837714,
-      "2012": 83589530,
-      "2011": 71365256,
-      "2010": 65503995,
-      "2009": 56732314,
-      "2008": 49352327,
-      "2007": 45524924,
-      "2006": 40599090,
-      "2005": 38090884,
-      "2004": 34089246,
-      "2003": 30681226,
-      "2002": 28832198,
-      "2001": 26216538,
-      "2000": 25617959
+      "2023": 290049849,
+      "2022": 253908819,
+      "2021": 241951747,
+      "2020": 214947768,
+      "2019": 187115859,
+      "2018": 161086961,
+      "2017": 154191618,
+      "2016": 141228428,
+      "2015": 114215030,
+      "2014": 106934823,
+      "2013": 91839776,
+      "2012": 83590999,
+      "2011": 71368754,
+      "2010": 65506218,
+      "2009": 56734419,
+      "2008": 49354068,
+      "2007": 45526785,
+      "2006": 40601887,
+      "2005": 38092567,
+      "2004": 34091472,
+      "2003": 30684991,
+      "2002": 28833892,
+      "2001": 26216792,
+      "2000": 25618233
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 59,
+    "new_topics_in_sample": 51,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10684",
-        "name": "Acute Kidney Injury Research",
-        "description": "This cluster of papers focuses on the management, outcomes, and biomarkers of acute kidney injury (AKI), including its association with critical care, sepsis, chronic kidney disease, and contrast-induced nephropathy. The papers also discuss the use of hemodialysis and the prognosis of patients with AKI.",
-        "works_count": 116941,
+        "id": "https://openalex.org/T10035",
+        "name": "Phytochemicals and Antioxidant Activities",
+        "description": "This cluster of papers focuses on the role of antioxidants, free radicals, and polyphenols in human health and disease. It covers topics such as oxidative stress, cancer prevention, bioavailability of dietary supplements, and the significance of phenolic compounds in nutrition. The research explores the potential benefits of antioxidants in combating oxidative stress-related conditions and their impact on human health.",
+        "works_count": 129025,
         "field": "Medicine",
-        "subfield": "Nephrology",
+        "subfield": "Biochemistry (medical)",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12867",
-        "name": "Advanced Biosensing Techniques and Applications",
-        "description": "This cluster of papers focuses on the development, applications, and optimization of protein microarray technology for high-throughput analysis, multiplexed assays, and functional proteomics. It covers topics such as antibody arrays, immobilization strategies, cytokine measurement, proteome chips, small molecule microarrays, and their use in diagnostic assays.",
-        "works_count": 24883,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
+        "id": "https://openalex.org/T10429",
+        "name": "EEG and Brain-Computer Interfaces",
+        "description": "This cluster of papers focuses on the development and application of Brain-Computer Interfaces (BCIs) in neuroscience and medicine. It covers topics such as EEG analysis, neuroprosthetics, BCI technology, motor imagery, epilepsy detection, cortical control, neural ensemble physiology, BCI communication, and deep learning for EEG decoding.",
+        "works_count": 134718,
+        "field": "Neuroscience",
+        "subfield": "Cognitive Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11937",
-        "name": "Research Data Management Practices",
-        "description": "This cluster of papers revolves around the practices, challenges, and opportunities of data sharing and stewardship in scientific research. It covers topics such as open science, research data management, data reuse, metadata, ecology, digital repositories, FAIR principles, and data citation.",
-        "works_count": 286414,
-        "field": "Computer Science",
-        "subfield": "Information Systems",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10557",
-        "name": "Social Media and Politics",
-        "description": "This cluster of papers explores the impact of digital media, particularly social media, on public discourse, political participation, and the concept of deliberative democracy. It delves into topics such as the digital divide, online communication, civic engagement, and the role of information technology in shaping the public sphere.",
-        "works_count": 86129,
-        "field": "Social Sciences",
-        "subfield": "Communication",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11117",
-        "name": "Drug-Induced Adverse Reactions",
-        "description": "This cluster of papers focuses on hypersensitivity reactions to various drugs and medications, including the role of specific HLA genotypes such as HLA-B*5701, HLA-B*1502, and HLA-B*5801 in predicting severe cutaneous adverse reactions like Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis. The cluster also covers topics related to drug-induced hypersensitivity syndrome (DIHS), delayed drug hypersensitivity reactions, and the use of genetic screening to prevent abacavir hypersensitivity reactions.",
-        "works_count": 98498,
-        "field": "Medicine",
-        "subfield": "Pharmacology (medical)",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13095",
-        "name": "Plant-based Medicinal Research",
-        "description": "This cluster of papers explores the pharmacology, toxicity, and potential therapeutic effects of Aconitum alkaloids, particularly in the context of Traditional Chinese Medicine. It covers topics such as the phytochemistry, pharmacokinetics, cardiotoxicity, and anticancer effects of these alkaloids, as well as their metabolism and potential for herbal poisoning.",
-        "works_count": 10543,
-        "field": "Pharmacology, Toxicology and Pharmaceutics",
-        "subfield": "Pharmacology",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11056",
-        "name": "Physiological and biochemical adaptations",
-        "description": "This cluster of papers explores the metabolic theory of ecology and the impacts of climate change on organisms, focusing on topics such as metabolic rate, temperature effects, physiological adaptation, thermal tolerance, and evolutionary responses to environmental stressors.",
-        "works_count": 106996,
+        "id": "https://openalex.org/T13654",
+        "name": "Urban Planning and Landscape Design",
+        "description": "This cluster of papers explores the concept of ecological wisdom and its application in urban planning and design, with a focus on sustainability, ecosystem services, and socio-ecological practice. It delves into the works of influential figures like Patrick Geddes and Ian McHarg, while also examining real-world examples such as the Dujiangyan Irrigation Scheme and the implications of COVID-19 on urban resilience. The cluster emphasizes the integration of ecological knowledge and practical wisdom in managing urban and natural ecosystems.",
+        "works_count": 103298,
         "field": "Environmental Science",
-        "subfield": "Ecology",
+        "subfield": "Management, Monitoring, Policy and Law",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11059",
-        "name": "Market Dynamics and Volatility",
-        "description": "This cluster of papers focuses on the impact of oil price shocks on the global economy, including the stock market, volatility spillovers, commodity markets, and the macroeconomic effects of economic policy uncertainty. It explores the role of financialization, speculation, and monetary policy in shaping the response to oil price fluctuations.",
-        "works_count": 84878,
+        "id": "https://openalex.org/T10391",
+        "name": "Healthcare Policy and Management",
+        "description": "This cluster of papers focuses on the economics of health care systems and policies, including topics such as health care spending, insurance markets, Medicare spending, the medical home model, accountable care organizations, health insurance coverage, health care utilization, welfare economics, regional variations in health care, and the role of primary care.",
+        "works_count": 239457,
         "field": "Economics, Econometrics and Finance",
         "subfield": "Economics and Econometrics",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T10890",
-        "name": "Trypanosoma species research and implications",
-        "description": "This cluster of papers covers a wide range of topics related to Chagas disease, including the epidemiology, genomics, treatment, and control strategies. It discusses the causative agent Trypanosoma cruzi, the impact of Chagas disease in Latin America and non-endemic countries, as well as the challenges of drug resistance and the development of new therapies. Additionally, it explores the clinical aspects such as cardiomyopathy and provides insights into the molecular mechanisms underlying the disease.",
-        "works_count": 82452,
+        "id": "https://openalex.org/T11069",
+        "name": "Testicular diseases and treatments",
+        "description": "This cluster of papers focuses on testicular germ cell tumors, covering topics such as diagnosis, treatment, long-term survival, chemotherapy, risk factors, and genetic aspects. It also explores complications, including cardiovascular disease, associated with the treatment of testicular cancer.",
+        "works_count": 66286,
         "field": "Medicine",
-        "subfield": "Epidemiology",
+        "subfield": "Surgery",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12835",
-        "name": "FOXO transcription factor regulation",
-        "description": "This cluster of papers focuses on the regulation and diverse functions of FoxO transcription factors, including their roles in cell cycle regulation, response to oxidative stress, metabolism, apoptosis, cancer development and therapy, aging, DNA repair, and insulin signaling.",
-        "works_count": 4381,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Molecular Biology",
+        "id": "https://openalex.org/T10918",
+        "name": "Memory Processes and Influences",
+        "description": "This cluster of papers explores the neural mechanisms underlying memory retrieval, including the roles of recollection and familiarity, metacognitive processes, emotional memory, and the testing effect. It also delves into the phenomena of forgetting and false memories.",
+        "works_count": 104389,
+        "field": "Neuroscience",
+        "subfield": "Cognitive Neuroscience",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10040",
-        "name": "Adaptive Control of Nonlinear Systems",
-        "description": "This cluster of papers focuses on advanced control and stabilization techniques for robotic systems, particularly emphasizing adaptive control, sliding mode control, disturbance observer-based control, and finite-time stability in the context of nonlinear systems. The applications range from quadrotors and aerial vehicles to robotic manipulators, with a strong emphasis on addressing uncertainties and disturbances in the control process.",
-        "works_count": 82080,
-        "field": "Engineering",
-        "subfield": "Control and Systems Engineering",
+        "id": "https://openalex.org/T10388",
+        "name": "Advanced Steganography and Watermarking Techniques",
+        "description": "This cluster of papers focuses on digital watermarking techniques, including reversible data embedding, steganography, image authentication, and robust hashing. It explores methods for information embedding in digital images, utilizing deep learning approaches, and addressing spatial domain challenges.",
+        "works_count": 82293,
+        "field": "Computer Science",
+        "subfield": "Computer Vision and Pattern Recognition",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T12884",
-        "name": "Educational Assessment and Pedagogy",
-        "description": "This cluster of papers focuses on the alignment of curriculum, educational objectives, assessment, and instruction, with a particular emphasis on the application and revision of Bloom's Taxonomy. It explores strategies for improving learning outcomes, teaching effectiveness, and the integration of standards into educational practices.",
-        "works_count": 81904,
-        "field": "Social Sciences",
-        "subfield": "Education",
+        "id": "https://openalex.org/T13823",
+        "name": "Religious and Theological Studies",
+        "description": "This cluster of papers explores the interplay between religion, theology, and social dynamics, with a focus on liberation theology, Catholicism in Latin America, ethics, education, and philosophy. It delves into the impact of religious beliefs on societal structures and individual behavior, particularly within the context of Latin American culture.",
+        "works_count": 147923,
+        "field": "Arts and Humanities",
+        "subfield": "Religious studies",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11139",
+        "name": "Gout, Hyperuricemia, Uric Acid",
+        "description": "This cluster of papers explores the role of uric acid in cardiovascular and renal health, focusing on its association with hyperuricemia, gout, hypertension, endothelial dysfunction, and metabolic syndrome. The papers also discuss the impact of xanthine oxidase inhibitors and the inflammatory pathways related to uric acid.",
+        "works_count": 64689,
+        "field": "Medicine",
+        "subfield": "Nephrology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11510",
+        "name": "Reproductive System and Pregnancy",
+        "description": "This cluster of papers explores the immunological mechanisms involved in pregnancy, focusing on the interactions at the fetal-maternal interface, including the roles of decidual NK cells, regulatory T cells, HLA-G, and the Th1/Th2 paradigm. It delves into topics such as implantation, recurrent pregnancy loss, maternal-fetal tolerance, and endometrial receptivity.",
+        "works_count": 63564,
+        "field": "Immunology and Microbiology",
+        "subfield": "Immunology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10243",
+        "name": "Statistical Methods and Bayesian Inference",
+        "description": "This cluster of papers focuses on various statistical methods and models for handling missing data in research, including multiple imputation, Bayesian modeling, generalized linear models, longitudinal data analysis, and sensitivity analysis. It covers topics such as model complexity, simulation studies, and the application of these methods in different fields. The cluster also discusses the challenges and best practices for analyzing datasets with missing values.",
+        "works_count": 75171,
+        "field": "Mathematics",
+        "subfield": "Statistics and Probability",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T14160",
+        "name": "Water management and technologies",
+        "description": "This cluster of papers explores the evolution and historical development of water management, wastewater technologies, and urban water supply systems in ancient civilizations. It focuses on the use of qanats, sustainable management practices in arid regions, and the development of hydro-technologies such as irrigation systems. The papers also discuss the challenges and opportunities for sustainable water management in historical contexts.",
+        "works_count": 68728,
+        "field": "Arts and Humanities",
+        "subfield": "History",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,302 +4069,298 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11986",
-            "name": "Scientific Computing and Data Management",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 5,
-        "example_work_ids": [
-          "https://openalex.org/W2093274439",
-          "https://openalex.org/W2944434778",
-          "https://openalex.org/W2302501749",
-          "https://openalex.org/W2795038878",
-          "https://openalex.org/W2116041602"
-        ],
-        "research_question": "How are Research Data Management Practices and Scientific Computing and Data Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Research Data Management Practices and Scientific Computing and Data Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12867",
-            "name": "Advanced Biosensing Techniques and Applications",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11016",
-            "name": "Monoclonal and Polyclonal Antibodies Research",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2002983094",
-          "https://openalex.org/W2087062084",
-          "https://openalex.org/W4251824554"
-        ],
-        "research_question": "How are Advanced Biosensing Techniques and Applications and Monoclonal and Polyclonal Antibodies Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Biosensing Techniques and Applications and Monoclonal and Polyclonal Antibodies Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10350",
-            "name": "Electronic Health Records Systems",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2093274439",
-          "https://openalex.org/W2944434778",
-          "https://openalex.org/W2083927153"
-        ],
-        "research_question": "How are Research Data Management Practices and Electronic Health Records Systems connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Research Data Management Practices and Electronic Health Records Systems will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10684",
-            "name": "Acute Kidney Injury Research",
+            "id": "https://openalex.org/T10035",
+            "name": "Phytochemicals and Antioxidant Activities",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12429",
-            "name": "Chemotherapy-induced organ toxicity mitigation",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T13013",
+            "name": "Free Radicals and Antioxidants",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W2026274122",
-          "https://openalex.org/W2141559993"
+          "https://openalex.org/W1559903407",
+          "https://openalex.org/W2086959952",
+          "https://openalex.org/W1998936301",
+          "https://openalex.org/W2072348601"
         ],
-        "research_question": "How are Acute Kidney Injury Research and Chemotherapy-induced organ toxicity mitigation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Acute Kidney Injury Research and Chemotherapy-induced organ toxicity mitigation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Phytochemicals and Antioxidant Activities and Free Radicals and Antioxidants connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Phytochemicals and Antioxidant Activities and Free Radicals and Antioxidants will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12867",
-            "name": "Advanced Biosensing Techniques and Applications",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11314",
-            "name": "Clinical Laboratory Practices and Quality Control",
+            "id": "https://openalex.org/T11707",
+            "name": "Gaze Tracking and Assistive Technology",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2106006415",
+          "https://openalex.org/W2559463885",
+          "https://openalex.org/W2114512489"
+        ],
+        "research_question": "How are EEG and Brain-Computer Interfaces and Gaze Tracking and Assistive Technology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between EEG and Brain-Computer Interfaces and Gaze Tracking and Assistive Technology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14358",
+            "name": "Healthcare Quality and Satisfaction",
             "field": "Health Professions",
             "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2002983094",
-          "https://openalex.org/W4251824554"
+          "https://openalex.org/W2068155640",
+          "https://openalex.org/W4252823809"
         ],
-        "research_question": "How are Advanced Biosensing Techniques and Applications and Clinical Laboratory Practices and Quality Control connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Biosensing Techniques and Applications and Clinical Laboratory Practices and Quality Control will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Healthcare Policy and Management and Healthcare Quality and Satisfaction connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare Policy and Management and Healthcare Quality and Satisfaction will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12867",
-            "name": "Advanced Biosensing Techniques and Applications",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10519",
-            "name": "Advanced Proteomics Techniques and Applications",
-            "field": "Chemistry",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T14186",
+            "name": "Healthcare Systems and Practices",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1647597862",
-          "https://openalex.org/W4233751197"
+          "https://openalex.org/W2164510796",
+          "https://openalex.org/W2009312581"
         ],
-        "research_question": "How are Advanced Biosensing Techniques and Applications and Advanced Proteomics Techniques and Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Biosensing Techniques and Applications and Advanced Proteomics Techniques and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Healthcare Policy and Management and Healthcare Systems and Practices connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare Policy and Management and Healthcare Systems and Practices will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13633",
+            "name": "Public Health and Social Inequalities",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W4244527176",
+          "https://openalex.org/W4252823809"
+        ],
+        "research_question": "How are Healthcare Policy and Management and Public Health and Social Inequalities connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare Policy and Management and Public Health and Social Inequalities will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11531",
+            "name": "Healthcare Systems and Reforms",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W1951106586",
+          "https://openalex.org/W2077268598"
+        ],
+        "research_question": "How are Healthcare Policy and Management and Healthcare Systems and Reforms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare Policy and Management and Healthcare Systems and Reforms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12871",
+            "name": "Healthcare Quality and Management",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W1951106586",
+          "https://openalex.org/W2009312581"
+        ],
+        "research_question": "How are Healthcare Policy and Management and Healthcare Quality and Management connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Healthcare Policy and Management and Healthcare Quality and Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11447",
+            "name": "Blind Source Separation Techniques",
             "field": "Computer Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14201",
-            "name": "Data Analysis and Archiving",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2302501749",
-          "https://openalex.org/W2083927153"
-        ],
-        "research_question": "How are Research Data Management Practices and Data Analysis and Archiving connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Research Data Management Practices and Data Analysis and Archiving will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10557",
-            "name": "Social Media and Politics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12592",
-            "name": "Opinion Dynamics and Social Influence",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2033198212",
-          "https://openalex.org/W2152284345"
-        ],
-        "research_question": "How are Social Media and Politics and Opinion Dynamics and Social Influence connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Social Media and Politics and Opinion Dynamics and Social Influence will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10557",
-            "name": "Social Media and Politics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10064",
-            "name": "Complex Network Analysis Techniques",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2033198212",
-          "https://openalex.org/W2152284345"
-        ],
-        "research_question": "How are Social Media and Politics and Complex Network Analysis Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Social Media and Politics and Complex Network Analysis Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12867",
-            "name": "Advanced Biosensing Techniques and Applications",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10212",
-            "name": "Electrochemical sensors and biosensors",
-            "field": "Chemistry",
             "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2072594154"
+          "https://openalex.org/W2128495200"
         ],
-        "research_question": "How are Advanced Biosensing Techniques and Applications and Electrochemical sensors and biosensors connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Advanced Biosensing Techniques and Applications and Electrochemical sensors and biosensors will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are EEG and Brain-Computer Interfaces and Blind Source Separation Techniques connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between EEG and Brain-Computer Interfaces and Blind Source Separation Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10211",
-            "name": "Computational Drug Discovery Methods",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T14411",
+            "name": "Undergraduate Neuroscience Education and Research",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W3097145107"
+          "https://openalex.org/W2166073443"
         ],
-        "research_question": "How are Research Data Management Practices and Computational Drug Discovery Methods connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Research Data Management Practices and Computational Drug Discovery Methods will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are EEG and Brain-Computer Interfaces and Undergraduate Neuroscience Education and Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between EEG and Brain-Computer Interfaces and Undergraduate Neuroscience Education and Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11710",
-            "name": "Biomedical Text Mining and Ontologies",
+            "id": "https://openalex.org/T13500",
+            "name": "Probability and Statistical Research",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2135894974"
+        ],
+        "research_question": "How are EEG and Brain-Computer Interfaces and Probability and Statistical Research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between EEG and Brain-Computer Interfaces and Probability and Statistical Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13141",
+            "name": "Statistical Methods and Applications",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2135894974"
+        ],
+        "research_question": "How are EEG and Brain-Computer Interfaces and Statistical Methods and Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between EEG and Brain-Computer Interfaces and Statistical Methods and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11021",
+            "name": "ECG Monitoring and Analysis",
             "field": "Medicine",
             "domain": "Health Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W3097145107"
+          "https://openalex.org/W2008060633"
         ],
-        "research_question": "How are Research Data Management Practices and Biomedical Text Mining and Ontologies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Research Data Management Practices and Biomedical Text Mining and Ontologies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are EEG and Brain-Computer Interfaces and ECG Monitoring and Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between EEG and Brain-Computer Interfaces and ECG Monitoring and Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4387,45 +4383,44 @@
       "reviewer"
     ],
     "candidate_leads_generated": 22,
-    "new_candidate_leads": 12,
+    "new_candidate_leads": 11,
     "selected_next_investigation": {
-      "id": "lead-d38bea2d92162057",
-      "key": "https://openalex.org/T11937|https://openalex.org/T11986",
+      "id": "lead-5be8bfaa8769ed89",
+      "key": "https://openalex.org/T10035|https://openalex.org/T13013",
       "topics": [
         {
-          "id": "https://openalex.org/T11937",
-          "name": "Research Data Management Practices",
-          "field": "Computer Science",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T10035",
+          "name": "Phytochemicals and Antioxidant Activities",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T11986",
-          "name": "Scientific Computing and Data Management",
-          "field": "Decision Sciences",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T13013",
+          "name": "Free Radicals and Antioxidants",
+          "field": "Chemistry",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Research Data Management Practices and Scientific Computing and Data Management associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Research Data Management Practices and Scientific Computing and Data Management; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Phytochemicals and Antioxidant Activities and Free Radicals and Antioxidants associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Phytochemicals and Antioxidant Activities and Free Radicals and Antioxidants; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W2093274439",
-          "https://openalex.org/W2944434778",
-          "https://openalex.org/W2302501749",
-          "https://openalex.org/W2795038878",
-          "https://openalex.org/W2116041602"
+          "https://openalex.org/W1559903407",
+          "https://openalex.org/W2086959952",
+          "https://openalex.org/W1998936301",
+          "https://openalex.org/W2072348601"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7677,
+      "priority_score": 0.7557,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.529,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4464,43 +4459,42 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-d38bea2d92162057",
-        "key": "https://openalex.org/T11937|https://openalex.org/T11986",
+        "id": "lead-5be8bfaa8769ed89",
+        "key": "https://openalex.org/T10035|https://openalex.org/T13013",
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10035",
+            "name": "Phytochemicals and Antioxidant Activities",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11986",
-            "name": "Scientific Computing and Data Management",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13013",
+            "name": "Free Radicals and Antioxidants",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Research Data Management Practices and Scientific Computing and Data Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Research Data Management Practices and Scientific Computing and Data Management; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Phytochemicals and Antioxidant Activities and Free Radicals and Antioxidants associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Phytochemicals and Antioxidant Activities and Free Radicals and Antioxidants; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 5,
+          "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W2093274439",
-            "https://openalex.org/W2944434778",
-            "https://openalex.org/W2302501749",
-            "https://openalex.org/W2795038878",
-            "https://openalex.org/W2116041602"
+            "https://openalex.org/W1559903407",
+            "https://openalex.org/W2086959952",
+            "https://openalex.org/W1998936301",
+            "https://openalex.org/W2072348601"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7677,
+        "priority_score": 0.7557,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.589,
+          "literature_signal": 0.529,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4538,31 +4532,31 @@
         }
       },
       {
-        "id": "lead-ed3800d81471c03f",
-        "key": "https://openalex.org/T10350|https://openalex.org/T11937",
+        "id": "lead-4492d2ea153c3fc5",
+        "key": "https://openalex.org/T10429|https://openalex.org/T11707",
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10350",
-            "name": "Electronic Health Records Systems",
-            "field": "Health Professions",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11707",
+            "name": "Gaze Tracking and Assistive Technology",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Research Data Management Practices and Electronic Health Records Systems associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Research Data Management Practices and Electronic Health Records Systems; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are EEG and Brain-Computer Interfaces and Gaze Tracking and Assistive Technology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between EEG and Brain-Computer Interfaces and Gaze Tracking and Assistive Technology; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2093274439",
-            "https://openalex.org/W2944434778",
-            "https://openalex.org/W2083927153"
+            "https://openalex.org/W2106006415",
+            "https://openalex.org/W2559463885",
+            "https://openalex.org/W2114512489"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4610,243 +4604,30 @@
         }
       },
       {
-        "id": "lead-eaeb5640b08b0c49",
-        "key": "https://openalex.org/T10064|https://openalex.org/T10557",
+        "id": "lead-4464441506d934ee",
+        "key": "https://openalex.org/T10391|https://openalex.org/T11531",
         "topics": [
           {
-            "id": "https://openalex.org/T10557",
-            "name": "Social Media and Politics",
-            "field": "Social Sciences",
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10064",
-            "name": "Complex Network Analysis Techniques",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Social Media and Politics and Complex Network Analysis Techniques associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Social Media and Politics and Complex Network Analysis Techniques; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2033198212",
-            "https://openalex.org/W2152284345"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-cc2b192892d28a84",
-        "key": "https://openalex.org/T10519|https://openalex.org/T12867",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12867",
-            "name": "Advanced Biosensing Techniques and Applications",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10519",
-            "name": "Advanced Proteomics Techniques and Applications",
-            "field": "Chemistry",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Advanced Biosensing Techniques and Applications and Advanced Proteomics Techniques and Applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Advanced Biosensing Techniques and Applications and Advanced Proteomics Techniques and Applications; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W1647597862",
-            "https://openalex.org/W4233751197"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-d00969c8664fb1a8",
-        "key": "https://openalex.org/T10557|https://openalex.org/T12592",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10557",
-            "name": "Social Media and Politics",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12592",
-            "name": "Opinion Dynamics and Social Influence",
-            "field": "Physics and Astronomy",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Social Media and Politics and Opinion Dynamics and Social Influence associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Social Media and Politics and Opinion Dynamics and Social Influence; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2033198212",
-            "https://openalex.org/W2152284345"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-8a6f7f21cf12905e",
-        "key": "https://openalex.org/T10684|https://openalex.org/T12429",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10684",
-            "name": "Acute Kidney Injury Research",
+            "id": "https://openalex.org/T11531",
+            "name": "Healthcare Systems and Reforms",
             "field": "Medicine",
             "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12429",
-            "name": "Chemotherapy-induced organ toxicity mitigation",
-            "field": "Pharmacology, Toxicology and Pharmaceutics",
-            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Acute Kidney Injury Research and Chemotherapy-induced organ toxicity mitigation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Acute Kidney Injury Research and Chemotherapy-induced organ toxicity mitigation; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Healthcare Policy and Management and Healthcare Systems and Reforms associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare Policy and Management and Healthcare Systems and Reforms; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2026274122",
-            "https://openalex.org/W2141559993"
+            "https://openalex.org/W1951106586",
+            "https://openalex.org/W2077268598"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4894,30 +4675,101 @@
         }
       },
       {
-        "id": "lead-ca11f472642151c1",
-        "key": "https://openalex.org/T11314|https://openalex.org/T12867",
+        "id": "lead-14b16e3fedae2571",
+        "key": "https://openalex.org/T10391|https://openalex.org/T14186",
         "topics": [
           {
-            "id": "https://openalex.org/T12867",
-            "name": "Advanced Biosensing Techniques and Applications",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T11314",
-            "name": "Clinical Laboratory Practices and Quality Control",
+            "id": "https://openalex.org/T14186",
+            "name": "Healthcare Systems and Practices",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Healthcare Policy and Management and Healthcare Systems and Practices associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare Policy and Management and Healthcare Systems and Practices; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2164510796",
+            "https://openalex.org/W2009312581"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-a9b32dafdde1bae0",
+        "key": "https://openalex.org/T10391|https://openalex.org/T14358",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10391",
+            "name": "Healthcare Policy and Management",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14358",
+            "name": "Healthcare Quality and Satisfaction",
             "field": "Health Professions",
             "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Advanced Biosensing Techniques and Applications and Clinical Laboratory Practices and Quality Control associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Advanced Biosensing Techniques and Applications and Clinical Laboratory Practices and Quality Control; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Healthcare Policy and Management and Healthcare Quality and Satisfaction associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Healthcare Policy and Management and Healthcare Quality and Satisfaction; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2002983094",
-            "https://openalex.org/W4251824554"
+            "https://openalex.org/W2068155640",
+            "https://openalex.org/W4252823809"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4965,40 +4817,179 @@
         }
       },
       {
-        "id": "lead-8e6f894aff2d88fb",
-        "key": "https://openalex.org/T11937|https://openalex.org/T14201",
+        "id": "lead-8da0b3769ddaa5b3",
+        "key": "https://openalex.org/T10429|https://openalex.org/T11021",
         "topics": [
           {
-            "id": "https://openalex.org/T11937",
-            "name": "Research Data Management Practices",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T14201",
-            "name": "Data Analysis and Archiving",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11021",
+            "name": "ECG Monitoring and Analysis",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Research Data Management Practices and Data Analysis and Archiving associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Research Data Management Practices and Data Analysis and Archiving; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are EEG and Brain-Computer Interfaces and ECG Monitoring and Analysis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between EEG and Brain-Computer Interfaces and ECG Monitoring and Analysis; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2302501749",
-            "https://openalex.org/W2083927153"
+            "https://openalex.org/W2008060633"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-21f840403f3639d2",
+        "key": "https://openalex.org/T10429|https://openalex.org/T11447",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11447",
+            "name": "Blind Source Separation Techniques",
+            "field": "Computer Science",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are EEG and Brain-Computer Interfaces and Blind Source Separation Techniques associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between EEG and Brain-Computer Interfaces and Blind Source Separation Techniques; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2128495200"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-e0ecb3cb2d62b542",
+        "key": "https://openalex.org/T10429|https://openalex.org/T13141",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10429",
+            "name": "EEG and Brain-Computer Interfaces",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13141",
+            "name": "Statistical Methods and Applications",
+            "field": "Mathematics",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are EEG and Brain-Computer Interfaces and Statistical Methods and Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between EEG and Brain-Computer Interfaces and Statistical Methods and Applications; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2135894974"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6955,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -5037,8 +5028,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 99,
-      "distinct_hypothesis_keys_seen": 1075,
+      "cycles_completed": 100,
+      "distinct_hypothesis_keys_seen": 1086,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8427,14 +8418,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Life expectancy at birth (years) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8463,6 +8454,57 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
+      },
+      {
+        "id": "our_world_in_data",
+        "name": "Our World in Data",
+        "domains": [
+          "biology",
+          "public_health",
+          "climate",
+          "energy",
+          "economics",
+          "demography",
+          "agriculture"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "health",
+          "climate change",
+          "energy",
+          "agriculture",
+          "population",
+          "education"
+        ],
+        "access": "public_downloads_and_apis",
+        "endpoint": "https://ourworldindata.org/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "gbif",
+        "name": "Global Biodiversity Information Facility",
+        "domains": [
+          "biology",
+          "ecology",
+          "biodiversity",
+          "environment"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "species",
+          "occurrence",
+          "wildlife",
+          "plants",
+          "animals"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.gbif.org/v1/",
+        "auth_required": false,
+        "integration_status": "catalogued",
+        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
       },
       {
         "id": "openalex",
@@ -8519,47 +8561,47 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "query_url": "https://api.openalex.org/works?search=%22Life+expectancy+at+birth+%28years%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
     "results": [
       {
-        "title": "Health Expenditures, Health Infrastructure and Health Status in SAARC Countries: A Panel Data Analysis",
-        "year": 2022,
+        "title": "Guinea: Background Appendices",
+        "year": 1995,
         "type": "article",
-        "doi": "https://doi.org/10.1177/02560909221113382",
-        "openalex_id": "https://openalex.org/W4292714787",
-        "cited_by_count": 10
+        "doi": "https://doi.org/10.5089/9781451815887.002",
+        "openalex_id": "https://openalex.org/W4251447449",
+        "cited_by_count": 0
       },
       {
-        "title": "Pakistan: Spending Needs for Reaching Sustainable Development Goals (SDGs)",
-        "year": 2021,
-        "type": "article",
-        "doi": "https://doi.org/10.5089/9781513582399.001",
-        "openalex_id": "https://openalex.org/W4251605660",
-        "cited_by_count": 49
-      },
-      {
-        "title": "Calculation of Flood Risk Index for Yeşilırmak Basin-Turkey",
-        "year": 2019,
-        "type": "article",
-        "doi": "https://doi.org/10.30897/ijegeo.661533",
-        "openalex_id": "https://openalex.org/W2996388701",
-        "cited_by_count": 27
-      },
-      {
-        "title": "Cities, health and well-being: methodology for an international analysis",
-        "year": 2011,
-        "type": "conference-paper",
+        "title": "Is Human Development Index (HDI) a reflector of quality of air? a comparative study on developed and developing countries",
+        "year": 2014,
+        "type": "preprint",
         "doi": null,
-        "openalex_id": "https://openalex.org/W2288434922",
-        "cited_by_count": 4
+        "openalex_id": "https://openalex.org/W1495062917",
+        "cited_by_count": 5
       },
       {
-        "title": "Public Spending and Outcomes: Does Governance Matter?",
-        "year": 2002,
-        "type": "report",
-        "doi": "https://doi.org/10.1596/1813-9450-2840",
-        "openalex_id": "https://openalex.org/W3124544936",
-        "cited_by_count": 169
+        "title": "A Linear Regression Analysis of Factors Affecting Social Determinants of Health Indicators",
+        "year": 2025,
+        "type": "article",
+        "doi": "https://doi.org/10.47895/amp.vi0.6790",
+        "openalex_id": "https://openalex.org/W4410047673",
+        "cited_by_count": 1
+      },
+      {
+        "title": "Social, Economic and Environmental Determinants of Life Expectancy in Nigeria",
+        "year": 2024,
+        "type": "article",
+        "doi": "https://doi.org/10.56279/ter.v14i1.175",
+        "openalex_id": "https://openalex.org/W4401018809",
+        "cited_by_count": 9
+      },
+      {
+        "title": "Human development index in a context of human development: Review on the western Balkans countries",
+        "year": 2020,
+        "type": "article",
+        "doi": "https://doi.org/10.1002/brb3.1755",
+        "openalex_id": "https://openalex.org/W3047671339",
+        "cited_by_count": 123
       }
     ],
     "failure": null,
@@ -8569,17 +8611,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
+        "life_expectancy",
         "literacy"
       ],
-      "priority_score": 0.9571,
+      "priority_score": 0.9568,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
+        "Life expectancy at birth (years)",
         "Adult literacy rate (%)"
       ],
-      "selection_score": 0.136729,
+      "selection_score": 0.136686,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Life expectancy at birth (years) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8588,8 +8630,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 123,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 124,
+    "next_question": "Does the association between Life expectancy at birth (years) and Adult literacy rate (%) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
