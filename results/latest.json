@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261229T110649Z",
-  "started_at": "2026-12-29T11:06:19.334023+00:00",
-  "completed_at": "2026-12-29T11:06:49.054215+00:00",
+  "run_id": "20261229T185317Z",
+  "started_at": "2026-12-29T18:52:52.489883+00:00",
+  "completed_at": "2026-12-29T18:53:17.936633+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-29T11:06:19.334023+00:00",
+      "retrieved_at": "2026-12-29T18:52:52.489883+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290050616,
-      "2022": 253908943,
-      "2021": 241951977,
-      "2020": 214947906,
-      "2019": 187116396,
-      "2018": 161087152,
-      "2017": 154192045,
-      "2016": 141228764,
-      "2015": 114215341,
-      "2014": 106935058,
-      "2013": 91839892,
-      "2012": 83601372,
-      "2011": 71368696,
-      "2010": 65506238,
-      "2009": 56734618,
-      "2008": 49354212,
-      "2007": 45526851,
-      "2006": 40602057,
-      "2005": 38093047,
-      "2004": 34091635,
-      "2003": 30685002,
-      "2002": 28834058,
-      "2001": 26216854,
-      "2000": 25618249
+      "2023": 290058065,
+      "2022": 253915057,
+      "2021": 241956861,
+      "2020": 214951429,
+      "2019": 187121737,
+      "2018": 161092324,
+      "2017": 154197921,
+      "2016": 141233705,
+      "2015": 114219625,
+      "2014": 106938553,
+      "2013": 91842518,
+      "2012": 83603384,
+      "2011": 71371546,
+      "2010": 65508118,
+      "2009": 56736248,
+      "2008": 49355238,
+      "2007": 45527606,
+      "2006": 40602589,
+      "2005": 38093259,
+      "2004": 34091763,
+      "2003": 30685100,
+      "2002": 28834071,
+      "2001": 26216863,
+      "2000": 25618259
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 53,
+    "new_topics_in_sample": 54,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T13533",
-        "name": "Medical Case Reports and Studies",
-        "description": "This cluster of papers covers a wide range of topics in medical research and practice, including toxicology, physiology, public health, diabetes complications, aging, cardiovascular disease, endocrinology, renal function, and neurological disorders. The papers reflect advancements in understanding and addressing various medical conditions and diseases.",
-        "works_count": 70666,
+        "id": "https://openalex.org/T10576",
+        "name": "Opioid Use Disorder Treatment",
+        "description": "This cluster of papers focuses on the opioid epidemic in the United States, covering topics such as opioid prescribing guidelines, chronic pain management, opioid overdose, addiction treatment, prescription opioids, mortality risk, substance use disorders, abuse and dependence, medication-assisted therapy, and the public health crisis associated with opioid misuse.",
+        "works_count": 93408,
         "field": "Medicine",
-        "subfield": "Internal Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12770",
-        "name": "Amino Acid Enzymes and Metabolism",
-        "description": "This cluster of papers explores the transport, metabolism, and physiological roles of amino acids, with a focus on D-serine, NMDA receptor function, and their implications in neurological disorders such as schizophrenia. It also delves into the role of amino acid transporters in cancer, metabolic disorders, and neuronal function.",
-        "works_count": 53505,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Biochemistry",
+        "id": "https://openalex.org/T11528",
+        "name": "Lichen and fungal ecology",
+        "description": "This cluster of papers focuses on the symbiotic relationships between lichens, fungi, and algae, their role as bioindicators of air pollution, the production and biological activities of lichen secondary metabolites, phylogenetic analyses of lichen-forming fungi, and the impact of lichens on ecological processes. The research covers topics such as biomonitoring, ecological impacts, and the diversity and function of lichen symbioses.",
+        "works_count": 244681,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Ecology, Evolution, Behavior and Systematics",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T11595",
-        "name": "Textile materials and evaluations",
-        "description": "This cluster of papers focuses on the science of clothing comfort and textile properties, including moisture management, thermal properties, wicking mechanisms, and the influence of fiber properties on fabric comfort. It also explores the application of artificial intelligence in fabric testing and the engineering of knitted fabrics for improved heat transfer.",
-        "works_count": 133377,
-        "field": "Materials Science",
-        "subfield": "Polymers and Plastics",
+        "id": "https://openalex.org/T11323",
+        "name": "Gamma-ray bursts and supernovae",
+        "description": "This cluster of papers explores the connections between gamma-ray bursts, supernovae, neutron stars, kilonova, and nucleosynthesis. It covers topics such as the physics of gamma-ray bursts, progenitors of core-collapse supernovae, electromagnetic counterparts of compact object mergers, and the association of gamma-ray bursts with supernovae. The cluster also delves into the impact of high-mass stars, gravitational waves, and type Ia supernovae on cosmic explosions.",
+        "works_count": 100898,
+        "field": "Physics and Astronomy",
+        "subfield": "Astronomy and Astrophysics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10609",
-        "name": "Digital Marketing and Social Media",
-        "description": "This cluster of papers explores the impact of social media on consumer behavior, focusing on electronic word-of-mouth, consumer engagement, online reviews, brand communities, influencer marketing, customer relationship management, online branding, user-generated content, and marketing analytics. It delves into the motivations and consequences of consumer interactions in virtual communities and the role of social media in shaping brand perceptions and purchase intentions.",
-        "works_count": 276137,
-        "field": "Business, Management and Accounting",
-        "subfield": "Marketing",
+        "id": "https://openalex.org/T11648",
+        "name": "Diaspora, migration, transnational identity",
+        "description": "This cluster of papers explores the complex dynamics of transnational diasporas, migration, and citizenship, with a focus on the interconnectedness of individuals and communities across borders. It delves into topics such as transnational social fields, immigrant incorporation, diasporic identities, and the impact of globalization on ethnic communities. The papers also examine the role of social networks, political transnationalism, and the redefinition of state boundaries in the context of migration.",
+        "works_count": 153196,
+        "field": "Social Sciences",
+        "subfield": "Demography",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11738",
-        "name": "Ultrasound in Clinical Applications",
-        "description": "This cluster of papers focuses on the role of lung ultrasound, particularly in critical care settings, for diagnosing conditions such as pneumothorax, pulmonary edema, and COVID-19 pneumonia. It also explores the use of point-of-care ultrasonography and echocardiography in emergency and intensive care, as well as its integration into medical education.",
-        "works_count": 61721,
+        "id": "https://openalex.org/T10866",
+        "name": "Nutritional Studies and Diet",
+        "description": "This cluster of papers explores the role of the Mediterranean Diet in influencing various health outcomes, including cardiovascular disease, chronic inflammation, cancer prevention, and metabolic syndrome. It also delves into the assessment of dietary patterns, chronic disease risk, and diet quality using methods such as the Healthy Eating Index and nutritional epidemiology. The research emphasizes the impact of dietary factors on overall health and the potential benefits of adhering to a Mediterranean-style diet.",
+        "works_count": 81526,
         "field": "Medicine",
-        "subfield": "Critical Care and Intensive Care Medicine",
+        "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T14195",
-        "name": "Plant Names and Ethnobotany",
-        "description": "This cluster of papers covers a wide range of topics related to plant names, ethnobotany, and botanical history. It includes discussions on common names, scientific names, eponyms, synonyms, and the etymology of plant names. The cluster also explores the cultural significance of plants, their use in traditional medicine, and the conservation of biodiversity linked to traditional knowledge.",
-        "works_count": 49216,
+        "id": "https://openalex.org/T12093",
+        "name": "Greenhouse Technology and Climate Control",
+        "description": "This cluster of papers focuses on the dynamic modeling and simulation of plant architecture, growth, and environmental control in greenhouses. It covers topics such as functional–structural plant modelling, computational fluid dynamics for greenhouse climate control, virtual plants, solar energy utilization in greenhouses, crop photosynthesis, L-systems modeling for plant architecture, microclimate simulation, and the use of renewable energy in agriculture.",
+        "works_count": 44815,
         "field": "Agricultural and Biological Sciences",
         "subfield": "Plant Science",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10374",
-        "name": "Advanced Graph Theory Research",
-        "description": "This cluster of papers represents advances in graph theory and algorithms, focusing on topics such as parameterized complexity, fixed-parameter algorithms, constraint satisfaction problems, treewidth, kernelization, complexity classification, approximation algorithms, and homomorphism. The papers cover a wide range of algorithmic applications and theoretical developments in the field of graph theory.",
-        "works_count": 100608,
-        "field": "Computer Science",
-        "subfield": "Computational Theory and Mathematics",
+        "id": "https://openalex.org/T11220",
+        "name": "Water Systems and Optimization",
+        "description": "This cluster of papers focuses on the design, management, and optimization of water distribution networks. It covers topics such as leak detection, resilience analysis, pipe friction modeling, sensor placement, genetic algorithms, transient flow analysis, infrastructure condition assessment, and pressure control in water distribution systems.",
+        "works_count": 94544,
+        "field": "Engineering",
+        "subfield": "Civil and Structural Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10349",
-        "name": "Migration and Labor Dynamics",
-        "description": "This cluster of papers explores the complex dynamics of migration networks, including the impacts of immigration on labor markets, the role of remittances in development, the formation and influence of transnational families, and the effects of brain drain. It also delves into topics such as social networks, human capital, gender aspects of migration, and the broader implications of globalization.",
-        "works_count": 161916,
-        "field": "Social Sciences",
-        "subfield": "Sociology and Political Science",
+        "id": "https://openalex.org/T11058",
+        "name": "Ethics in Business and Education",
+        "description": "This cluster of papers explores the complex landscape of ethical decision making in organizations, delving into topics such as moral identity, business ethics, whistleblowing, organizational culture, and the influence of cultural values. It investigates the role of social cognitive theory, corporate ethics, and the impact of professional education on ethical behavior.",
+        "works_count": 104492,
+        "field": "Business, Management and Accounting",
+        "subfield": "Organizational Behavior and Human Resource Management",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11364",
-        "name": "Cholangiocarcinoma and Gallbladder Cancer Studies",
-        "description": "This cluster of papers focuses on the diagnosis, management, epidemiology, and therapeutic strategies for cholangiocarcinoma, including intrahepatic and hilar cholangiocarcinoma. It covers topics such as surgical management, molecular pathology, and prognostic factors. The papers also discuss the increasing incidence and mortality of biliary tract cancers, as well as emerging targeted therapies.",
-        "works_count": 61605,
+        "id": "https://openalex.org/T13883",
+        "name": "Child and Adolescent Health",
+        "description": "This cluster of papers explores the evolution and challenges of child health services in Europe, focusing on pediatrics, community health, advocacy, primary care, health equity, and public health. It emphasizes the importance of training in addressing social determinants and children's rights to achieve better healthcare systems for children.",
+        "works_count": 78467,
         "field": "Medicine",
-        "subfield": "Surgery",
+        "subfield": "Pediatrics, Perinatology and Child Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T14144",
-        "name": "Neurological Disease Mechanisms and Treatments",
-        "description": "This cluster of papers focuses on chronic cerebral hypoperfusion and its association with neurodegenerative diseases, vascular cognitive impairment, white matter lesions, and oxidative stress. The research includes experimental models, glial activation, memory impairment, and the neuroprotective effects of various compounds.",
-        "works_count": 17471,
-        "field": "Neuroscience",
-        "subfield": "Neurology",
+        "id": "https://openalex.org/T11559",
+        "name": "Retinoids in leukemia and cellular processes",
+        "description": "This cluster of papers explores the role of retinoic acid in various biological processes, including its involvement in acute promyelocytic leukemia, gene expression regulation, vitamin A metabolism, and embryonic development. It also discusses the interaction of retinoic acid with nuclear receptors such as RXR, the use of arsenic trioxide in treatment, and the potential for differentiation therapy.",
+        "works_count": 31861,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10191",
-        "name": "Robotics and Sensor-Based Localization",
-        "description": "This cluster of papers focuses on Simultaneous Localization and Mapping (SLAM) techniques, including visual odometry, 3D mapping, and graph optimization for mobile robots and autonomous systems. It covers various aspects such as monocular SLAM, RGB-D cameras, point cloud processing, and real-time implementation for accurate localization and mapping.",
-        "works_count": 84066,
-        "field": "Computer Science",
-        "subfield": "Computer Vision and Pattern Recognition",
+        "id": "https://openalex.org/T11177",
+        "name": "Spectroscopy and Quantum Chemical Studies",
+        "description": "This cluster of papers explores the role of quantum coherence in photosynthetic energy transfer, as well as its effects on energy migration, ion interactions, hydrogen bonding, and vibrational dynamics in aqueous systems. The research also delves into the impact of ions on surface interfaces and the behavior of molecular systems under quantum coherence.",
+        "works_count": 81893,
+        "field": "Physics and Astronomy",
+        "subfield": "Atomic and Molecular Physics, and Optics",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11857",
-        "name": "Archaeology of Roman Hispania and Gaul",
-        "description": "This cluster of papers covers a wide range of topics related to the archaeology of the Iberian Peninsula, including the Iron Age, Romanization, Celtic culture, Phoenician influence, numismatics, religious practices, settlement patterns, and cultural exchange. The papers explore the ancient history and material culture of the region, shedding light on its diverse and complex past.",
-        "works_count": 119724,
-        "field": "Arts and Humanities",
-        "subfield": "Archeology (arts and humanities)",
+        "id": "https://openalex.org/T10357",
+        "name": "Efficiency Analysis Using DEA",
+        "description": "This cluster of papers focuses on the analysis of efficiency, productivity growth, and resource allocation in various sectors such as production processes, energy, banking, healthcare, and education. The papers employ methods like Data Envelopment Analysis (DEA) and non-parametric frontier models to measure technical, environmental, and energy efficiency, as well as to evaluate the performance of different organizations and industries.",
+        "works_count": 93869,
+        "field": "Decision Sciences",
+        "subfield": "Management Science and Operations Research",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,297 +4069,191 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10609",
-            "name": "Digital Marketing and Social Media",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13745",
-            "name": "Media and Digital Communication",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11643",
+            "name": "Building materials and conservation",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W2121001699",
-          "https://openalex.org/W2093425966"
+          "https://openalex.org/W3014860336",
+          "https://openalex.org/W2088075286",
+          "https://openalex.org/W4302561796",
+          "https://openalex.org/W1993922625"
         ],
-        "research_question": "How are Digital Marketing and Social Media and Media and Digital Communication connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital Marketing and Social Media and Media and Digital Communication will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Lichen and fungal ecology and Building materials and conservation connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Lichen and fungal ecology and Building materials and conservation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10609",
-            "name": "Digital Marketing and Social Media",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12863",
-            "name": "Web and Library Services",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T13128",
+            "name": "Chromatography in Natural Products",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W2121001699",
-          "https://openalex.org/W2149142441"
+          "https://openalex.org/W2015853961",
+          "https://openalex.org/W1993922625"
         ],
-        "research_question": "How are Digital Marketing and Social Media and Web and Library Services connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital Marketing and Social Media and Web and Library Services will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Lichen and fungal ecology and Chromatography in Natural Products connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Lichen and fungal ecology and Chromatography in Natural Products will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11595",
-            "name": "Textile materials and evaluations",
-            "field": "Materials Science",
+            "id": "https://openalex.org/T11323",
+            "name": "Gamma-ray bursts and supernovae",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T10219",
-            "name": "Mechanical Behavior of Composites",
+            "id": "https://openalex.org/T10173",
+            "name": "Computational Fluid Dynamics and Aerodynamics",
             "field": "Engineering",
             "domain": "Physical Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W167708618",
-          "https://openalex.org/W4233706875"
+          "https://openalex.org/W1978574709"
         ],
-        "research_question": "How are Textile materials and evaluations and Mechanical Behavior of Composites connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Textile materials and evaluations and Mechanical Behavior of Composites will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Gamma-ray bursts and supernovae and Computational Fluid Dynamics and Aerodynamics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Gamma-ray bursts and supernovae and Computational Fluid Dynamics and Aerodynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11595",
-            "name": "Textile materials and evaluations",
-            "field": "Materials Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13316",
-            "name": "Crafts, Textile, and Design",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W167708618",
-          "https://openalex.org/W438292335"
-        ],
-        "research_question": "How are Textile materials and evaluations and Crafts, Textile, and Design connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Textile materials and evaluations and Crafts, Textile, and Design will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12770",
-            "name": "Amino Acid Enzymes and Metabolism",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10152",
-            "name": "Animal Nutrition and Physiology",
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1997975781"
-        ],
-        "research_question": "How are Amino Acid Enzymes and Metabolism and Animal Nutrition and Physiology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Amino Acid Enzymes and Metabolism and Animal Nutrition and Physiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12770",
-            "name": "Amino Acid Enzymes and Metabolism",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11399",
-            "name": "Muscle metabolism and nutrition",
-            "field": "Nursing",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1997975781"
-        ],
-        "research_question": "How are Amino Acid Enzymes and Metabolism and Muscle metabolism and nutrition connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Amino Acid Enzymes and Metabolism and Muscle metabolism and nutrition will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12770",
-            "name": "Amino Acid Enzymes and Metabolism",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10155",
-            "name": "Nitric Oxide and Endothelin Effects",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2419604885"
-        ],
-        "research_question": "How are Amino Acid Enzymes and Metabolism and Nitric Oxide and Endothelin Effects connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Amino Acid Enzymes and Metabolism and Nitric Oxide and Endothelin Effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10609",
-            "name": "Digital Marketing and Social Media",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12028",
-            "name": "Knowledge Management and Sharing",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2167325287"
-        ],
-        "research_question": "How are Digital Marketing and Social Media and Knowledge Management and Sharing connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital Marketing and Social Media and Knowledge Management and Sharing will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10609",
-            "name": "Digital Marketing and Social Media",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11121",
-            "name": "Public Relations and Crisis Communication",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2093425966"
-        ],
-        "research_question": "How are Digital Marketing and Social Media and Public Relations and Crisis Communication connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Digital Marketing and Social Media and Public Relations and Crisis Communication will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T13533",
-            "name": "Medical Case Reports and Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12990",
-            "name": "Medical History and Innovations",
+            "id": "https://openalex.org/T11212",
+            "name": "Cultural Heritage Materials Analysis",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W72074516"
+          "https://openalex.org/W3014860336"
         ],
-        "research_question": "How are Medical Case Reports and Studies and Medical History and Innovations connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Medical Case Reports and Studies and Medical History and Innovations will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Lichen and fungal ecology and Cultural Heritage Materials Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Lichen and fungal ecology and Cultural Heritage Materials Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T13533",
-            "name": "Medical Case Reports and Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12854",
-            "name": "Neurology and Historical Studies",
-            "field": "Neuroscience",
+            "id": "https://openalex.org/T10303",
+            "name": "Photosynthetic Processes and Mechanisms",
+            "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2313558220"
+          "https://openalex.org/W1971070487"
         ],
-        "research_question": "How are Medical Case Reports and Studies and Neurology and Historical Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Medical Case Reports and Studies and Neurology and Historical Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Lichen and fungal ecology and Photosynthetic Processes and Mechanisms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Lichen and fungal ecology and Photosynthetic Processes and Mechanisms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11595",
-            "name": "Textile materials and evaluations",
-            "field": "Materials Science",
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10252",
+            "name": "Microbial Natural Products and Biosynthesis",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W2015853961"
+        ],
+        "research_question": "How are Lichen and fungal ecology and Microbial Natural Products and Biosynthesis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Lichen and fungal ecology and Microbial Natural Products and Biosynthesis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10447",
+            "name": "Environmental Toxicology and Ecotoxicology",
+            "field": "Environmental Science",
             "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12514",
-            "name": "Fashion and Cultural Textiles",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2094946091"
+          "https://openalex.org/W2088075286"
         ],
-        "research_question": "How are Textile materials and evaluations and Fashion and Cultural Textiles connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Textile materials and evaluations and Fashion and Cultural Textiles will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Lichen and fungal ecology and Environmental Toxicology and Ecotoxicology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Lichen and fungal ecology and Environmental Toxicology and Ecotoxicology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
     ],
-    "dataset_candidates": [],
+    "dataset_candidates": [
+      {
+        "id": "25762098",
+        "title": "Residual classical exposure in post-quantum TLS migration: code and data",
+        "description": "<p>Code, raw records and analysis scripts for the article \"Residual Classical Exposure in Post-Quantum TLS Migration: Measurement, Model and Connection-Drain Policies\" (M. Alfarajat, M. Al-Essa and O. Almanaseer, unpublished working manuscript, not submitted to any journal or conference, 2026).</p>\n<p>The article labels every byte of a TLS connection by the key exchanges its traffic secrets derive from, models the classical byte fraction after a rollout of the hybrid group X25519MLKEM768, and compares connection-drain policies. This record holds:</p>\n<ul>\n<li>the Go testbed (four TLS 1.3 / HTT",
+        "publication_date": "2026-12-29",
+        "doi": "10.5281/zenodo.25762098",
+        "resource_type": "dataset",
+        "license": "cc-by-4.0",
+        "url": "https://zenodo.org/records/25762098",
+        "matched_topic": "Diaspora, migration, transnational identity",
+        "source": "Zenodo",
+        "status": "metadata_candidate_not_yet_validated"
+      }
+    ],
     "metadata_only": true,
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
@@ -4376,43 +4270,45 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 22,
-    "new_candidate_leads": 11,
+    "candidate_leads_generated": 17,
+    "new_candidate_leads": 7,
     "selected_next_investigation": {
-      "id": "lead-29a43c3b5aa45533",
-      "key": "https://openalex.org/T11595|https://openalex.org/T13316",
+      "id": "lead-d16d45e3818c9d06",
+      "key": "https://openalex.org/T11528|https://openalex.org/T11643",
       "topics": [
         {
-          "id": "https://openalex.org/T11595",
-          "name": "Textile materials and evaluations",
-          "field": "Materials Science",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T11528",
+          "name": "Lichen and fungal ecology",
+          "field": "Agricultural and Biological Sciences",
+          "domain": "Life Sciences"
         },
         {
-          "id": "https://openalex.org/T13316",
-          "name": "Crafts, Textile, and Design",
-          "field": "Arts and Humanities",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T11643",
+          "name": "Building materials and conservation",
+          "field": "Earth and Planetary Sciences",
+          "domain": "Physical Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Textile materials and evaluations and Crafts, Textile, and Design associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Textile materials and evaluations and Crafts, Textile, and Design; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Building materials and conservation associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Building materials and conservation; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 4,
         "example_work_ids": [
-          "https://openalex.org/W167708618",
-          "https://openalex.org/W438292335"
+          "https://openalex.org/W3014860336",
+          "https://openalex.org/W2088075286",
+          "https://openalex.org/W4302561796",
+          "https://openalex.org/W1993922625"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7222,
+      "priority_score": 0.7557,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.361,
+        "literature_signal": 0.529,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4451,30 +4347,180 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-29a43c3b5aa45533",
-        "key": "https://openalex.org/T11595|https://openalex.org/T13316",
+        "id": "lead-d16d45e3818c9d06",
+        "key": "https://openalex.org/T11528|https://openalex.org/T11643",
         "topics": [
           {
-            "id": "https://openalex.org/T11595",
-            "name": "Textile materials and evaluations",
-            "field": "Materials Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13316",
-            "name": "Crafts, Textile, and Design",
+            "id": "https://openalex.org/T11643",
+            "name": "Building materials and conservation",
+            "field": "Earth and Planetary Sciences",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Building materials and conservation associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Building materials and conservation; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 4,
+          "example_work_ids": [
+            "https://openalex.org/W3014860336",
+            "https://openalex.org/W2088075286",
+            "https://openalex.org/W4302561796",
+            "https://openalex.org/W1993922625"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7557,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.529,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-ac6c6c7114191186",
+        "key": "https://openalex.org/T11212|https://openalex.org/T11528",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11212",
+            "name": "Cultural Heritage Materials Analysis",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Textile materials and evaluations and Crafts, Textile, and Design associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Textile materials and evaluations and Crafts, Textile, and Design; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Cultural Heritage Materials Analysis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Cultural Heritage Materials Analysis; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W3014860336"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [
+          {
+            "title": "Residual classical exposure in post-quantum TLS migration: code and data",
+            "url": "https://zenodo.org/records/25762098",
+            "licence": "cc-by-4.0",
+            "status": "metadata_only_unvalidated"
+          }
+        ],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.733,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.5,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-fa20e82a09b00f70",
+        "key": "https://openalex.org/T11528|https://openalex.org/T13128",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13128",
+            "name": "Chromatography in Natural Products",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Chromatography in Natural Products associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Chromatography in Natural Products; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W167708618",
-            "https://openalex.org/W438292335"
+            "https://openalex.org/W2015853961",
+            "https://openalex.org/W1993922625"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4522,29 +4568,29 @@
         }
       },
       {
-        "id": "lead-2131d8dd2178a6e3",
-        "key": "https://openalex.org/T10155|https://openalex.org/T12770",
+        "id": "lead-b4480405cd218822",
+        "key": "https://openalex.org/T10447|https://openalex.org/T11528",
         "topics": [
           {
-            "id": "https://openalex.org/T12770",
-            "name": "Amino Acid Enzymes and Metabolism",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10155",
-            "name": "Nitric Oxide and Endothelin Effects",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T10447",
+            "name": "Environmental Toxicology and Ecotoxicology",
+            "field": "Environmental Science",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Amino Acid Enzymes and Metabolism and Nitric Oxide and Endothelin Effects associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Amino Acid Enzymes and Metabolism and Nitric Oxide and Endothelin Effects; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Environmental Toxicology and Ecotoxicology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Environmental Toxicology and Ecotoxicology; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2419604885"
+            "https://openalex.org/W2088075286"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4592,250 +4638,39 @@
         }
       },
       {
-        "id": "lead-deca222c89518798",
-        "key": "https://openalex.org/T11399|https://openalex.org/T12770",
+        "id": "lead-c8004dabdbe6d415",
+        "key": "https://openalex.org/T10173|https://openalex.org/T11323",
         "topics": [
           {
-            "id": "https://openalex.org/T12770",
-            "name": "Amino Acid Enzymes and Metabolism",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11399",
-            "name": "Muscle metabolism and nutrition",
-            "field": "Nursing",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Amino Acid Enzymes and Metabolism and Muscle metabolism and nutrition associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Amino Acid Enzymes and Metabolism and Muscle metabolism and nutrition; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W1997975781"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-529a8afaf2dd9616",
-        "key": "https://openalex.org/T11595|https://openalex.org/T12514",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11595",
-            "name": "Textile materials and evaluations",
-            "field": "Materials Science",
+            "id": "https://openalex.org/T11323",
+            "name": "Gamma-ray bursts and supernovae",
+            "field": "Physics and Astronomy",
             "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T12514",
-            "name": "Fashion and Cultural Textiles",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Textile materials and evaluations and Fashion and Cultural Textiles associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Textile materials and evaluations and Fashion and Cultural Textiles; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2094946091"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-fd7989a7e80e7581",
-        "key": "https://openalex.org/T12990|https://openalex.org/T13533",
-        "topics": [
-          {
-            "id": "https://openalex.org/T13533",
-            "name": "Medical Case Reports and Studies",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12990",
-            "name": "Medical History and Innovations",
-            "field": "Arts and Humanities",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Medical Case Reports and Studies and Medical History and Innovations associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Medical Case Reports and Studies and Medical History and Innovations; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W72074516"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-64e806f0e84f6d45",
-        "key": "https://openalex.org/T10219|https://openalex.org/T11595",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11595",
-            "name": "Textile materials and evaluations",
-            "field": "Materials Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10219",
-            "name": "Mechanical Behavior of Composites",
+            "id": "https://openalex.org/T10173",
+            "name": "Computational Fluid Dynamics and Aerodynamics",
             "field": "Engineering",
             "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Textile materials and evaluations and Mechanical Behavior of Composites associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Textile materials and evaluations and Mechanical Behavior of Composites; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Gamma-ray bursts and supernovae and Computational Fluid Dynamics and Aerodynamics associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Gamma-ray bursts and supernovae and Computational Fluid Dynamics and Aerodynamics; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W167708618",
-            "https://openalex.org/W4233706875"
+            "https://openalex.org/W1978574709"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4873,40 +4708,39 @@
         }
       },
       {
-        "id": "lead-ecc2921e5a1e6c05",
-        "key": "https://openalex.org/T10609|https://openalex.org/T12863",
+        "id": "lead-12d578831c464c4e",
+        "key": "https://openalex.org/T10252|https://openalex.org/T11528",
         "topics": [
           {
-            "id": "https://openalex.org/T10609",
-            "name": "Digital Marketing and Social Media",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T12863",
-            "name": "Web and Library Services",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10252",
+            "name": "Microbial Natural Products and Biosynthesis",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Digital Marketing and Social Media and Web and Library Services associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Digital Marketing and Social Media and Web and Library Services; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Microbial Natural Products and Biosynthesis associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Microbial Natural Products and Biosynthesis; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2121001699",
-            "https://openalex.org/W2149142441"
+            "https://openalex.org/W2015853961"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4944,40 +4778,105 @@
         }
       },
       {
-        "id": "lead-a19199d1c6a25804",
-        "key": "https://openalex.org/T10609|https://openalex.org/T13745",
+        "id": "lead-681ea825a0d75d80",
+        "key": "https://openalex.org/T10303|https://openalex.org/T11528",
         "topics": [
           {
-            "id": "https://openalex.org/T10609",
-            "name": "Digital Marketing and Social Media",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11528",
+            "name": "Lichen and fungal ecology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T13745",
-            "name": "Media and Digital Communication",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10303",
+            "name": "Photosynthetic Processes and Mechanisms",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Digital Marketing and Social Media and Media and Digital Communication associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Digital Marketing and Social Media and Media and Digital Communication; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Lichen and fungal ecology and Photosynthetic Processes and Mechanisms associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Lichen and fungal ecology and Photosynthetic Processes and Mechanisms; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2121001699",
-            "https://openalex.org/W2093425966"
+            "https://openalex.org/W1971070487"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "quant-96f51a764b8910f5",
+        "key": "quant:gdp_per_capita|health_spending",
+        "topics": [
+          {
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          },
+          {
+            "name": "Current health expenditure per capita (US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          }
+        ],
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
+        "literature_signal": {
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
+        "priority_components": {
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -5016,17 +4915,24 @@
       }
     ],
     "memory": {
-      "cycles_completed": 102,
-      "distinct_hypothesis_keys_seen": 1109,
+      "cycles_completed": 103,
+      "distinct_hypothesis_keys_seen": 1116,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
     "empirical_data_screening": {
       "provider": "Zenodo",
-      "datasets_attempted": 0,
+      "datasets_attempted": 1,
       "datasets_analysed": 0,
       "results": [],
-      "failures": [],
+      "failures": [
+        {
+          "dataset_id": "25762098",
+          "stage": "retrieval_or_analysis",
+          "error_type": "ValueError",
+          "reason": "No small CSV/TSV file eligible for automatic screening"
+        }
+      ],
       "policy": {
         "licences_allowlisted": [
           "cc-by-2.0",
@@ -8406,16 +8312,39 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "domains": [
+          "all_sciences",
+          "physics",
+          "biology",
+          "psychology",
+          "economics",
+          "computer_science"
+        ],
+        "kind": "literature",
+        "keywords": [
+          "scholarly articles",
+          "research papers",
+          "scientific literature"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.openalex.org/",
+        "auth_required": false,
+        "integration_status": "active_literature_only",
+        "notes": "Scholarly metadata search; not currently ingested as research observations."
+      },
       {
         "id": "world_bank_wdi",
         "name": "World Bank World Development Indicators",
@@ -8442,80 +8371,6 @@
         "auth_required": false,
         "integration_status": "active",
         "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
-      {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
-      {
-        "id": "gbif",
-        "name": "Global Biodiversity Information Facility",
-        "domains": [
-          "biology",
-          "ecology",
-          "biodiversity",
-          "environment"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "species",
-          "occurrence",
-          "wildlife",
-          "plants",
-          "animals"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.gbif.org/v1/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Occurrence data; coordinate uncertainty, sampling bias, and record-level licences matter."
-      },
-      {
-        "id": "openalex",
-        "name": "OpenAlex",
-        "domains": [
-          "all_sciences",
-          "physics",
-          "biology",
-          "psychology",
-          "economics",
-          "computer_science"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "scholarly articles",
-          "research papers",
-          "scientific literature"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.openalex.org/",
-        "auth_required": false,
-        "integration_status": "active_literature_only",
-        "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
         "id": "zenodo",
@@ -8558,17 +8413,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "life_expectancy",
+        "gdp_per_capita",
         "unemployment"
       ],
-      "priority_score": 0.6499,
+      "priority_score": 0.775,
       "selected_labels": [
-        "Life expectancy at birth (years)",
+        "GDP per capita (constant 2015 US$)",
         "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.12998,
+      "selection_score": 0.129167,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8577,8 +8432,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 126,
-    "next_question": "Does the association between Life expectancy at birth (years) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 127,
+    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
