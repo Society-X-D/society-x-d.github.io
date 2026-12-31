@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20261231T110349Z",
-  "started_at": "2026-12-31T11:03:21.839369+00:00",
-  "completed_at": "2026-12-31T11:03:49.072130+00:00",
+  "run_id": "20261231T185011Z",
+  "started_at": "2026-12-31T18:49:51.972264+00:00",
+  "completed_at": "2026-12-31T18:50:11.465267+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2026-12-31T11:03:21.839369+00:00",
+      "retrieved_at": "2026-12-31T18:49:51.972264+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290058307,
-      "2022": 253915289,
-      "2021": 241956878,
-      "2020": 214951492,
-      "2019": 187121777,
-      "2018": 161092362,
-      "2017": 154197931,
-      "2016": 141233709,
+      "2023": 290059785,
+      "2022": 253915303,
+      "2021": 241956885,
+      "2020": 214951510,
+      "2019": 187121780,
+      "2018": 161092369,
+      "2017": 154197933,
+      "2016": 141233708,
       "2015": 114219625,
-      "2014": 106938793,
-      "2013": 91842530,
-      "2012": 83603448,
+      "2014": 106938792,
+      "2013": 91842531,
+      "2012": 83603452,
       "2011": 71371549,
       "2010": 65508118,
-      "2009": 56736252,
+      "2009": 56736254,
       "2008": 49355238,
       "2007": 45527601,
-      "2006": 40602589,
+      "2006": 40602591,
       "2005": 38093279,
-      "2004": 34091800,
+      "2004": 34091801,
       "2003": 30685109,
-      "2002": 28834071,
+      "2002": 28834074,
       "2001": 26216873,
-      "2000": 25618276
+      "2000": 25618277
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3454,20 +3454,20 @@
             "cited_by_count": 27
           },
           {
-            "title": "Cities, health and well-being: methodology for an international analysis",
-            "year": 2011,
-            "type": "conference-paper",
-            "doi": null,
-            "openalex_id": "https://openalex.org/W2288434922",
-            "cited_by_count": 4
-          },
-          {
             "title": "Public Spending and Outcomes: Does Governance Matter?",
             "year": 2002,
             "type": "report",
             "doi": "https://doi.org/10.1596/1813-9450-2840",
             "openalex_id": "https://openalex.org/W3124544936",
             "cited_by_count": 170
+          },
+          {
+            "title": "Cities, health and well-being: methodology for an international analysis",
+            "year": 2011,
+            "type": "conference-paper",
+            "doi": null,
+            "openalex_id": "https://openalex.org/W2288434922",
+            "cited_by_count": 4
           }
         ],
         "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -3948,115 +3948,115 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 56,
+    "new_topics_in_sample": 58,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T12499",
-        "name": "Diphtheria, Corynebacterium, and Tetanus",
-        "description": "This cluster of papers focuses on Corynebacterium infections, including diphtheria, and tetanus. It covers various aspects such as microbiology, pathogenesis, molecular studies, epidemiology, antimicrobial resistance, vaccine development, and toxoid immunization.",
-        "works_count": 49392,
+        "id": "https://openalex.org/T11095",
+        "name": "Emergency and Acute Care Studies",
+        "description": "This cluster of papers explores the causes, effects, and potential solutions related to emergency department crowding, with a focus on patient satisfaction, health care utilization patterns, triage systems, geriatric care, hospital overcrowding, ambulance diversion, primary care access, and implications for health policy.",
+        "works_count": 84509,
         "field": "Medicine",
-        "subfield": "Infectious Diseases",
+        "subfield": "Emergency Medicine",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11480",
-        "name": "Connexins and lens biology",
-        "description": "This cluster of papers explores the structure, function, regulation, and role of gap junctions and connexins in various biological processes, including cell communication, neuronal synchronization, cataract formation, astrocyte function, and ocular diseases.",
-        "works_count": 26206,
+        "id": "https://openalex.org/T10878",
+        "name": "CRISPR and Genetic Engineering",
+        "description": "This cluster of papers focuses on the use of CRISPR-Cas systems for genome engineering, RNA-guided gene editing, and bacterial immunity. It covers topics such as Cas9 nucleases, off-target effects, multiplex genome editing, and genetic screening using CRISPR technology.",
+        "works_count": 66841,
         "field": "Biochemistry, Genetics and Molecular Biology",
         "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10017",
-        "name": "Geology and Paleoclimatology Research",
-        "description": "This cluster of papers encompasses research on climate change and paleoclimatology, including topics such as glacial cycles, Holocene climate variability, sea level fluctuations, monsoon dynamics, greenhouse warming, ice core records, solar influence on climate, and atmospheric CO2 concentrations over various timescales.",
-        "works_count": 348541,
+        "id": "https://openalex.org/T10768",
+        "name": "Electric Vehicles and Infrastructure",
+        "description": "This cluster of papers focuses on the integration of electric vehicles into power systems, including topics such as vehicle-to-grid technology, charging infrastructure, renewable energy integration, grid impact, battery technology, consumer adoption, smart grid interactions, life cycle assessment, and sustainability.",
+        "works_count": 94660,
+        "field": "Engineering",
+        "subfield": "Electrical and Electronic Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13178",
+        "name": "Theology and Canon Law Studies",
+        "description": "This cluster of papers covers a wide range of topics related to Canon Law, religious policy, migration, Islamic radicalism, church-state relations, and the European Union. It explores issues such as integration, freedom of religion, and the legal analysis of the Catholic Church.",
+        "works_count": 135905,
+        "field": "Arts and Humanities",
+        "subfield": "Religious studies",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10570",
+        "name": "Drug Transport and Resistance Mechanisms",
+        "description": "This cluster of papers explores the mechanisms of multidrug resistance in cancer, focusing on the role of ATP-dependent transporters, P-glycoprotein, bile acids, ABC transporters, and drug efflux pumps. It also delves into the involvement of nuclear receptors, metabolic regulation, and the impact on intestinal barrier function.",
+        "works_count": 82883,
+        "field": "Medicine",
+        "subfield": "Oncology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12596",
+        "name": "Cephalopods and Marine Biology",
+        "description": "This cluster of papers covers a wide range of topics related to cephalopods, including their biology, behavior, neurobiology, camouflage, reproductive strategies, fisheries, environmental effects, molecular phylogeny, learning and memory mechanisms, trophic ecology, and ethical considerations in research. The papers provide insights into the evolution, physiology, and ecological roles of cephalopods in marine environments.",
+        "works_count": 30737,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Ecology, Evolution, Behavior and Systematics",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10811",
+        "name": "Hydrogen Storage and Materials",
+        "description": "This cluster of papers focuses on the materials, methods, and technologies for hydrogen storage, including metal hydrides, chemical storage solutions like ammonia borane, nanostructured carbon materials, and various catalysts for enhancing hydrogen generation and storage. It covers a wide range of research on improving the capacity, kinetics, and stability of hydrogen storage systems for mobile and stationary applications.",
+        "works_count": 79276,
+        "field": "Materials Science",
+        "subfield": "Materials Chemistry",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11631",
+        "name": "Retirement, Disability, and Employment",
+        "description": "This cluster of papers explores the impact of retirement on the aging workforce, including topics such as health effects, employment patterns, social security programs, age discrimination, bridge employment, work motivation, and retirement adjustment.",
+        "works_count": 84978,
+        "field": "Social Sciences",
+        "subfield": "Demography",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11759",
+        "name": "Occupational Therapy Practice and Research",
+        "description": "This cluster of papers revolves around the field of Occupational Science and Therapy Practice, focusing on client-centered approaches, goal attainment scaling, well-being, evidence-based practice, occupational justice, lifestyle balance, meaningful activities, and quality of life. The papers explore the relationship between occupation and health, the impact of occupational therapy interventions on various populations, and the challenges and strategies in implementing evidence-based practice in occupational therapy.",
+        "works_count": 72419,
+        "field": "Health Professions",
+        "subfield": "Occupational Therapy",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12058",
+        "name": "Allelopathy and phytotoxic interactions",
+        "description": "This cluster of papers explores the role of allelopathy, focusing on the interactions between plants mediated by allelochemicals, root exudates, and natural products. It covers topics such as weed control, ecological impacts of invasive plants, herbicidal potential of natural compounds, and the physiological and biochemical mechanisms underlying allelopathic interactions.",
+        "works_count": 27300,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Plant Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10787",
+        "name": "Lightning and Electromagnetic Phenomena",
+        "description": "This cluster of papers focuses on the global distribution, physics, and effects of lightning, including topics such as terrestrial gamma-ray flashes, the atmospheric electric circuit, climate change, thunderstorm dynamics, lightning detection systems, electromagnetic fields associated with lightning, and simulation of lightning-related phenomena.",
+        "works_count": 76416,
         "field": "Earth and Planetary Sciences",
         "subfield": "Atmospheric Science",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11079",
-        "name": "Creativity in Education and Neuroscience",
-        "description": "This cluster of papers encompasses a wide range of topics related to creativity, including cognitive processes, neuroscience, psychology, education, problem solving, personality traits, cultural influence, and brain activity. The papers explore the nature of creativity, its relationship to intelligence and personality, the impact of cultural experiences on creativity, and the cognitive processes underlying creative thinking.",
-        "works_count": 106738,
-        "field": "Psychology",
-        "subfield": "Experimental and Cognitive Psychology",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11885",
-        "name": "MRI in cancer diagnosis",
-        "description": "This cluster of papers focuses on the use of breast magnetic resonance imaging (MRI) in oncology, particularly in the context of cancer biomarkers, diagnostic accuracy for breast lesions, monitoring tumor response to neoadjuvant chemotherapy, and the application of diffusion-weighted and dynamic contrast-enhanced MRI for assessing perfusion and tumor characteristics. The research also explores the potential of breast MRI as a tool for predicting and monitoring treatment response in breast cancer patients.",
-        "works_count": 35583,
-        "field": "Medicine",
-        "subfield": "Radiology, Nuclear Medicine and Imaging",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11853",
-        "name": "Semiconductor materials and interfaces",
-        "description": "This cluster of papers focuses on the physics and chemistry of Schottky barrier height, metal-semiconductor contacts, thin film reactions, barrier height inhomogeneities, nickel silicide technology, epitaxial growth, electrical and dielectric properties, and their applications in solar cells.",
-        "works_count": 153835,
-        "field": "Materials Science",
-        "subfield": "Electronic, Optical and Magnetic Materials",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13275",
-        "name": "Medical and Health Sciences Research",
-        "description": "This cluster of papers covers a wide range of ethical and legal issues in medicine, including patient rights, reproductive medicine, healthcare law, informed consent, end-of-life care, bioethics, telemedicine, genetic testing, and physician liability.",
-        "works_count": 85515,
+        "id": "https://openalex.org/T10366",
+        "name": "Discourse Analysis in Language Studies",
+        "description": "This cluster of papers focuses on discourse analysis in academic writing, with a particular emphasis on critical discourse, corpus linguistics, metadiscourse, genre pedagogy, and multimodality. It explores the language and social interactions within academic and media discourses, including the use of lexical bundles and rhetorical structures to convey specific meanings and ideologies.",
+        "works_count": 78897,
         "field": "Social Sciences",
-        "subfield": "Law",
+        "subfield": "Linguistics and Language",
         "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12494",
-        "name": "Alcoholism and Thiamine Deficiency",
-        "description": "This cluster of papers focuses on the diagnosis and management of Wernicke-Korsakoff Syndrome, a neurological disorder primarily caused by thiamine deficiency, often associated with alcohol misuse. The papers cover topics such as neuropathology, alcohol withdrawal, diabetic complications, benzodiazepine therapy, neuroimaging, alcoholic neuropathy, and the role of oxidative stress and vitamin B1 in the syndrome.",
-        "works_count": 32995,
-        "field": "Medicine",
-        "subfield": "Clinical Neurology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11298",
-        "name": "Synthesis and Properties of Aromatic Compounds",
-        "description": "This cluster of papers explores the concept of aromaticity in organic molecules and materials, including the study of Nucleus-Independent Chemical Shifts (NICS), helical polymers, nanographene chemistry, circularly polarized luminescence, diradicals, and electron delocalization. It covers a wide range of topics related to the structural, electronic, and optical properties of aromatic and conjugated systems.",
-        "works_count": 71895,
-        "field": "Chemistry",
-        "subfield": "Organic Chemistry",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14277",
-        "name": "Social Skills and Education",
-        "description": "This cluster of papers explores the importance of social skills, emotional intelligence, and life skills in the education and development of adolescents and university students. It covers topics such as teacher training, communication, and the role of soft skills in pedagogy.",
-        "works_count": 75762,
-        "field": "Social Sciences",
-        "subfield": "Education",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11929",
-        "name": "Cerebral Venous Sinus Thrombosis",
-        "description": "This cluster of papers focuses on the diagnosis and management of cerebral vein thrombosis, including topics such as idiopathic intracranial hypertension, sinovenous thrombosis, venous sinus stenting, pseudotumor cerebri syndrome, intracranial pressure, optic disc drusen, cerebrospinal fluid shunting, and neuroimaging techniques.",
-        "works_count": 32180,
-        "field": "Medicine",
-        "subfield": "Clinical Neurology",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10921",
-        "name": "Neutrino Physics Research",
-        "description": "This cluster of papers focuses on the flavor transformation of neutrinos, including evidence from various experiments such as Sudbury Neutrino Observatory, KamLAND, and Daya Bay. It also covers topics like double-beta decay, supernova simulations, sterile neutrinos, and the detection of solar and reactor antineutrinos.",
-        "works_count": 70662,
-        "field": "Physics and Astronomy",
-        "subfield": "Nuclear and High Energy Physics",
-        "domain": "Physical Sciences"
       }
     ],
     "scientific_domains_represented": [
@@ -4069,302 +4069,145 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10017",
-            "name": "Geology and Paleoclimatology Research",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10029",
-            "name": "Climate variability and models",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2115575384",
-          "https://openalex.org/W2161480748",
-          "https://openalex.org/W2008875043",
-          "https://openalex.org/W2013878295"
-        ],
-        "research_question": "How are Geology and Paleoclimatology Research and Climate variability and models connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Geology and Paleoclimatology Research and Climate variability and models will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10672",
-            "name": "Design Education and Practice",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2171960331",
-          "https://openalex.org/W2086438570",
-          "https://openalex.org/W2131018663"
-        ],
-        "research_question": "How are Creativity in Education and Neuroscience and Design Education and Practice connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Creativity in Education and Neuroscience and Design Education and Practice will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12499",
-            "name": "Diphtheria, Corynebacterium, and Tetanus",
+            "id": "https://openalex.org/T11095",
+            "name": "Emergency and Acute Care Studies",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10873",
-            "name": "Bacterial Infections and Vaccines",
+            "id": "https://openalex.org/T11773",
+            "name": "Healthcare Operations and Scheduling Optimization",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W1992803797",
+          "https://openalex.org/W2888970663",
+          "https://openalex.org/W2143649626",
+          "https://openalex.org/W2148892351",
+          "https://openalex.org/W2045553720"
+        ],
+        "research_question": "How are Emergency and Acute Care Studies and Healthcare Operations and Scheduling Optimization connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Emergency and Acute Care Studies and Healthcare Operations and Scheduling Optimization will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10878",
+            "name": "CRISPR and Genetic Engineering",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11491",
+            "name": "CAR-T cell therapy research",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2064815984",
+          "https://openalex.org/W2096261947"
+        ],
+        "research_question": "How are CRISPR and Genetic Engineering and CAR-T cell therapy research connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between CRISPR and Genetic Engineering and CAR-T cell therapy research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11095",
+            "name": "Emergency and Acute Care Studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12174",
+            "name": "Hospital Admissions and Outcomes",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2029598996",
+          "https://openalex.org/W2166332563"
+        ],
+        "research_question": "How are Emergency and Acute Care Studies and Hospital Admissions and Outcomes connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Emergency and Acute Care Studies and Hospital Admissions and Outcomes will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10878",
+            "name": "CRISPR and Genetic Engineering",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11048",
+            "name": "Bacteriophages and microbial interactions",
             "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2015685855",
-          "https://openalex.org/W2769134519",
-          "https://openalex.org/W2801445501"
+          "https://openalex.org/W2169244146"
         ],
-        "research_question": "How are Diphtheria, Corynebacterium, and Tetanus and Bacterial Infections and Vaccines connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Diphtheria, Corynebacterium, and Tetanus and Bacterial Infections and Vaccines will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are CRISPR and Genetic Engineering and Bacteriophages and microbial interactions connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between CRISPR and Genetic Engineering and Bacteriophages and microbial interactions will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10768",
+            "name": "Electric Vehicles and Infrastructure",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           },
           {
-            "id": "https://openalex.org/T11872",
-            "name": "Barrier Structure and Function Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2069035576",
-          "https://openalex.org/W2166809896"
-        ],
-        "research_question": "How are Connexins and lens biology and Barrier Structure and Function Studies connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Connexins and lens biology and Barrier Structure and Function Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11726",
-            "name": "Organizational Management and Innovation",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2139536040",
-          "https://openalex.org/W2116734767"
-        ],
-        "research_question": "How are Creativity in Education and Neuroscience and Organizational Management and Innovation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Creativity in Education and Neuroscience and Organizational Management and Innovation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10831",
-            "name": "Cell Adhesion Molecules Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "id": "https://openalex.org/T14444",
+            "name": "Power Systems and Renewable Energy",
+            "field": "Energy",
+            "domain": "Physical Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2123929920"
+          "https://openalex.org/W2063996928"
         ],
-        "research_question": "How are Connexins and lens biology and Cell Adhesion Molecules Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Connexins and lens biology and Cell Adhesion Molecules Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10334",
-            "name": "Hearing, Cochlea, Tinnitus, Genetics",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2161305913"
-        ],
-        "research_question": "How are Connexins and lens biology and Hearing, Cochlea, Tinnitus, Genetics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Connexins and lens biology and Hearing, Cochlea, Tinnitus, Genetics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10077",
-            "name": "Neuroscience and Neuropharmacology Research",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2051382273"
-        ],
-        "research_question": "How are Connexins and lens biology and Neuroscience and Neuropharmacology Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Connexins and lens biology and Neuroscience and Neuropharmacology Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2077660651"
-        ],
-        "research_question": "How are Connexins and lens biology and Cardiac electrophysiology and arrhythmias connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Connexins and lens biology and Cardiac electrophysiology and arrhythmias will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10314",
-            "name": "Social and Intergroup Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W1788836429"
-        ],
-        "research_question": "How are Creativity in Education and Neuroscience and Social and Intergroup Psychology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Creativity in Education and Neuroscience and Social and Intergroup Psychology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14394",
-            "name": "Cognitive Science and Education Research",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2086438570"
-        ],
-        "research_question": "How are Creativity in Education and Neuroscience and Cognitive Science and Education Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Creativity in Education and Neuroscience and Cognitive Science and Education Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10003",
-            "name": "Innovation and Knowledge Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2116734767"
-        ],
-        "research_question": "How are Creativity in Education and Neuroscience and Innovation and Knowledge Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Creativity in Education and Neuroscience and Innovation and Knowledge Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Electric Vehicles and Infrastructure and Power Systems and Renewable Energy connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Electric Vehicles and Infrastructure and Power Systems and Renewable Energy will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
     ],
-    "dataset_candidates": [],
+    "dataset_candidates": [
+      {
+        "id": "25843128",
+        "title": "Dental caries, sugar exposure and nutritional status of rural and urban schoolchildren aged 10-12 years in Tucumán, Argentina: de-identified data and analysis code",
+        "description": "<p><span>De-identified individual data from a cross-sectional study of 160 students aged 10-12 years at 2 rural schools (n = 85) and 1 urban school (n = 75) in Tucum&aacute;n, Argentina. Variables: decayed, missing, and filled permanent teeth; BMI-for-age and height-for-age z-scores; and the predominant fermentable carbohydrate at 7 daily occasions in a 24-hour recall. Includes a codebook and the Python code that reproduces the statistics of the related article. Names, dates of birth, exact ages, weight, height, and school identifiers are not included. The study was approved by the Bioethics C",
+        "publication_date": "2026-12-31",
+        "doi": "10.5281/zenodo.25843128",
+        "resource_type": "dataset",
+        "license": "cc-by-4.0",
+        "url": "https://zenodo.org/records/25843128",
+        "matched_topic": "Emergency and Acute Care Studies",
+        "source": "Zenodo",
+        "status": "metadata_candidate_not_yet_validated"
+      }
+    ],
     "metadata_only": true,
     "interpretation": "Topics are sampled from OpenAlex's live multidisciplinary taxonomy. Cross-topic links are inferred from topics assigned together to indexed works. Candidate hypotheses are literature-derived leads, not original verified discoveries. Zenodo records are metadata candidates only; no files are downloaded or analysed.",
     "source_failures": {
@@ -4381,46 +4224,55 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 22,
-    "new_candidate_leads": 11,
+    "candidate_leads_generated": 15,
+    "new_candidate_leads": 5,
     "selected_next_investigation": {
-      "id": "lead-527db047579920c9",
-      "key": "https://openalex.org/T10672|https://openalex.org/T11079",
+      "id": "lead-39a7d053adaf5afd",
+      "key": "https://openalex.org/T11095|https://openalex.org/T11773",
       "topics": [
         {
-          "id": "https://openalex.org/T11079",
-          "name": "Creativity in Education and Neuroscience",
-          "field": "Psychology",
-          "domain": "Social Sciences"
+          "id": "https://openalex.org/T11095",
+          "name": "Emergency and Acute Care Studies",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T10672",
-          "name": "Design Education and Practice",
-          "field": "Engineering",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T11773",
+          "name": "Healthcare Operations and Scheduling Optimization",
+          "field": "Decision Sciences",
+          "domain": "Social Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Creativity in Education and Neuroscience and Design Education and Practice associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Creativity in Education and Neuroscience and Design Education and Practice; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Emergency and Acute Care Studies and Healthcare Operations and Scheduling Optimization associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Emergency and Acute Care Studies and Healthcare Operations and Scheduling Optimization; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W2171960331",
-          "https://openalex.org/W2086438570",
-          "https://openalex.org/W2131018663"
+          "https://openalex.org/W1992803797",
+          "https://openalex.org/W2888970663",
+          "https://openalex.org/W2143649626",
+          "https://openalex.org/W2148892351",
+          "https://openalex.org/W2045553720"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
-      "dataset_leads": [],
+      "dataset_leads": [
+        {
+          "title": "Dental caries, sugar exposure and nutritional status of rural and urban schoolchildren aged 10-12 years in Tucumán, Argentina: de-identified data and analysis code",
+          "url": "https://zenodo.org/records/25843128",
+          "licence": "cc-by-4.0",
+          "status": "metadata_only_unvalidated"
+        }
+      ],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7411,
+      "priority_score": 0.8052,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.455,
+        "literature_signal": 0.589,
         "falsifiability": 0.85,
-        "dataset_lead_availability": 0.25,
+        "dataset_lead_availability": 0.5,
         "cross_domain_breadth": 1.0
       },
       "skeptic_review": {
@@ -4457,41 +4309,121 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-527db047579920c9",
-        "key": "https://openalex.org/T10672|https://openalex.org/T11079",
+        "id": "lead-39a7d053adaf5afd",
+        "key": "https://openalex.org/T11095|https://openalex.org/T11773",
         "topics": [
           {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11095",
+            "name": "Emergency and Acute Care Studies",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10672",
-            "name": "Design Education and Practice",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11773",
+            "name": "Healthcare Operations and Scheduling Optimization",
+            "field": "Decision Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Creativity in Education and Neuroscience and Design Education and Practice associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Creativity in Education and Neuroscience and Design Education and Practice; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Emergency and Acute Care Studies and Healthcare Operations and Scheduling Optimization associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Emergency and Acute Care Studies and Healthcare Operations and Scheduling Optimization; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 5,
           "example_work_ids": [
-            "https://openalex.org/W2171960331",
-            "https://openalex.org/W2086438570",
-            "https://openalex.org/W2131018663"
+            "https://openalex.org/W1992803797",
+            "https://openalex.org/W2888970663",
+            "https://openalex.org/W2143649626",
+            "https://openalex.org/W2148892351",
+            "https://openalex.org/W2045553720"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [
+          {
+            "title": "Dental caries, sugar exposure and nutritional status of rural and urban schoolchildren aged 10-12 years in Tucumán, Argentina: de-identified data and analysis code",
+            "url": "https://zenodo.org/records/25843128",
+            "licence": "cc-by-4.0",
+            "status": "metadata_only_unvalidated"
+          }
+        ],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.8052,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.589,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.5,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-5b105a1265b042cf",
+        "key": "https://openalex.org/T10878|https://openalex.org/T11491",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10878",
+            "name": "CRISPR and Genetic Engineering",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11491",
+            "name": "CAR-T cell therapy research",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are CRISPR and Genetic Engineering and CAR-T cell therapy research associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between CRISPR and Genetic Engineering and CAR-T cell therapy research; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2064815984",
+            "https://openalex.org/W2096261947"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
+        "priority_score": 0.7222,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.361,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4529,114 +4461,187 @@
         }
       },
       {
-        "id": "lead-6a9f0216eda25ba8",
-        "key": "https://openalex.org/T10873|https://openalex.org/T12499",
+        "id": "lead-ab8e90a48ff48b08",
+        "key": "https://openalex.org/T11095|https://openalex.org/T12174",
         "topics": [
           {
-            "id": "https://openalex.org/T12499",
-            "name": "Diphtheria, Corynebacterium, and Tetanus",
+            "id": "https://openalex.org/T11095",
+            "name": "Emergency and Acute Care Studies",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10873",
-            "name": "Bacterial Infections and Vaccines",
+            "id": "https://openalex.org/T12174",
+            "name": "Hospital Admissions and Outcomes",
+            "field": "Nursing",
+            "domain": "Health Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Emergency and Acute Care Studies and Hospital Admissions and Outcomes associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Emergency and Acute Care Studies and Hospital Admissions and Outcomes; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2029598996",
+            "https://openalex.org/W2166332563"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [
+          {
+            "title": "Dental caries, sugar exposure and nutritional status of rural and urban schoolchildren aged 10-12 years in Tucumán, Argentina: de-identified data and analysis code",
+            "url": "https://zenodo.org/records/25843128",
+            "licence": "cc-by-4.0",
+            "status": "metadata_only_unvalidated"
+          }
+        ],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7147,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.5,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-94c9d30f62961092",
+        "key": "https://openalex.org/T10768|https://openalex.org/T14444",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10768",
+            "name": "Electric Vehicles and Infrastructure",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          },
+          {
+            "id": "https://openalex.org/T14444",
+            "name": "Power Systems and Renewable Energy",
+            "field": "Energy",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Electric Vehicles and Infrastructure and Power Systems and Renewable Energy associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Electric Vehicles and Infrastructure and Power Systems and Renewable Energy; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 1,
+          "example_work_ids": [
+            "https://openalex.org/W2063996928"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6505,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.228,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-6e2fc6eb556e9989",
+        "key": "https://openalex.org/T10878|https://openalex.org/T11048",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10878",
+            "name": "CRISPR and Genetic Engineering",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11048",
+            "name": "Bacteriophages and microbial interactions",
             "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Diphtheria, Corynebacterium, and Tetanus and Bacterial Infections and Vaccines associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Diphtheria, Corynebacterium, and Tetanus and Bacterial Infections and Vaccines; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are CRISPR and Genetic Engineering and Bacteriophages and microbial interactions associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between CRISPR and Genetic Engineering and Bacteriophages and microbial interactions; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2015685855",
-            "https://openalex.org/W2769134519",
-            "https://openalex.org/W2801445501"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-228633064fde29e4",
-        "key": "https://openalex.org/T10017|https://openalex.org/T10029",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10017",
-            "name": "Geology and Paleoclimatology Research",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10029",
-            "name": "Climate variability and models",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Geology and Paleoclimatology Research and Climate variability and models associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Geology and Paleoclimatology Research and Climate variability and models; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W2115575384",
-            "https://openalex.org/W2161480748",
-            "https://openalex.org/W2008875043",
-            "https://openalex.org/W2013878295"
+            "https://openalex.org/W2169244146"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4674,250 +4679,35 @@
         }
       },
       {
-        "id": "lead-45d2cebf4edba4af",
-        "key": "https://openalex.org/T10217|https://openalex.org/T11480",
+        "id": "quant-96f51a764b8910f5",
+        "key": "quant:gdp_per_capita|health_spending",
         "topics": [
           {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           },
           {
-            "id": "https://openalex.org/T10217",
-            "name": "Cardiac electrophysiology and arrhythmias",
-            "field": "Medicine",
-            "domain": "Health Sciences"
+            "name": "Current health expenditure per capita (US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Connexins and lens biology and Cardiac electrophysiology and arrhythmias associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Connexins and lens biology and Cardiac electrophysiology and arrhythmias; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
         "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2077660651"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-64fb723a6003836d",
-        "key": "https://openalex.org/T10831|https://openalex.org/T11480",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10831",
-            "name": "Cell Adhesion Molecules Research",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Connexins and lens biology and Cell Adhesion Molecules Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Connexins and lens biology and Cell Adhesion Molecules Research; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2123929920"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-08480dd06c7cfcb1",
-        "key": "https://openalex.org/T11079|https://openalex.org/T14394",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T14394",
-            "name": "Cognitive Science and Education Research",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Creativity in Education and Neuroscience and Cognitive Science and Education Research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Creativity in Education and Neuroscience and Cognitive Science and Education Research; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 1,
-          "example_work_ids": [
-            "https://openalex.org/W2086438570"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6955,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.228,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-e35a20f972e3aed8",
-        "key": "https://openalex.org/T11079|https://openalex.org/T11726",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11079",
-            "name": "Creativity in Education and Neuroscience",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11726",
-            "name": "Organizational Management and Innovation",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Creativity in Education and Neuroscience and Organizational Management and Innovation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Creativity in Education and Neuroscience and Organizational Management and Innovation; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2139536040",
-            "https://openalex.org/W2116734767"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
         },
         "dataset_leads": [],
         "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
         "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4955,40 +4745,101 @@
         }
       },
       {
-        "id": "lead-e6141225e3abf919",
-        "key": "https://openalex.org/T11480|https://openalex.org/T11872",
+        "id": "quant-45103382eaa5fdcc",
+        "key": "quant:gdp_per_capita|unemployment",
         "topics": [
           {
-            "id": "https://openalex.org/T11480",
-            "name": "Connexins and lens biology",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           },
           {
-            "id": "https://openalex.org/T11872",
-            "name": "Barrier Structure and Function Studies",
-            "field": "Neuroscience",
-            "domain": "Life Sciences"
+            "name": "Unemployment (% of labor force)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Connexins and lens biology and Barrier Structure and Function Studies associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Connexins and lens biology and Barrier Structure and Function Studies; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
         "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W2069035576",
-            "https://openalex.org/W2166809896"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
         },
         "dataset_leads": [],
         "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
         "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "quant-f67a24bba57a7515",
+        "key": "quant:gdp_per_capita|urban_population",
+        "topics": [
+          {
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          },
+          {
+            "name": "Urban population (% of total)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          }
+        ],
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
+        "literature_signal": {
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
+        "priority_components": {
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -5027,17 +4878,24 @@
       }
     ],
     "memory": {
-      "cycles_completed": 109,
-      "distinct_hypothesis_keys_seen": 1182,
+      "cycles_completed": 110,
+      "distinct_hypothesis_keys_seen": 1187,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
     "empirical_data_screening": {
       "provider": "Zenodo",
-      "datasets_attempted": 0,
+      "datasets_attempted": 1,
       "datasets_analysed": 0,
       "results": [],
-      "failures": [],
+      "failures": [
+        {
+          "dataset_id": "25843128",
+          "stage": "retrieval_or_analysis",
+          "error_type": "ValueError",
+          "reason": "No small CSV/TSV file eligible for automatic screening"
+        }
+      ],
       "policy": {
         "licences_allowlisted": [
           "cc-by-2.0",
@@ -5147,20 +5005,20 @@
           "cited_by_count": 27
         },
         {
-          "title": "Cities, health and well-being: methodology for an international analysis",
-          "year": 2011,
-          "type": "conference-paper",
-          "doi": null,
-          "openalex_id": "https://openalex.org/W2288434922",
-          "cited_by_count": 4
-        },
-        {
           "title": "Public Spending and Outcomes: Does Governance Matter?",
           "year": 2002,
           "type": "report",
           "doi": "https://doi.org/10.1596/1813-9450-2840",
           "openalex_id": "https://openalex.org/W3124544936",
           "cited_by_count": 170
+        },
+        {
+          "title": "Cities, health and well-being: methodology for an international analysis",
+          "year": 2011,
+          "type": "conference-paper",
+          "doi": null,
+          "openalex_id": "https://openalex.org/W2288434922",
+          "cited_by_count": 4
         }
       ],
       "search_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Adult+literacy+rate+%28%25%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
@@ -8417,43 +8275,16 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "winsorized_pearson",
-      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
-      "path": "proposals/winsorized_pearson.py"
+      "method": "spearman_rank",
+      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
+      "path": "proposals/spearman_rank.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
-      {
-        "id": "world_bank_wdi",
-        "name": "World Bank World Development Indicators",
-        "domains": [
-          "economics",
-          "demography",
-          "public_health",
-          "environment",
-          "development"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "literacy",
-          "gross domestic product",
-          "mortality",
-          "unemployment",
-          "health expenditure",
-          "urbanization",
-          "country indicators"
-        ],
-        "access": "public_api",
-        "endpoint": "https://api.worldbank.org/v2/",
-        "auth_required": false,
-        "integration_status": "active",
-        "notes": "Country-level indicators; ecological and coverage limitations apply."
-      },
       {
         "id": "our_world_in_data",
         "name": "Our World in Data",
@@ -8481,6 +8312,33 @@
         "auth_required": false,
         "integration_status": "catalogued",
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
+      },
+      {
+        "id": "world_bank_wdi",
+        "name": "World Bank World Development Indicators",
+        "domains": [
+          "economics",
+          "demography",
+          "public_health",
+          "environment",
+          "development"
+        ],
+        "kind": "quantitative_data",
+        "keywords": [
+          "life expectancy",
+          "literacy",
+          "gross domestic product",
+          "mortality",
+          "unemployment",
+          "health expenditure",
+          "urbanization",
+          "country indicators"
+        ],
+        "access": "public_api",
+        "endpoint": "https://api.worldbank.org/v2/",
+        "auth_required": false,
+        "integration_status": "active",
+        "notes": "Country-level indicators; ecological and coverage limitations apply."
       },
       {
         "id": "gbif",
@@ -8560,49 +8418,8 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22Infant+mortality+%28per+1%2C000+live+births%29%22+AND+%22Life+expectancy+at+birth+%28years%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
-    "results": [
-      {
-        "title": "Health Inequities, Environmental Insecurity and the Attainment of the Millennium Development Goals in Sub-Saharan Africa: The Case Study of Zambia",
-        "year": 2006,
-        "type": "article",
-        "doi": "https://doi.org/10.3390/ijerph2006030026",
-        "openalex_id": "https://openalex.org/W2151580544",
-        "cited_by_count": 31
-      },
-      {
-        "title": "Thatcherism and the British Counterfactual: Multi-Outcome Evidence from Synthetic Controls, Synthetic Difference-in-Differences and Adversarial Placebos",
-        "year": 2026,
-        "type": "preprint",
-        "doi": "https://doi.org/10.2139/ssrn.7297638",
-        "openalex_id": "https://openalex.org/W7203551086",
-        "cited_by_count": 0
-      },
-      {
-        "title": "Toward Country-led Development: A Multi-partner Evaluation of the Comprehensive Development Framework",
-        "year": 2003,
-        "type": "book",
-        "doi": "https://doi.org/10.1596/0-8213-5669-0",
-        "openalex_id": "https://openalex.org/W2504057722",
-        "cited_by_count": 26
-      },
-      {
-        "title": "Impact investing as a tool for achieving the targets for sustainable development of the region",
-        "year": 2023,
-        "type": "conference-paper",
-        "doi": "https://doi.org/10.1051/e3sconf/202345101016",
-        "openalex_id": "https://openalex.org/W4388936344",
-        "cited_by_count": 2
-      },
-      {
-        "title": "Within the triangle of healthcare legacies: comparing the performance of South-Eastern European health systems",
-        "year": 2017,
-        "type": "article",
-        "doi": "https://doi.org/10.1080/13696998.2016.1277228",
-        "openalex_id": "https://openalex.org/W2562498195",
-        "cited_by_count": 44
-      }
-    ],
+    "query_url": null,
+    "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
   },
@@ -8610,17 +8427,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "infant_mortality",
-        "life_expectancy"
+        "life_expectancy",
+        "urban_population"
       ],
-      "priority_score": 0.9969,
+      "priority_score": 0.9941,
       "selected_labels": [
-        "Infant mortality (per 1,000 live births)",
-        "Life expectancy at birth (years)"
+        "Life expectancy at birth (years)",
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.124613,
+      "selection_score": 0.124262,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8629,8 +8446,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 133,
-    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Life expectancy at birth (years) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 134,
+    "next_question": "Does the association between Life expectancy at birth (years) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
