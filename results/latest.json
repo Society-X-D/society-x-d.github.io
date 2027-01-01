@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20270101T082650Z",
-  "started_at": "2027-01-01T08:26:37.275934+00:00",
-  "completed_at": "2027-01-01T08:26:50.484511+00:00",
+  "run_id": "20270101T172924Z",
+  "started_at": "2027-01-01T17:29:08.940332+00:00",
+  "completed_at": "2027-01-01T17:29:24.959484+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T08:26:37.275934+00:00",
+      "retrieved_at": "2027-01-01T17:29:08.940332+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290061029,
-      "2022": 253915756,
-      "2021": 241957229,
-      "2020": 214951655,
-      "2019": 187121991,
-      "2018": 161092588,
-      "2017": 154197945,
-      "2016": 141234209,
-      "2015": 114220553,
-      "2014": 106938764,
-      "2013": 91842289,
-      "2012": 83603521,
-      "2011": 71371402,
-      "2010": 65508060,
-      "2009": 56736374,
-      "2008": 49355185,
-      "2007": 45527198,
-      "2006": 40602840,
-      "2005": 38093205,
-      "2004": 34091739,
-      "2003": 30685144,
-      "2002": 28834105,
-      "2001": 26216792,
-      "2000": 25618265
+      "2023": 290061058,
+      "2022": 253916066,
+      "2021": 241957220,
+      "2020": 214951654,
+      "2019": 187121968,
+      "2018": 161092579,
+      "2017": 154197937,
+      "2016": 141233635,
+      "2015": 114219629,
+      "2014": 106938810,
+      "2013": 91842306,
+      "2012": 83603620,
+      "2011": 71371410,
+      "2010": 65508066,
+      "2009": 56736381,
+      "2008": 49355186,
+      "2007": 45527197,
+      "2006": 40602841,
+      "2005": 38093208,
+      "2004": 34091743,
+      "2003": 30685138,
+      "2002": 28834129,
+      "2001": 26217338,
+      "2000": 25618272
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 54,
+    "new_topics_in_sample": 56,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10618",
-        "name": "Aortic Disease and Treatment Approaches",
-        "description": "This cluster of papers focuses on the diagnosis and management of aortic diseases, including aortic dissection, bicuspid aortic valve disease, thoracic aortic aneurysms, and endovascular repair techniques. It covers topics such as risk prediction, surgical outcomes, complications, and long-term survival in patients with various aortic pathologies.",
-        "works_count": 87212,
+        "id": "https://openalex.org/T10976",
+        "name": "Viral gastroenteritis research and epidemiology",
+        "description": "This cluster of papers focuses on the epidemiology, pathogenesis, and vaccine development for gastrointestinal viral infections, particularly rotavirus and norovirus. It covers topics such as global distribution, strain diversity, molecular detection methods, and the impact of vaccination on disease burden.",
+        "works_count": 57118,
         "field": "Medicine",
-        "subfield": "Cardiology and Cardiovascular Medicine",
+        "subfield": "Infectious Diseases",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T11171",
-        "name": "Diabetes and associated disorders",
-        "description": "This cluster of papers focuses on the genetics, pathogenesis, and treatment strategies for type 1 diabetes. It covers topics such as the role of HLA genes, environmental triggers, autoimmune responses, insulin production, and the use of immunotherapy. The cluster also delves into the epidemiology and C-peptide levels associated with type 1 diabetes.",
-        "works_count": 48409,
-        "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Genetics",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10341",
-        "name": "Coral and Marine Ecosystems Studies",
-        "description": "This cluster of papers focuses on the resilience of coral reef ecosystems to the impacts of climate change, including ocean acidification, bleaching, and disease. It explores the role of marine reserves, symbiotic dinoflagellates, and population connectivity in maintaining the health and biodiversity of coral reefs. The cluster also addresses the importance of the coral microbiome and the potential effects of nutrient pollution on coral reef ecosystems.",
-        "works_count": 90387,
-        "field": "Environmental Science",
-        "subfield": "Ecology",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T10509",
-        "name": "Religion, Spirituality, and Psychology",
-        "description": "This cluster of papers explores the impact of religion and spirituality on various aspects of health, including coping mechanisms, mental health, well-being, quality of life, end-of-life care, and social support. It delves into the relationship between religious involvement, spirituality, and health outcomes, providing insights into the role of faith in addressing physical and psychological challenges.",
-        "works_count": 152176,
-        "field": "Social Sciences",
-        "subfield": "Health",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12244",
-        "name": "Healthcare Education and Workforce Issues",
-        "description": "This cluster of papers focuses on factors influencing nursing professionalism, job satisfaction, and turnover intention among nurses. It covers topics such as clinical competence, emotional labor, stress management, self-efficacy, communication competence, and critical thinking disposition in the context of nursing practice. The cluster also explores the impact of organizational commitment on nursing performance and retention.",
-        "works_count": 51525,
-        "field": "Nursing",
-        "subfield": "Leadership and Management",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13426",
-        "name": "Kruppel-like factors research",
-        "description": "This cluster of papers explores the role of Krüppel-like factors and other transcription factors in regulating gene expression, cell growth, and differentiation. It specifically focuses on their involvement in cancer, endothelial activation, proinflammatory signaling, and the maintenance of stem cells. Additionally, it delves into their impact on smooth muscle differentiation and their potential as tumor suppressors.",
-        "works_count": 3976,
+        "id": "https://openalex.org/T10952",
+        "name": "PI3K/AKT/mTOR signaling in cancer",
+        "description": "This cluster of papers focuses on the mTOR signaling pathway, particularly its role in growth control, metabolism, and disease, with a specific emphasis on cancer. The PI3K/AKT pathway, Raptor, TSC2, and rapamycin are central to the research discussed in these papers.",
+        "works_count": 35457,
         "field": "Biochemistry, Genetics and Molecular Biology",
         "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10972",
-        "name": "Power Systems Fault Detection",
-        "description": "This cluster of papers focuses on the development and implementation of adaptive protection schemes for microgrids with high penetration of distributed generation. The research covers topics such as fault detection, relay coordination, optimal protection coordination, fault location using wavelet transform and artificial neural network, and the impact of distributed generation on protective device coordination.",
-        "works_count": 84737,
-        "field": "Engineering",
-        "subfield": "Control and Systems Engineering",
+        "id": "https://openalex.org/T10036",
+        "name": "Advanced Neural Network Applications",
+        "description": "This cluster of papers focuses on the application of deep learning, particularly convolutional neural networks, in computer vision tasks such as image recognition, object detection, and semantic segmentation. It covers various neural network architectures, model compression techniques, and their applications in fields like autonomous driving.",
+        "works_count": 213091,
+        "field": "Computer Science",
+        "subfield": "Computer Vision and Pattern Recognition",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T13710",
-        "name": "European and International Law Studies",
-        "description": "This cluster of papers explores the concept of judicial review, particularly within the context of European legal systems, with a focus on constitutionalism, the European Convention on Human Rights (ECHR), democracy, and the influence of the EFTA Court. It delves into the dynamics of legal culture and the integration of Nordic countries into the EU, emphasizing human rights and the role of courts in upholding them.",
-        "works_count": 123465,
-        "field": "Social Sciences",
-        "subfield": "Political Science and International Relations",
+        "id": "https://openalex.org/T14386",
+        "name": "Libraries, Manuscripts, and Books",
+        "description": "This cluster of papers covers a wide range of topics related to the history, production, distribution, and impact of books and publishing. It includes studies on ancient and medieval texts, the development of the publishing industry, the materiality of texts, historical libraries, cultural transmission through books, and the intellectual history associated with printed materials. The cluster provides insights into the evolution of written communication and its influence on societies throughout history.",
+        "works_count": 762561,
+        "field": "Arts and Humanities",
+        "subfield": "History",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T11865",
-        "name": "Anorectal Disease Treatments and Outcomes",
-        "description": "This cluster of papers encompasses advancements in anorectal surgical procedures, including the treatment of hemorrhoids, fistulas, pilonidal sinus, and rectovaginal fistulas. It covers various techniques such as stapled hemorrhoidopexy, anal fistula plug, endorectal advancement flap, ligation of intersphincteric fistula tract, and transanal hemorrhoidal dearterialization.",
-        "works_count": 44163,
+        "id": "https://openalex.org/T11402",
+        "name": "Vascular Malformations Diagnosis and Treatment",
+        "description": "This cluster of papers focuses on the management, natural history, genetic aspects, and treatment outcomes of vascular malformations in the brain, including arteriovenous malformations, cerebral cavernous malformations, and dural arteriovenous fistulas. It covers topics such as predictors of hemorrhage, endovascular treatment techniques, genetic mutations associated with these malformations, and the clinical management guidelines.",
+        "works_count": 43032,
         "field": "Medicine",
-        "subfield": "Surgery",
+        "subfield": "Clinical Neurology",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T13943",
-        "name": "Beetle Biology and Toxicology Studies",
-        "description": "This cluster of papers focuses on the development and evaluation of protein phosphatase inhibitors, such as Cantharidin and Norcantharidin, as potential anticancer agents. The research involves studying their mechanisms of action, including induction of apoptosis, cell cycle arrest, and inhibition of cancer cell growth. Additionally, the cluster explores the molecular identification of pederin biosynthesis and the pharmacological evaluation of these inhibitors.",
-        "works_count": 3229,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Insect Science",
+        "id": "https://openalex.org/T11403",
+        "name": "Invertebrate Immune Response Mechanisms",
+        "description": "This cluster of papers explores the diverse aspects of invertebrate immunity, focusing on the immune response, host defense mechanisms, and the role of various immune cells and pathways in organisms such as Drosophila. It covers topics such as antimicrobial peptides, stem cell involvement in immunity, pathogen recognition, and the Toll pathway.",
+        "works_count": 26819,
+        "field": "Immunology and Microbiology",
+        "subfield": "Immunology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10903",
-        "name": "Porphyrin and Phthalocyanine Chemistry",
-        "description": "This cluster of papers explores the role of porphyrins and phthalocyanines in materials chemistry, focusing on their nonlinear optical properties, self-assembly behavior, use in molecular devices, metal complexes, artificial antenna systems, chirality-sensing supramolecular systems, and their photochemical and light-harvesting properties.",
-        "works_count": 76772,
+        "id": "https://openalex.org/T10670",
+        "name": "Aluminum Alloy Microstructure Properties",
+        "description": "This cluster of papers focuses on recent developments in aluminium alloys for aerospace and automotive applications. It covers topics such as precipitation strengthening, grain refinement, microstructural evolution, corrosion behavior, mechanical properties, age hardening, and the role of intermetallic phases.",
+        "works_count": 90491,
         "field": "Materials Science",
-        "subfield": "Materials Chemistry",
+        "subfield": "Metals and Alloys",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T10206",
-        "name": "Meta-analysis and systematic reviews",
-        "description": "This cluster of papers focuses on methods and guidelines for conducting systematic reviews, meta-analyses, and evidence synthesis in research. It covers topics such as the PRISMA statement, measuring inconsistency in meta-analyses, assessing risk of bias, detecting publication bias, and interpreting effect sizes. The papers also discuss reporting guidelines, quality assessment tools, and diagnostic accuracy in research.",
-        "works_count": 81208,
-        "field": "Decision Sciences",
-        "subfield": "Statistics, Probability and Uncertainty",
+        "id": "https://openalex.org/T11042",
+        "name": "Corruption and Economic Development",
+        "description": "This cluster of papers explores the causes and effects of corruption, focusing on its impact on governance, economic growth, institutions, democracy, and the public sector. The research delves into cross-national studies, bribery, political economy, and regulatory aspects related to corruption.",
+        "works_count": 104972,
+        "field": "Social Sciences",
+        "subfield": "Sociology and Political Science",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T13597",
+        "name": "Medicine and Dermatology Studies History",
+        "description": "This cluster of papers focuses on Prurigo Pigmentosa, an inflammatory skin disease characterized by distinctive clinicopathological features. The papers cover various aspects including clinicopathological studies, treatment outcomes, association with ketogenic diet and bariatric surgery, epidemiology, and potential links to Helicobacter pylori infection. They also discuss the histopathological characteristics and the efficacy of treatments such as doxycycline. The cluster reflects a comprehensive exploration of this underdiagnosed disease.",
+        "works_count": 29420,
+        "field": "Medicine",
+        "subfield": "Dermatology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12330",
+        "name": "Betalain Pigments and Cactus Pear",
+        "description": "This cluster of papers explores the properties, sources, applications, and stability of betalains, particularly in relation to their antioxidant activity, nutritional significance, and potential health benefits. The research covers a wide range of topics including the extraction, characterization, and bioavailability of betalains from various plant sources, with a focus on Opuntia species. Additionally, the cluster delves into the use of betalains as natural colorants and their potential role in functional foods.",
+        "works_count": 11490,
+        "field": "Agricultural and Biological Sciences",
+        "subfield": "Food Science",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T10568",
+        "name": "Thermodynamic and Exergetic Analyses of Power and Cooling Systems",
+        "description": "This cluster of papers focuses on waste heat recovery for power generation and cogeneration, with a particular emphasis on the Organic Rankine Cycle (ORC) and Supercritical CO2 Cycle. The papers cover topics such as thermodynamic analysis, working fluids selection, exergy analysis, and the utilization of low-grade heat for sustainable energy production. Additionally, the cluster explores energy storage technologies and their role in achieving sustainable development.",
+        "works_count": 71802,
+        "field": "Engineering",
+        "subfield": "Mechanical Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11045",
+        "name": "Privacy, Security, and Data Protection",
+        "description": "This cluster of papers explores the multifaceted aspects of internet users' information privacy concerns, including the impact of online social networks, personalization paradox, data privacy, surveillance, trust, and the implications for e-commerce transactions and location-based services.",
+        "works_count": 71648,
+        "field": "Social Sciences",
+        "subfield": "Sociology and Political Science",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,308 +4069,151 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10618",
-            "name": "Aortic Disease and Treatment Approaches",
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11310",
-            "name": "Connective tissue disorders research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2161722088",
-          "https://openalex.org/W4307934708",
-          "https://openalex.org/W2613454590",
-          "https://openalex.org/W2943391239"
-        ],
-        "research_question": "How are Aortic Disease and Treatment Approaches and Connective tissue disorders research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Aortic Disease and Treatment Approaches and Connective tissue disorders research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10341",
-            "name": "Coral and Marine Ecosystems Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12806",
-            "name": "Ocean Acidification Effects and Responses",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W2123920115",
-          "https://openalex.org/W2142598180",
-          "https://openalex.org/W1991462310",
-          "https://openalex.org/W2596630349"
-        ],
-        "research_question": "How are Coral and Marine Ecosystems Studies and Ocean Acidification Effects and Responses connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Coral and Marine Ecosystems Studies and Ocean Acidification Effects and Responses will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11388",
-            "name": "Grief, Bereavement, and Mental Health",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 4,
-        "example_work_ids": [
-          "https://openalex.org/W38293527",
-          "https://openalex.org/W2005129162",
-          "https://openalex.org/W2005563370",
-          "https://openalex.org/W4255321924"
-        ],
-        "research_question": "How are Religion, Spirituality, and Psychology and Grief, Bereavement, and Mental Health connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Religion, Spirituality, and Psychology and Grief, Bereavement, and Mental Health will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10341",
-            "name": "Coral and Marine Ecosystems Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10647",
-            "name": "Coastal and Marine Dynamics",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2123920115",
-          "https://openalex.org/W2596630349",
-          "https://openalex.org/W2164337693"
-        ],
-        "research_question": "How are Coral and Marine Ecosystems Studies and Coastal and Marine Dynamics connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Coral and Marine Ecosystems Studies and Coastal and Marine Dynamics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11171",
-            "name": "Diabetes and associated disorders",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10560",
-            "name": "Diabetes Management and Research",
-            "field": "Medicine",
+            "id": "https://openalex.org/T10596",
+            "name": "Child Nutrition and Water Access",
+            "field": "Nursing",
             "domain": "Health Sciences"
           }
         ],
-        "coassigned_work_count": 3,
+        "coassigned_work_count": 5,
         "example_work_ids": [
-          "https://openalex.org/W2062573090",
-          "https://openalex.org/W2000549941",
-          "https://openalex.org/W2807893746"
+          "https://openalex.org/W2114053580",
+          "https://openalex.org/W2127653958",
+          "https://openalex.org/W2115158463",
+          "https://openalex.org/W2891808294",
+          "https://openalex.org/W2006763045"
         ],
-        "research_question": "How are Diabetes and associated disorders and Diabetes Management and Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Diabetes and associated disorders and Diabetes Management and Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Viral gastroenteritis research and epidemiology and Child Nutrition and Water Access connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Viral gastroenteritis research and epidemiology and Child Nutrition and Water Access will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11171",
-            "name": "Diabetes and associated disorders",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10031",
-            "name": "T-cell and B-cell Immunology",
+            "id": "https://openalex.org/T10486",
+            "name": "Salmonella and Campylobacter epidemiology",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W2114053580",
+          "https://openalex.org/W2127653958",
+          "https://openalex.org/W2006763045"
+        ],
+        "research_question": "How are Viral gastroenteritis research and epidemiology and Salmonella and Campylobacter epidemiology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Viral gastroenteritis research and epidemiology and Salmonella and Campylobacter epidemiology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11086",
+            "name": "Parasitic Infections and Diagnostics",
             "field": "Immunology and Microbiology",
             "domain": "Life Sciences"
           }
         ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W1519521580",
-          "https://openalex.org/W2079490247",
-          "https://openalex.org/W2148067809"
-        ],
-        "research_question": "How are Diabetes and associated disorders and T-cell and B-cell Immunology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Diabetes and associated disorders and T-cell and B-cell Immunology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10341",
-            "name": "Coral and Marine Ecosystems Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10765",
-            "name": "Marine Biology and Ecology Research",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
         "coassigned_work_count": 2,
         "example_work_ids": [
-          "https://openalex.org/W1989974377",
-          "https://openalex.org/W2164337693"
+          "https://openalex.org/W2170749337",
+          "https://openalex.org/W1650197172"
         ],
-        "research_question": "How are Coral and Marine Ecosystems Studies and Marine Biology and Ecology Research connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Coral and Marine Ecosystems Studies and Marine Biology and Ecology Research will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Viral gastroenteritis research and epidemiology and Parasitic Infections and Diagnostics connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Viral gastroenteritis research and epidemiology and Parasitic Infections and Diagnostics will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T11171",
-            "name": "Diabetes and associated disorders",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10401",
-            "name": "Diabetes Treatment and Management",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2062573090",
-          "https://openalex.org/W2807893746"
-        ],
-        "research_question": "How are Diabetes and associated disorders and Diabetes Treatment and Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Diabetes and associated disorders and Diabetes Treatment and Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12393",
-            "name": "Workplace Spirituality and Leadership",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W1996537012",
-          "https://openalex.org/W2005058784"
-        ],
-        "research_question": "How are Religion, Spirituality, and Psychology and Workplace Spirituality and Leadership connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Religion, Spirituality, and Psychology and Workplace Spirituality and Leadership will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12485",
-            "name": "Optimism, Hope, and Well-being",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W38293527",
-          "https://openalex.org/W2005129162"
-        ],
-        "research_question": "How are Religion, Spirituality, and Psychology and Optimism, Hope, and Well-being connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Religion, Spirituality, and Psychology and Optimism, Hope, and Well-being will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T13150",
-            "name": "Study and Philosophy of Religion",
+            "id": "https://openalex.org/T14386",
+            "name": "Libraries, Manuscripts, and Books",
             "field": "Arts and Humanities",
             "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11895",
+            "name": "Cultural Capital and Social Class",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 2,
+        "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2005058784",
-          "https://openalex.org/W2113891239"
+          "https://openalex.org/W3214703449"
         ],
-        "research_question": "How are Religion, Spirituality, and Psychology and Study and Philosophy of Religion connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Religion, Spirituality, and Psychology and Study and Philosophy of Religion will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Libraries, Manuscripts, and Books and Cultural Capital and Social Class connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Libraries, Manuscripts, and Books and Cultural Capital and Social Class will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T10341",
-            "name": "Coral and Marine Ecosystems Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12142",
-            "name": "Marine Invertebrate Physiology and Ecology",
+            "id": "https://openalex.org/T11495",
+            "name": "Animal Virus Infections Studies",
             "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           }
         ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W1991462310"
+          "https://openalex.org/W2143233237"
         ],
-        "research_question": "How are Coral and Marine Ecosystems Studies and Marine Invertebrate Physiology and Ecology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Coral and Marine Ecosystems Studies and Marine Invertebrate Physiology and Ecology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Viral gastroenteritis research and epidemiology and Animal Virus Infections Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Viral gastroenteritis research and epidemiology and Animal Virus Infections Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11970",
+            "name": "Molecular Biology Techniques and Applications",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1650197172"
+        ],
+        "research_question": "How are Viral gastroenteritis research and epidemiology and Molecular Biology Techniques and Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Viral gastroenteritis research and epidemiology and Molecular Biology Techniques and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4392,45 +4235,44 @@
       "experimenter",
       "reviewer"
     ],
-    "candidate_leads_generated": 22,
-    "new_candidate_leads": 8,
+    "candidate_leads_generated": 16,
+    "new_candidate_leads": 6,
     "selected_next_investigation": {
-      "id": "lead-62388fcb2765d163",
-      "key": "https://openalex.org/T10618|https://openalex.org/T11310",
+      "id": "lead-4194aa08b82ccbf9",
+      "key": "https://openalex.org/T10486|https://openalex.org/T10976",
       "topics": [
         {
-          "id": "https://openalex.org/T10618",
-          "name": "Aortic Disease and Treatment Approaches",
+          "id": "https://openalex.org/T10976",
+          "name": "Viral gastroenteritis research and epidemiology",
           "field": "Medicine",
           "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T11310",
-          "name": "Connective tissue disorders research",
-          "field": "Biochemistry, Genetics and Molecular Biology",
+          "id": "https://openalex.org/T10486",
+          "name": "Salmonella and Campylobacter epidemiology",
+          "field": "Agricultural and Biological Sciences",
           "domain": "Life Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Aortic Disease and Treatment Approaches and Connective tissue disorders research associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Aortic Disease and Treatment Approaches and Connective tissue disorders research; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Viral gastroenteritis research and epidemiology and Salmonella and Campylobacter epidemiology associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Viral gastroenteritis research and epidemiology and Salmonella and Campylobacter epidemiology; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 4,
+        "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2161722088",
-          "https://openalex.org/W4307934708",
-          "https://openalex.org/W2613454590",
-          "https://openalex.org/W2943391239"
+          "https://openalex.org/W2114053580",
+          "https://openalex.org/W2127653958",
+          "https://openalex.org/W2006763045"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7557,
+      "priority_score": 0.7411,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.529,
+        "literature_signal": 0.455,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4469,42 +4311,41 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-62388fcb2765d163",
-        "key": "https://openalex.org/T10618|https://openalex.org/T11310",
+        "id": "lead-4194aa08b82ccbf9",
+        "key": "https://openalex.org/T10486|https://openalex.org/T10976",
         "topics": [
           {
-            "id": "https://openalex.org/T10618",
-            "name": "Aortic Disease and Treatment Approaches",
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11310",
-            "name": "Connective tissue disorders research",
-            "field": "Biochemistry, Genetics and Molecular Biology",
+            "id": "https://openalex.org/T10486",
+            "name": "Salmonella and Campylobacter epidemiology",
+            "field": "Agricultural and Biological Sciences",
             "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Aortic Disease and Treatment Approaches and Connective tissue disorders research associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Aortic Disease and Treatment Approaches and Connective tissue disorders research; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Viral gastroenteritis research and epidemiology and Salmonella and Campylobacter epidemiology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Viral gastroenteritis research and epidemiology and Salmonella and Campylobacter epidemiology; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 4,
+          "coassigned_work_count": 3,
           "example_work_ids": [
-            "https://openalex.org/W2161722088",
-            "https://openalex.org/W4307934708",
-            "https://openalex.org/W2613454590",
-            "https://openalex.org/W2943391239"
+            "https://openalex.org/W2114053580",
+            "https://openalex.org/W2127653958",
+            "https://openalex.org/W2006763045"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7557,
+        "priority_score": 0.7411,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
+          "literature_signal": 0.455,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4542,30 +4383,104 @@
         }
       },
       {
-        "id": "lead-fc688b777e79f6c5",
-        "key": "https://openalex.org/T10401|https://openalex.org/T11171",
+        "id": "lead-39febe31df8fa919",
+        "key": "https://openalex.org/T10596|https://openalex.org/T10976",
         "topics": [
           {
-            "id": "https://openalex.org/T11171",
-            "name": "Diabetes and associated disorders",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T10401",
-            "name": "Diabetes Treatment and Management",
-            "field": "Medicine",
+            "id": "https://openalex.org/T10596",
+            "name": "Child Nutrition and Water Access",
+            "field": "Nursing",
             "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Diabetes and associated disorders and Diabetes Treatment and Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Diabetes and associated disorders and Diabetes Treatment and Management; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Viral gastroenteritis research and epidemiology and Child Nutrition and Water Access associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Viral gastroenteritis research and epidemiology and Child Nutrition and Water Access; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 5,
+          "example_work_ids": [
+            "https://openalex.org/W2114053580",
+            "https://openalex.org/W2127653958",
+            "https://openalex.org/W2115158463",
+            "https://openalex.org/W2891808294",
+            "https://openalex.org/W2006763045"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7227,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.589,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-39dc1fce9956247d",
+        "key": "https://openalex.org/T10976|https://openalex.org/T11086",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11086",
+            "name": "Parasitic Infections and Diagnostics",
+            "field": "Immunology and Microbiology",
+            "domain": "Life Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Viral gastroenteritis research and epidemiology and Parasitic Infections and Diagnostics associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Viral gastroenteritis research and epidemiology and Parasitic Infections and Diagnostics; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2062573090",
-            "https://openalex.org/W2807893746"
+            "https://openalex.org/W2170749337",
+            "https://openalex.org/W1650197172"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4613,45 +4528,42 @@
         }
       },
       {
-        "id": "lead-889e3129204d67c5",
-        "key": "https://openalex.org/T10341|https://openalex.org/T12806",
+        "id": "lead-236e191336c49386",
+        "key": "https://openalex.org/T10976|https://openalex.org/T11495",
         "topics": [
           {
-            "id": "https://openalex.org/T10341",
-            "name": "Coral and Marine Ecosystems Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12806",
-            "name": "Ocean Acidification Effects and Responses",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11495",
+            "name": "Animal Virus Infections Studies",
+            "field": "Agricultural and Biological Sciences",
+            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Coral and Marine Ecosystems Studies and Ocean Acidification Effects and Responses associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Coral and Marine Ecosystems Studies and Ocean Acidification Effects and Responses; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Viral gastroenteritis research and epidemiology and Animal Virus Infections Studies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Viral gastroenteritis research and epidemiology and Animal Virus Infections Studies; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 4,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W2123920115",
-            "https://openalex.org/W2142598180",
-            "https://openalex.org/W1991462310",
-            "https://openalex.org/W2596630349"
+            "https://openalex.org/W2143233237"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4686,117 +4598,42 @@
         }
       },
       {
-        "id": "lead-be236c8597913d80",
-        "key": "https://openalex.org/T10509|https://openalex.org/T11388",
+        "id": "lead-ab1d78ebc89c61f8",
+        "key": "https://openalex.org/T10976|https://openalex.org/T11970",
         "topics": [
           {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10976",
+            "name": "Viral gastroenteritis research and epidemiology",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T11388",
-            "name": "Grief, Bereavement, and Mental Health",
-            "field": "Psychology",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Religion, Spirituality, and Psychology and Grief, Bereavement, and Mental Health associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Religion, Spirituality, and Psychology and Grief, Bereavement, and Mental Health; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 4,
-          "example_work_ids": [
-            "https://openalex.org/W38293527",
-            "https://openalex.org/W2005129162",
-            "https://openalex.org/W2005563370",
-            "https://openalex.org/W4255321924"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7107,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.529,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-8ac470a081e1aed4",
-        "key": "https://openalex.org/T10031|https://openalex.org/T11171",
-        "topics": [
-          {
-            "id": "https://openalex.org/T11171",
-            "name": "Diabetes and associated disorders",
+            "id": "https://openalex.org/T11970",
+            "name": "Molecular Biology Techniques and Applications",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10031",
-            "name": "T-cell and B-cell Immunology",
-            "field": "Immunology and Microbiology",
-            "domain": "Life Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Diabetes and associated disorders and T-cell and B-cell Immunology associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Diabetes and associated disorders and T-cell and B-cell Immunology; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Viral gastroenteritis research and epidemiology and Molecular Biology Techniques and Applications associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Viral gastroenteritis research and epidemiology and Molecular Biology Techniques and Applications; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1519521580",
-            "https://openalex.org/W2079490247",
-            "https://openalex.org/W2148067809"
+            "https://openalex.org/W1650197172"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
-        "cross_domain": false,
+        "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
+        "priority_score": 0.6955,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
+          "cross_domain_breadth": 1.0
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -4831,112 +4668,39 @@
         }
       },
       {
-        "id": "lead-8bc7103f89ce5fa9",
-        "key": "https://openalex.org/T10341|https://openalex.org/T10647",
+        "id": "lead-e096feb057d1e91b",
+        "key": "https://openalex.org/T11895|https://openalex.org/T14386",
         "topics": [
           {
-            "id": "https://openalex.org/T10341",
-            "name": "Coral and Marine Ecosystems Studies",
-            "field": "Environmental Science",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T14386",
+            "name": "Libraries, Manuscripts, and Books",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T10647",
-            "name": "Coastal and Marine Dynamics",
-            "field": "Earth and Planetary Sciences",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Coral and Marine Ecosystems Studies and Coastal and Marine Dynamics associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Coral and Marine Ecosystems Studies and Coastal and Marine Dynamics; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2123920115",
-            "https://openalex.org/W2596630349",
-            "https://openalex.org/W2164337693"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6961,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 0.55
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-3d8c63dac02d9d0e",
-        "key": "https://openalex.org/T10509|https://openalex.org/T12393",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
+            "id": "https://openalex.org/T11895",
+            "name": "Cultural Capital and Social Class",
             "field": "Social Sciences",
             "domain": "Social Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12393",
-            "name": "Workplace Spirituality and Leadership",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Religion, Spirituality, and Psychology and Workplace Spirituality and Leadership associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Religion, Spirituality, and Psychology and Workplace Spirituality and Leadership; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Libraries, Manuscripts, and Books and Cultural Capital and Social Class associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Libraries, Manuscripts, and Books and Cultural Capital and Social Class; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 2,
+          "coassigned_work_count": 1,
           "example_work_ids": [
-            "https://openalex.org/W1996537012",
-            "https://openalex.org/W2005058784"
+            "https://openalex.org/W3214703449"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": false,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "priority_score": 0.6505,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "literature_signal": 0.228,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -4974,40 +4738,101 @@
         }
       },
       {
-        "id": "lead-daa7274293ff3eaa",
-        "key": "https://openalex.org/T10509|https://openalex.org/T12485",
+        "id": "quant-96f51a764b8910f5",
+        "key": "quant:gdp_per_capita|health_spending",
         "topics": [
           {
-            "id": "https://openalex.org/T10509",
-            "name": "Religion, Spirituality, and Psychology",
-            "field": "Social Sciences",
-            "domain": "Social Sciences"
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           },
           {
-            "id": "https://openalex.org/T12485",
-            "name": "Optimism, Hope, and Well-being",
-            "field": "Psychology",
-            "domain": "Social Sciences"
+            "name": "Current health expenditure per capita (US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Religion, Spirituality, and Psychology and Optimism, Hope, and Well-being associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Religion, Spirituality, and Psychology and Optimism, Hope, and Well-being; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
         "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W38293527",
-            "https://openalex.org/W2005129162"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
         },
         "dataset_leads": [],
         "cross_domain": false,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.6772,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
         "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "quant-45103382eaa5fdcc",
+        "key": "quant:gdp_per_capita|unemployment",
+        "topics": [
+          {
+            "name": "GDP per capita (constant 2015 US$)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          },
+          {
+            "name": "Unemployment (% of labor force)",
+            "field": "Existing quantitative analysis",
+            "domain": "Cross-country indicators"
+          }
+        ],
+        "research_question": "Does the association between GDP per capita (constant 2015 US$) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
+        "candidate_hypothesis": "The observed association may persist under alternative measures, time lags and plausible confounder controls.",
+        "null_hypothesis": "The observed association is not robust to reasonable alternative specifications.",
+        "literature_signal": {
+          "coassigned_work_count": 0,
+          "example_work_ids": [],
+          "interpretation": "Quantitative lead from the existing exploratory pipeline."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "quantitative_research_lead_not_causal",
+        "priority_score": 0.35,
+        "priority_components": {
+          "novelty_to_agent_memory": 0.15,
+          "literature_signal": 0.0,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 0.55
@@ -5046,8 +4871,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 112,
-      "distinct_hypothesis_keys_seen": 1207,
+      "cycles_completed": 113,
+      "distinct_hypothesis_keys_seen": 1213,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8436,14 +8261,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between Current health expenditure per capita (US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8525,31 +8350,6 @@
         "notes": "Dataset-level licences and attribution requirements must be checked individually."
       },
       {
-        "id": "pubmed",
-        "name": "PubMed / NCBI E-utilities",
-        "domains": [
-          "biology",
-          "medicine",
-          "public_health",
-          "neuroscience",
-          "psychology"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "clinical",
-          "disease",
-          "health",
-          "medical",
-          "brain",
-          "mental health"
-        ],
-        "access": "public_api",
-        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
-      },
-      {
         "id": "zenodo",
         "name": "Zenodo Open Research Data",
         "domains": [
@@ -8590,17 +8390,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "health_spending",
-        "infant_mortality"
+        "infant_mortality",
+        "urban_population"
       ],
-      "priority_score": 0.7424,
+      "priority_score": 0.9892,
       "selected_labels": [
-        "Current health expenditure per capita (US$)",
-        "Infant mortality (per 1,000 live births)"
+        "Infant mortality (per 1,000 live births)",
+        "Urban population (% of total)"
       ],
-      "selection_score": 0.123733,
+      "selection_score": 0.12365,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between Current health expenditure per capita (US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8609,8 +8409,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 136,
-    "next_question": "Does the association between Current health expenditure per capita (US$) and Infant mortality (per 1,000 live births) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 137,
+    "next_question": "Does the association between Infant mortality (per 1,000 live births) and Urban population (% of total) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
