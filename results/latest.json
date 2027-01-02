@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "SOCIETY-X",
-  "run_id": "20270101T234406Z",
-  "started_at": "2027-01-01T23:43:51.551155+00:00",
-  "completed_at": "2027-01-01T23:44:06.599454+00:00",
+  "run_id": "20270102T062938Z",
+  "started_at": "2027-01-02T06:29:21.965364+00:00",
+  "completed_at": "2027-01-02T06:29:38.699215+00:00",
   "runtime": {
     "python": "3.12.16",
     "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
@@ -20,43 +20,43 @@
     "life_expectancy": {
       "indicator_code": "SP.DYN.LE00.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     },
     "gdp_per_capita": {
       "indicator_code": "NY.GDP.PCAP.KD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     },
     "infant_mortality": {
       "indicator_code": "SP.DYN.IMRT.IN",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     },
     "urban_population": {
       "indicator_code": "SP.URB.TOTL.IN.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     },
     "health_spending": {
       "indicator_code": "SH.XPD.CHEX.PC.CD",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     },
     "unemployment": {
       "indicator_code": "SL.UEM.TOTL.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     },
     "literacy": {
       "indicator_code": "SE.ADT.LITR.ZS",
       "url": "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2000%3A2023&format=json&per_page=20000",
-      "retrieved_at": "2027-01-01T23:43:51.551155+00:00",
+      "retrieved_at": "2027-01-02T06:29:21.965364+00:00",
       "provider": "World Bank"
     }
   },
@@ -80,30 +80,30 @@
   },
   "biodiversity_observation": {
     "annual_coordinate_occurrence_record_counts": {
-      "2023": 290061066,
-      "2022": 253916066,
-      "2021": 241957221,
-      "2020": 214951721,
-      "2019": 187121980,
-      "2018": 161092580,
-      "2017": 154197947,
-      "2016": 141233655,
-      "2015": 114219630,
-      "2014": 106938823,
-      "2013": 91842340,
-      "2012": 83603648,
-      "2011": 71371500,
-      "2010": 65508098,
-      "2009": 56736417,
-      "2008": 49355307,
-      "2007": 45527247,
-      "2006": 40602863,
-      "2005": 38093252,
-      "2004": 34091782,
-      "2003": 30685152,
-      "2002": 28834139,
-      "2001": 26217349,
-      "2000": 25618289
+      "2023": 290098652,
+      "2022": 253943016,
+      "2021": 241983873,
+      "2020": 214971044,
+      "2019": 187140762,
+      "2018": 161099723,
+      "2017": 154201803,
+      "2016": 141237192,
+      "2015": 114222667,
+      "2014": 106941154,
+      "2013": 91844365,
+      "2012": 83605190,
+      "2011": 71373112,
+      "2010": 65509607,
+      "2009": 56738079,
+      "2008": 49357028,
+      "2007": 45528535,
+      "2006": 40603621,
+      "2005": 38093987,
+      "2004": 34092260,
+      "2003": 30685842,
+      "2002": 28837119,
+      "2001": 26218099,
+      "2000": 25618574
     },
     "provenance": {
       "provider": "Global Biodiversity Information Facility",
@@ -3948,114 +3948,114 @@
     "provider": "OpenAlex Topics API",
     "topics_sampled": 80,
     "new_topics_this_cycle": 12,
-    "new_topics_in_sample": 60,
+    "new_topics_in_sample": 52,
     "topics_discovered": [
       {
-        "id": "https://openalex.org/T10975",
-        "name": "Bone Tumor Diagnosis and Treatments",
-        "description": "This cluster of papers focuses on the diagnosis, treatment, and molecular understanding of various bone tumors and tumor-like conditions in the skeletal system, including chondrosarcoma, chordoma, osteoid osteoma, giant cell tumor, fibrous dysplasia, aneurysmal bone cyst, Ollier disease, Maffucci syndrome, enchondroma, and mesenchymal chondrosarcoma.",
-        "works_count": 81469,
+        "id": "https://openalex.org/T10916",
+        "name": "Surgical Simulation and Training",
+        "description": "This cluster of papers focuses on advancements in surgical simulation and training techniques, particularly in the context of laparoscopic and robotic surgery. It explores the impact of virtual reality training on surgical skills, the assessment of technical skills, the transfer of skills from simulation to the operating room, and the use of telesurgery. The papers also discuss the influence of stress on surgical performance and the evolving landscape of medical education in the field of surgery.",
+        "works_count": 52344,
         "field": "Medicine",
-        "subfield": "Orthopedics and Sports Medicine",
+        "subfield": "Surgery",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12859",
-        "name": "Cell Image Analysis Techniques",
-        "description": "This cluster of papers covers advanced techniques and tools in bioimage analysis, microscopy, and high-content screening. It includes topics such as machine learning for cellular image analysis, automated neuronal morphology reconstruction, deep learning applications, and phenotypic profiling of cellular responses. The papers also discuss the use of advanced image processing methods and the integration of high-throughput microscopy in drug discovery.",
-        "works_count": 53209,
+        "id": "https://openalex.org/T11884",
+        "name": "Redox biology and oxidative stress",
+        "description": "This cluster of papers explores the role of reactive oxygen species (ROS) and redox signaling in cellular processes, focusing on mechanisms of redox regulation, oxidative stress, and the involvement of antioxidant systems such as thioredoxin and peroxiredoxins. It delves into the signaling functions of hydrogen peroxide, glutathione catalysis, protein carbonylation, and the maintenance of cellular redox homeostasis.",
+        "works_count": 53070,
         "field": "Biochemistry, Genetics and Molecular Biology",
-        "subfield": "Biophysics",
+        "subfield": "Molecular Biology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T12984",
-        "name": "Transport and Logistics Innovations",
-        "description": "This cluster of papers focuses on various aspects of transportation and logistics management, including logistics systems design, sustainable human resource management, digitalization, supply chain optimization, and railway transportation. It explores topics such as the impact of human resource management on competitiveness, sustainability in globalized transportation, and the application of digital technologies for knowledge sharing and smart maintenance. The cluster reflects a multidisciplinary approach to addressing challenges and opportunities in the transportation and logistics sector.",
-        "works_count": 84357,
+        "id": "https://openalex.org/T10842",
+        "name": "Railway Engineering and Dynamics",
+        "description": "This cluster of papers focuses on the dynamics of railway track and vehicles, including topics such as ground vibration, wheel-rail contact, high-speed trains, ballast behavior, dynamic interaction, track maintenance, vibration prediction, bridge dynamics, and rolling contact fatigue.",
+        "works_count": 139795,
         "field": "Engineering",
-        "subfield": "Industrial and Manufacturing Engineering",
+        "subfield": "Mechanical Engineering",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T11499",
-        "name": "ICT Impact and Policies",
-        "description": "This cluster of papers focuses on the relationship between telecommunications infrastructure, economic development, and digital divide. It covers topics such as the impact of ICT on economic growth, broadband access in rural areas, network neutrality, and the diffusion of mobile telecommunications services. The cluster also discusses the role of regulation and policy in bridging the digital divide and promoting equitable access to telecommunications technologies.",
-        "works_count": 124245,
-        "field": "Economics, Econometrics and Finance",
-        "subfield": "Economics and Econometrics",
+        "id": "https://openalex.org/T13342",
+        "name": "Art History and Market Analysis",
+        "description": "This cluster of papers explores the dynamics of art as an investment, including the behavior of art markets, price determinants, financial returns, risk, and the role of collecting and reputation. It also delves into the concept of art as a financial asset and its potential for portfolio diversification. The cluster investigates market inefficiencies, auction effects, and the impact of factors such as age, location, and historical context on art prices.",
+        "works_count": 134872,
+        "field": "Arts and Humanities",
+        "subfield": "Visual Arts and Performing Arts",
         "domain": "Social Sciences"
       },
       {
-        "id": "https://openalex.org/T12068",
-        "name": "Neonatal Health and Biochemistry",
-        "description": "This cluster of papers focuses on the management, genetic aspects, and complications of hyperbilirubinemia in newborn infants. It covers topics such as glucose-6-phosphate dehydrogenase deficiency, neonatal jaundice, bilirubin metabolism, kernicterus, phototherapy, UGT1A1 gene mutations, neurotoxicity, bilirubin measurement methods, genetic variants associated with hyperbilirubinemia, and the importance of newborn screening programs.",
-        "works_count": 43152,
+        "id": "https://openalex.org/T12664",
+        "name": "Clinical practice guidelines implementation",
+        "description": "This cluster of papers focuses on the development, evaluation, and implementation of clinical practice guidelines in healthcare. It covers topics such as the quality assessment of guidelines, evidence-based medicine, international collaboration in guideline development, and the impact of pathways on patient outcomes.",
+        "works_count": 43985,
         "field": "Medicine",
-        "subfield": "Pediatrics, Perinatology and Child Health",
+        "subfield": "Public Health, Environmental and Occupational Health",
         "domain": "Health Sciences"
       },
       {
-        "id": "https://openalex.org/T12003",
-        "name": "Bioenergy crop production and management",
-        "description": "This cluster of papers explores the development, cultivation, and impacts of bioenergy crops, with a focus on perennial grasses such as switchgrass and miscanthus. It covers topics such as biomass production, energy balance, soil carbon sequestration, genetic improvement, and environmental implications of cultivating bioenergy crops. The research aims to understand the potential of these crops for sustainable energy production and their effects on agricultural landscapes.",
-        "works_count": 30580,
-        "field": "Agricultural and Biological Sciences",
-        "subfield": "Agronomy and Crop Science",
+        "id": "https://openalex.org/T11767",
+        "name": "Poxvirus research and outbreaks",
+        "description": "This cluster of papers focuses on the epidemiology, pathobiology, and immune response to monkeypox virus infection in humans. It covers topics such as viral transmission, smallpox vaccination, immune evasion mechanisms, zoonotic aspects, and the clinical management of monkeypox cases.",
+        "works_count": 47209,
+        "field": "Immunology and Microbiology",
+        "subfield": "Virology",
         "domain": "Life Sciences"
       },
       {
-        "id": "https://openalex.org/T10667",
-        "name": "Emotion and Mood Recognition",
-        "description": "This cluster of papers focuses on the recognition and analysis of emotions from various modalities such as facial expressions, physiological signals, and speech. It explores the use of deep learning, affective computing, and multimodal data for emotion recognition in applications including human-computer interaction.",
-        "works_count": 78025,
-        "field": "Computer Science",
-        "subfield": "Artificial Intelligence",
-        "domain": "Physical Sciences"
-      },
-      {
-        "id": "https://openalex.org/T14124",
-        "name": "Food, Nutrition, and Cultural Practices",
-        "description": "This cluster of papers covers a wide range of topics related to food and nutrition, including dietary requirements, cultural identity, sustainability, health, food programs, economic development, and globalization. The papers explore the intersection of food with social, cultural, economic, and health aspects, providing insights into the complexities of food systems and their impact on society.",
-        "works_count": 89763,
-        "field": "Social Sciences",
-        "subfield": "Anthropology",
-        "domain": "Social Sciences"
-      },
-      {
-        "id": "https://openalex.org/T13091",
-        "name": "Human Health and Disease",
-        "description": "This cluster of papers focuses on the assessment and management of health risks in children and adolescents, covering factors such as environmental exposure, oxidative stress, educational technologies, nutrition, and physical development. The research also delves into hygienic assessments, epidemiological wellbeing, and the impact of socioeconomic factors on child health.",
-        "works_count": 41047,
-        "field": "Medicine",
-        "subfield": "Pediatrics, Perinatology and Child Health",
-        "domain": "Health Sciences"
-      },
-      {
-        "id": "https://openalex.org/T11337",
-        "name": "Tryptophan and brain disorders",
-        "description": "This cluster of papers explores the intricate relationship between the immune system and the brain, focusing on neuroinflammation, cytokine signaling, and the impact of immune activation on psychiatric disorders such as depression and schizophrenia. The role of tryptophan metabolism, oxidative stress, and maternal immune activation in influencing brain function and behavior is also a key area of investigation.",
-        "works_count": 27111,
-        "field": "Neuroscience",
-        "subfield": "Biological Psychiatry",
-        "domain": "Life Sciences"
-      },
-      {
-        "id": "https://openalex.org/T12613",
-        "name": "X-ray Diffraction in Crystallography",
-        "description": "This cluster of papers focuses on the advances in powder diffraction analysis, including topics such as crystallography, structure determination, pair distribution function, nanoparticles, Rietveld refinement, total scattering, high-resolution X-ray diffraction, and quantitative phase analysis.",
-        "works_count": 74561,
+        "id": "https://openalex.org/T10607",
+        "name": "Magnetic and transport properties of perovskites and related materials",
+        "description": "This cluster of papers explores the advancements in magnetocaloric materials research, focusing on topics such as perovskite structures, colossal magnetoresistance, phase separation, electronic structure, spin state transition, and applications at room temperature. The papers cover a wide range of experimental and theoretical studies aimed at understanding and improving the properties of magnetocaloric materials for potential energy-efficient cooling applications.",
+        "works_count": 83780,
         "field": "Materials Science",
-        "subfield": "Materials Chemistry",
+        "subfield": "Electronic, Optical and Magnetic Materials",
         "domain": "Physical Sciences"
       },
       {
-        "id": "https://openalex.org/T14489",
-        "name": "Basque language and culture studies",
-        "description": "This cluster of papers focuses on various aspects of Basque nationalism, including the history of ETA, the Basque diaspora, identity, terrorism, language, culture, and gender. It also delves into the literature and history of the Basque people, providing a comprehensive exploration of Basque nationalism and culture.",
-        "works_count": 76313,
+        "id": "https://openalex.org/T13607",
+        "name": "Academic Publishing and Open Access",
+        "description": "This cluster of papers explores the evolving role of preprints, particularly in the context of COVID-19, and their impact on scientific communication. It discusses the benefits, challenges, and ethical considerations surrounding preprints, as well as their influence on research dissemination, peer review processes, and public trust in scientific findings.",
+        "works_count": 102026,
         "field": "Social Sciences",
-        "subfield": "Cultural Studies",
+        "subfield": "Library and Information Sciences",
+        "domain": "Social Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11819",
+        "name": "Data-Driven Disease Surveillance",
+        "description": "This cluster of papers focuses on the use of digital data sources such as search engine queries, social media content, and internet usage patterns for disease surveillance, tracking epidemics, and early detection of infectious diseases. It also explores the application of tools like Google Trends and Geographic Information Systems in public health informatics for monitoring and analyzing epidemiological patterns.",
+        "works_count": 38676,
+        "field": "Medicine",
+        "subfield": "Epidemiology",
+        "domain": "Health Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11677",
+        "name": "Congenital heart defects research",
+        "description": "This cluster of papers explores the molecular mechanisms underlying cardiac development, regeneration, and congenital heart defects. It covers topics such as cardiomyocyte renewal, cardiac progenitor populations, endothelial cell-lineage analysis, neural crest contributions, epicardial progenitors, Wnt signaling, T-box genes, and the potential of microRNA therapy for cardiac regeneration.",
+        "works_count": 24702,
+        "field": "Biochemistry, Genetics and Molecular Biology",
+        "subfield": "Molecular Biology",
+        "domain": "Life Sciences"
+      },
+      {
+        "id": "https://openalex.org/T11557",
+        "name": "Lubricants and Their Additives",
+        "description": "This cluster of papers focuses on the tribological properties, including friction and wear, of various lubricants and additives such as nanoparticles, ionic liquids, and graphene. It also explores the development of biodegradable and renewable resource-based lubricants for environmentally friendly applications.",
+        "works_count": 79871,
+        "field": "Engineering",
+        "subfield": "Mechanical Engineering",
+        "domain": "Physical Sciences"
+      },
+      {
+        "id": "https://openalex.org/T12645",
+        "name": "European history and politics",
+        "description": "This cluster of papers explores various aspects of Nazi Germany, including propaganda, forced labor, sexuality, gender, and the postwar period in Europe. It delves into the social and cultural history of Nazi Germany, examining topics such as consumerism, homosexuality, occupation policies, and the experiences of different groups during World War II.",
+        "works_count": 88264,
+        "field": "Social Sciences",
+        "subfield": "Political Science and International Relations",
         "domain": "Social Sciences"
       }
     ],
@@ -4069,302 +4069,308 @@
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10916",
+            "name": "Surgical Simulation and Training",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13114",
-            "name": "Image Processing Techniques and Applications",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11238",
+            "name": "Simulation-Based Education in Healthcare",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 6,
         "example_work_ids": [
-          "https://openalex.org/W2167279371",
-          "https://openalex.org/W2099540110",
-          "https://openalex.org/W2138825607",
-          "https://openalex.org/W2580035316",
-          "https://openalex.org/W2124733101"
+          "https://openalex.org/W2075057776",
+          "https://openalex.org/W2109498513",
+          "https://openalex.org/W2085487772",
+          "https://openalex.org/W2005426419",
+          "https://openalex.org/W2028526180"
         ],
-        "research_question": "How are Cell Image Analysis Techniques and Image Processing Techniques and Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cell Image Analysis Techniques and Image Processing Techniques and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Surgical Simulation and Training and Simulation-Based Education in Healthcare connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Surgical Simulation and Training and Simulation-Based Education in Healthcare will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
+            "id": "https://openalex.org/T10916",
+            "name": "Surgical Simulation and Training",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10254",
+            "name": "Innovations in Medical Education",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 5,
+        "example_work_ids": [
+          "https://openalex.org/W2109498513",
+          "https://openalex.org/W2085487772",
+          "https://openalex.org/W2028526180",
+          "https://openalex.org/W1967929908",
+          "https://openalex.org/W2107835408"
+        ],
+        "research_question": "How are Surgical Simulation and Training and Innovations in Medical Education connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Surgical Simulation and Training and Innovations in Medical Education will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11986",
-            "name": "Scientific Computing and Data Management",
+            "id": "https://openalex.org/T10445",
+            "name": "Antioxidant Activity and Oxidative Stress",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 4,
+        "example_work_ids": [
+          "https://openalex.org/W2165201727",
+          "https://openalex.org/W2147993424",
+          "https://openalex.org/W2048553024",
+          "https://openalex.org/W1976599392"
+        ],
+        "research_question": "How are Redox biology and oxidative stress and Antioxidant Activity and Oxidative Stress connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Redox biology and oxidative stress and Antioxidant Activity and Oxidative Stress will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13342",
+            "name": "Art History and Market Analysis",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10047",
+            "name": "Financial Markets and Investment Strategies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "coassigned_work_count": 3,
+        "example_work_ids": [
+          "https://openalex.org/W3123292495",
+          "https://openalex.org/W1535207148",
+          "https://openalex.org/W2130257183"
+        ],
+        "research_question": "How are Art History and Market Analysis and Financial Markets and Investment Strategies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art History and Market Analysis and Financial Markets and Investment Strategies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13342",
+            "name": "Art History and Market Analysis",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11182",
+            "name": "Auction Theory and Applications",
             "field": "Decision Sciences",
             "domain": "Social Sciences"
           }
         ],
         "coassigned_work_count": 3,
         "example_work_ids": [
-          "https://openalex.org/W2167279371",
-          "https://openalex.org/W2099540110",
-          "https://openalex.org/W2580035316"
+          "https://openalex.org/W3123292495",
+          "https://openalex.org/W2092224324",
+          "https://openalex.org/W2130257183"
         ],
-        "research_question": "How are Cell Image Analysis Techniques and Scientific Computing and Data Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cell Image Analysis Techniques and Scientific Computing and Data Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Art History and Market Analysis and Auction Theory and Applications connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art History and Market Analysis and Auction Theory and Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       },
       {
         "topics": [
           {
-            "id": "https://openalex.org/T12984",
-            "name": "Transport and Logistics Innovations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10539",
-            "name": "Sustainable Supply Chain Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 3,
-        "example_work_ids": [
-          "https://openalex.org/W2019556957",
-          "https://openalex.org/W2955715563",
-          "https://openalex.org/W2791886685"
-        ],
-        "research_question": "How are Transport and Logistics Innovations and Sustainable Supply Chain Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Transport and Logistics Innovations and Sustainable Supply Chain Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10975",
-            "name": "Bone Tumor Diagnosis and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12820",
-            "name": "Chromatin Remodeling and Cancer",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2011376261",
-          "https://openalex.org/W2056155872"
-        ],
-        "research_question": "How are Bone Tumor Diagnosis and Treatments and Chromatin Remodeling and Cancer connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Bone Tumor Diagnosis and Treatments and Chromatin Remodeling and Cancer will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T10975",
-            "name": "Bone Tumor Diagnosis and Treatments",
-            "field": "Medicine",
-            "domain": "Health Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11787",
-            "name": "Oral and Maxillofacial Pathology",
-            "field": "Dentistry",
-            "domain": "Health Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W2081185676",
-          "https://openalex.org/W2141597812"
-        ],
-        "research_question": "How are Bone Tumor Diagnosis and Treatments and Oral and Maxillofacial Pathology connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Bone Tumor Diagnosis and Treatments and Oral and Maxillofacial Pathology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10036",
-            "name": "Advanced Neural Network Applications",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W3111521801",
-          "https://openalex.org/W2975634117"
-        ],
-        "research_question": "How are Cell Image Analysis Techniques and Advanced Neural Network Applications connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cell Image Analysis Techniques and Advanced Neural Network Applications will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10052",
-            "name": "Medical Image Segmentation Techniques",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W3111521801",
-          "https://openalex.org/W2975634117"
-        ],
-        "research_question": "How are Cell Image Analysis Techniques and Medical Image Segmentation Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cell Image Analysis Techniques and Medical Image Segmentation Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12984",
-            "name": "Transport and Logistics Innovations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10003",
-            "name": "Innovation and Knowledge Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W1965906234",
-          "https://openalex.org/W1549496968"
-        ],
-        "research_question": "How are Transport and Logistics Innovations and Innovation and Knowledge Management connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Transport and Logistics Innovations and Innovation and Knowledge Management will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12984",
-            "name": "Transport and Logistics Innovations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T11114",
-            "name": "Service and Product Innovation",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "coassigned_work_count": 2,
-        "example_work_ids": [
-          "https://openalex.org/W1965906234",
-          "https://openalex.org/W1549496968"
-        ],
-        "research_question": "How are Transport and Logistics Innovations and Service and Product Innovation connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Transport and Logistics Innovations and Service and Product Innovation will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12923",
-            "name": "Digital Image Processing Techniques",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2138825607"
-        ],
-        "research_question": "How are Cell Image Analysis Techniques and Digital Image Processing Techniques connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cell Image Analysis Techniques and Digital Image Processing Techniques will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T12874",
-            "name": "Digital Imaging for Blood Diseases",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "coassigned_work_count": 1,
-        "example_work_ids": [
-          "https://openalex.org/W2107554012"
-        ],
-        "research_question": "How are Cell Image Analysis Techniques and Digital Imaging for Blood Diseases connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between Cell Image Analysis Techniques and Digital Imaging for Blood Diseases will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
-        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
-        "status": "literature_derived_hypothesis_unvalidated"
-      },
-      {
-        "topics": [
-          {
-            "id": "https://openalex.org/T11499",
-            "name": "ICT Impact and Policies",
-            "field": "Economics, Econometrics and Finance",
+            "id": "https://openalex.org/T13342",
+            "name": "Art History and Market Analysis",
+            "field": "Arts and Humanities",
             "domain": "Social Sciences"
           },
           {
-            "id": "https://openalex.org/T13745",
-            "name": "Media and Digital Communication",
+            "id": "https://openalex.org/T11410",
+            "name": "Cultural Industries and Urban Development",
             "field": "Social Sciences",
             "domain": "Social Sciences"
           }
         ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W3029666056",
+          "https://openalex.org/W1580399154"
+        ],
+        "research_question": "How are Art History and Market Analysis and Cultural Industries and Urban Development connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art History and Market Analysis and Cultural Industries and Urban Development will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13013",
+            "name": "Free Radicals and Antioxidants",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2165201727",
+          "https://openalex.org/W1750690213"
+        ],
+        "research_question": "How are Redox biology and oxidative stress and Free Radicals and Antioxidants connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Redox biology and oxidative stress and Free Radicals and Antioxidants will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11747",
+            "name": "Metal-Catalyzed Oxygenation Mechanisms",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2101422765",
+          "https://openalex.org/W1750690213"
+        ],
+        "research_question": "How are Redox biology and oxidative stress and Metal-Catalyzed Oxygenation Mechanisms connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Redox biology and oxidative stress and Metal-Catalyzed Oxygenation Mechanisms will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10155",
+            "name": "Nitric Oxide and Endothelin Effects",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2147993424",
+          "https://openalex.org/W1976599392"
+        ],
+        "research_question": "How are Redox biology and oxidative stress and Nitric Oxide and Endothelin Effects connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Redox biology and oxidative stress and Nitric Oxide and Endothelin Effects will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T10916",
+            "name": "Surgical Simulation and Training",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T11984",
+            "name": "Anatomy and Medical Technology",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "coassigned_work_count": 2,
+        "example_work_ids": [
+          "https://openalex.org/W2075057776",
+          "https://openalex.org/W2005426419"
+        ],
+        "research_question": "How are Surgical Simulation and Training and Anatomy and Medical Technology connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Surgical Simulation and Training and Anatomy and Medical Technology will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13342",
+            "name": "Art History and Market Analysis",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10344",
+            "name": "Management and Organizational Studies",
+            "field": "Business, Management and Accounting",
+            "domain": "Social Sciences"
+          }
+        ],
         "coassigned_work_count": 1,
         "example_work_ids": [
-          "https://openalex.org/W2032633302"
+          "https://openalex.org/W2092224324"
         ],
-        "research_question": "How are ICT Impact and Policies and Media and Digital Communication connected, and under what conditions does that connection appear in independent empirical data?",
-        "candidate_hypothesis": "The apparent connection between ICT Impact and Policies and Media and Digital Communication will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "research_question": "How are Art History and Market Analysis and Management and Organizational Studies connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art History and Market Analysis and Management and Organizational Studies will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
+        "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
+        "status": "literature_derived_hypothesis_unvalidated"
+      },
+      {
+        "topics": [
+          {
+            "id": "https://openalex.org/T13342",
+            "name": "Art History and Market Analysis",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T12650",
+            "name": "Aesthetic Perception and Analysis",
+            "field": "Neuroscience",
+            "domain": "Life Sciences"
+          }
+        ],
+        "coassigned_work_count": 1,
+        "example_work_ids": [
+          "https://openalex.org/W1971198963"
+        ],
+        "research_question": "How are Art History and Market Analysis and Aesthetic Perception and Analysis connected, and under what conditions does that connection appear in independent empirical data?",
+        "candidate_hypothesis": "The apparent connection between Art History and Market Analysis and Aesthetic Perception and Analysis will be measurable in at least one independent empirical dataset, but its direction and mechanism remain unknown.",
         "falsification": "Reject or substantially revise this lead if independent datasets do not reproduce the relationship, if it disappears under plausible confounder controls, or if the co-classification is driven only by a small set of papers.",
         "status": "literature_derived_hypothesis_unvalidated"
       }
@@ -4389,43 +4395,43 @@
     "candidate_leads_generated": 22,
     "new_candidate_leads": 12,
     "selected_next_investigation": {
-      "id": "lead-630cd273f18b93ba",
-      "key": "https://openalex.org/T12859|https://openalex.org/T13114",
+      "id": "lead-0e84c00fd6957808",
+      "key": "https://openalex.org/T10916|https://openalex.org/T11238",
       "topics": [
         {
-          "id": "https://openalex.org/T12859",
-          "name": "Cell Image Analysis Techniques",
-          "field": "Biochemistry, Genetics and Molecular Biology",
-          "domain": "Life Sciences"
+          "id": "https://openalex.org/T10916",
+          "name": "Surgical Simulation and Training",
+          "field": "Medicine",
+          "domain": "Health Sciences"
         },
         {
-          "id": "https://openalex.org/T13114",
-          "name": "Image Processing Techniques and Applications",
-          "field": "Engineering",
-          "domain": "Physical Sciences"
+          "id": "https://openalex.org/T11238",
+          "name": "Simulation-Based Education in Healthcare",
+          "field": "Social Sciences",
+          "domain": "Social Sciences"
         }
       ],
-      "research_question": "Under what measurable conditions, if any, are Cell Image Analysis Techniques and Image Processing Techniques and Applications associated in independent empirical data?",
-      "candidate_hypothesis": "At least one measurable relationship may exist between Cell Image Analysis Techniques and Image Processing Techniques and Applications; its direction, mechanism and generality are unknown.",
+      "research_question": "Under what measurable conditions, if any, are Surgical Simulation and Training and Simulation-Based Education in Healthcare associated in independent empirical data?",
+      "candidate_hypothesis": "At least one measurable relationship may exist between Surgical Simulation and Training and Simulation-Based Education in Healthcare; its direction, mechanism and generality are unknown.",
       "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
       "literature_signal": {
-        "coassigned_work_count": 5,
+        "coassigned_work_count": 6,
         "example_work_ids": [
-          "https://openalex.org/W2167279371",
-          "https://openalex.org/W2099540110",
-          "https://openalex.org/W2138825607",
-          "https://openalex.org/W2580035316",
-          "https://openalex.org/W2124733101"
+          "https://openalex.org/W2075057776",
+          "https://openalex.org/W2109498513",
+          "https://openalex.org/W2085487772",
+          "https://openalex.org/W2005426419",
+          "https://openalex.org/W2028526180"
         ],
         "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
       },
       "dataset_leads": [],
       "cross_domain": true,
       "status": "unvalidated_research_lead",
-      "priority_score": 0.7677,
+      "priority_score": 0.7778,
       "priority_components": {
         "novelty_to_agent_memory": 1.0,
-        "literature_signal": 0.589,
+        "literature_signal": 0.639,
         "falsifiability": 0.85,
         "dataset_lead_availability": 0.25,
         "cross_domain_breadth": 1.0
@@ -4464,33 +4470,107 @@
     },
     "ranked_leads": [
       {
-        "id": "lead-630cd273f18b93ba",
-        "key": "https://openalex.org/T12859|https://openalex.org/T13114",
+        "id": "lead-0e84c00fd6957808",
+        "key": "https://openalex.org/T10916|https://openalex.org/T11238",
         "topics": [
           {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T10916",
+            "name": "Surgical Simulation and Training",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T13114",
-            "name": "Image Processing Techniques and Applications",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11238",
+            "name": "Simulation-Based Education in Healthcare",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Cell Image Analysis Techniques and Image Processing Techniques and Applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cell Image Analysis Techniques and Image Processing Techniques and Applications; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Surgical Simulation and Training and Simulation-Based Education in Healthcare associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Surgical Simulation and Training and Simulation-Based Education in Healthcare; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 6,
+          "example_work_ids": [
+            "https://openalex.org/W2075057776",
+            "https://openalex.org/W2109498513",
+            "https://openalex.org/W2085487772",
+            "https://openalex.org/W2005426419",
+            "https://openalex.org/W2028526180"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7778,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.639,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-f64db6f2d2569fd3",
+        "key": "https://openalex.org/T10254|https://openalex.org/T10916",
+        "topics": [
+          {
+            "id": "https://openalex.org/T10916",
+            "name": "Surgical Simulation and Training",
+            "field": "Medicine",
+            "domain": "Health Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10254",
+            "name": "Innovations in Medical Education",
+            "field": "Social Sciences",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Surgical Simulation and Training and Innovations in Medical Education associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Surgical Simulation and Training and Innovations in Medical Education; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 5,
           "example_work_ids": [
-            "https://openalex.org/W2167279371",
-            "https://openalex.org/W2099540110",
-            "https://openalex.org/W2138825607",
-            "https://openalex.org/W2580035316",
-            "https://openalex.org/W2124733101"
+            "https://openalex.org/W2109498513",
+            "https://openalex.org/W2085487772",
+            "https://openalex.org/W2028526180",
+            "https://openalex.org/W1967929908",
+            "https://openalex.org/W2107835408"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4538,113 +4618,42 @@
         }
       },
       {
-        "id": "lead-ace85b2a0092bf99",
-        "key": "https://openalex.org/T10539|https://openalex.org/T12984",
+        "id": "lead-ec50f8adc29c0b59",
+        "key": "https://openalex.org/T10445|https://openalex.org/T11884",
         "topics": [
           {
-            "id": "https://openalex.org/T12984",
-            "name": "Transport and Logistics Innovations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10539",
-            "name": "Sustainable Supply Chain Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Transport and Logistics Innovations and Sustainable Supply Chain Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Transport and Logistics Innovations and Sustainable Supply Chain Management; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 3,
-          "example_work_ids": [
-            "https://openalex.org/W2019556957",
-            "https://openalex.org/W2955715563",
-            "https://openalex.org/W2791886685"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-ce8be414f44d016c",
-        "key": "https://openalex.org/T11986|https://openalex.org/T12859",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
             "field": "Biochemistry, Genetics and Molecular Biology",
             "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11986",
-            "name": "Scientific Computing and Data Management",
-            "field": "Decision Sciences",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10445",
+            "name": "Antioxidant Activity and Oxidative Stress",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Cell Image Analysis Techniques and Scientific Computing and Data Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cell Image Analysis Techniques and Scientific Computing and Data Management; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Redox biology and oxidative stress and Antioxidant Activity and Oxidative Stress associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Redox biology and oxidative stress and Antioxidant Activity and Oxidative Stress; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
-          "coassigned_work_count": 3,
+          "coassigned_work_count": 4,
           "example_work_ids": [
-            "https://openalex.org/W2167279371",
-            "https://openalex.org/W2099540110",
-            "https://openalex.org/W2580035316"
+            "https://openalex.org/W2165201727",
+            "https://openalex.org/W2147993424",
+            "https://openalex.org/W2048553024",
+            "https://openalex.org/W1976599392"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
         "dataset_leads": [],
         "cross_domain": true,
         "status": "unvalidated_research_lead",
-        "priority_score": 0.7411,
+        "priority_score": 0.7557,
         "priority_components": {
           "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.455,
+          "literature_signal": 0.529,
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
@@ -4682,30 +4691,30 @@
         }
       },
       {
-        "id": "lead-a8eee60950b1476e",
-        "key": "https://openalex.org/T10003|https://openalex.org/T12984",
+        "id": "lead-0cb6399a623d2051",
+        "key": "https://openalex.org/T10155|https://openalex.org/T11884",
         "topics": [
           {
-            "id": "https://openalex.org/T12984",
-            "name": "Transport and Logistics Innovations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T10003",
-            "name": "Innovation and Knowledge Management",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T10155",
+            "name": "Nitric Oxide and Endothelin Effects",
+            "field": "Medicine",
+            "domain": "Health Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Transport and Logistics Innovations and Innovation and Knowledge Management associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Transport and Logistics Innovations and Innovation and Knowledge Management; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Redox biology and oxidative stress and Nitric Oxide and Endothelin Effects associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Redox biology and oxidative stress and Nitric Oxide and Endothelin Effects; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1965906234",
-            "https://openalex.org/W1549496968"
+            "https://openalex.org/W2147993424",
+            "https://openalex.org/W1976599392"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4753,172 +4762,30 @@
         }
       },
       {
-        "id": "lead-7176999b5de84196",
-        "key": "https://openalex.org/T10036|https://openalex.org/T12859",
+        "id": "lead-b7561c36810f452b",
+        "key": "https://openalex.org/T10916|https://openalex.org/T11984",
         "topics": [
           {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10036",
-            "name": "Advanced Neural Network Applications",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Cell Image Analysis Techniques and Advanced Neural Network Applications associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cell Image Analysis Techniques and Advanced Neural Network Applications; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W3111521801",
-            "https://openalex.org/W2975634117"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-1589efc48c3b25d6",
-        "key": "https://openalex.org/T10052|https://openalex.org/T12859",
-        "topics": [
-          {
-            "id": "https://openalex.org/T12859",
-            "name": "Cell Image Analysis Techniques",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
-          },
-          {
-            "id": "https://openalex.org/T10052",
-            "name": "Medical Image Segmentation Techniques",
-            "field": "Computer Science",
-            "domain": "Physical Sciences"
-          }
-        ],
-        "research_question": "Under what measurable conditions, if any, are Cell Image Analysis Techniques and Medical Image Segmentation Techniques associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Cell Image Analysis Techniques and Medical Image Segmentation Techniques; its direction, mechanism and generality are unknown.",
-        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
-        "literature_signal": {
-          "coassigned_work_count": 2,
-          "example_work_ids": [
-            "https://openalex.org/W3111521801",
-            "https://openalex.org/W2975634117"
-          ],
-          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
-        },
-        "dataset_leads": [],
-        "cross_domain": true,
-        "status": "unvalidated_research_lead",
-        "priority_score": 0.7222,
-        "priority_components": {
-          "novelty_to_agent_memory": 1.0,
-          "literature_signal": 0.361,
-          "falsifiability": 0.85,
-          "dataset_lead_availability": 0.25,
-          "cross_domain_breadth": 1.0
-        },
-        "skeptic_review": {
-          "alternative_explanations": [
-            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
-            "A third variable may explain any apparent association.",
-            "The apparent link may be driven by a narrow set of studies, locations or time periods."
-          ],
-          "falsification_tests": [
-            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
-            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
-            "Use negative controls and time-lag tests where the domain supports them.",
-            "Attempt replication in a different population, setting or data collection process.",
-            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
-          ]
-        },
-        "experiment_plan": {
-          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
-          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
-          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
-          "stage_4": "Run falsification, robustness and independent replication checks.",
-          "execution_status": "plan_only_no_external_dataset_download_or_execution"
-        },
-        "reviewer_assessment": {
-          "status": "lead_only_not_a_discovery",
-          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
-          "limitations": [
-            "No causal conclusion is supported.",
-            "Novelty has not been established by a systematic literature review.",
-            "Dataset metadata candidates have not been downloaded, licensed or validated.",
-            "Human domain review and independent replication are required before strong claims."
-          ]
-        }
-      },
-      {
-        "id": "lead-e64646a608b6653d",
-        "key": "https://openalex.org/T10975|https://openalex.org/T12820",
-        "topics": [
-          {
-            "id": "https://openalex.org/T10975",
-            "name": "Bone Tumor Diagnosis and Treatments",
+            "id": "https://openalex.org/T10916",
+            "name": "Surgical Simulation and Training",
             "field": "Medicine",
             "domain": "Health Sciences"
           },
           {
-            "id": "https://openalex.org/T12820",
-            "name": "Chromatin Remodeling and Cancer",
-            "field": "Biochemistry, Genetics and Molecular Biology",
-            "domain": "Life Sciences"
+            "id": "https://openalex.org/T11984",
+            "name": "Anatomy and Medical Technology",
+            "field": "Engineering",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Bone Tumor Diagnosis and Treatments and Chromatin Remodeling and Cancer associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Bone Tumor Diagnosis and Treatments and Chromatin Remodeling and Cancer; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Surgical Simulation and Training and Anatomy and Medical Technology associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Surgical Simulation and Training and Anatomy and Medical Technology; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W2011376261",
-            "https://openalex.org/W2056155872"
+            "https://openalex.org/W2075057776",
+            "https://openalex.org/W2005426419"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -4966,30 +4833,30 @@
         }
       },
       {
-        "id": "lead-3dfc3b9d24758d6e",
-        "key": "https://openalex.org/T11114|https://openalex.org/T12984",
+        "id": "lead-975b7ea53688f187",
+        "key": "https://openalex.org/T11747|https://openalex.org/T11884",
         "topics": [
           {
-            "id": "https://openalex.org/T12984",
-            "name": "Transport and Logistics Innovations",
-            "field": "Engineering",
-            "domain": "Physical Sciences"
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
           },
           {
-            "id": "https://openalex.org/T11114",
-            "name": "Service and Product Innovation",
-            "field": "Business, Management and Accounting",
-            "domain": "Social Sciences"
+            "id": "https://openalex.org/T11747",
+            "name": "Metal-Catalyzed Oxygenation Mechanisms",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
           }
         ],
-        "research_question": "Under what measurable conditions, if any, are Transport and Logistics Innovations and Service and Product Innovation associated in independent empirical data?",
-        "candidate_hypothesis": "At least one measurable relationship may exist between Transport and Logistics Innovations and Service and Product Innovation; its direction, mechanism and generality are unknown.",
+        "research_question": "Under what measurable conditions, if any, are Redox biology and oxidative stress and Metal-Catalyzed Oxygenation Mechanisms associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Redox biology and oxidative stress and Metal-Catalyzed Oxygenation Mechanisms; its direction, mechanism and generality are unknown.",
         "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
         "literature_signal": {
           "coassigned_work_count": 2,
           "example_work_ids": [
-            "https://openalex.org/W1965906234",
-            "https://openalex.org/W1549496968"
+            "https://openalex.org/W2101422765",
+            "https://openalex.org/W1750690213"
           ],
           "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
         },
@@ -5003,6 +4870,149 @@
           "falsifiability": 0.85,
           "dataset_lead_availability": 0.25,
           "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-1ae217b3c8567d9e",
+        "key": "https://openalex.org/T11884|https://openalex.org/T13013",
+        "topics": [
+          {
+            "id": "https://openalex.org/T11884",
+            "name": "Redox biology and oxidative stress",
+            "field": "Biochemistry, Genetics and Molecular Biology",
+            "domain": "Life Sciences"
+          },
+          {
+            "id": "https://openalex.org/T13013",
+            "name": "Free Radicals and Antioxidants",
+            "field": "Chemistry",
+            "domain": "Physical Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Redox biology and oxidative stress and Free Radicals and Antioxidants associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Redox biology and oxidative stress and Free Radicals and Antioxidants; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 2,
+          "example_work_ids": [
+            "https://openalex.org/W2165201727",
+            "https://openalex.org/W1750690213"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": true,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.7222,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.361,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 1.0
+        },
+        "skeptic_review": {
+          "alternative_explanations": [
+            "Topic co-assignment may reflect indexing conventions rather than a real-world mechanism.",
+            "A third variable may explain any apparent association.",
+            "The apparent link may be driven by a narrow set of studies, locations or time periods."
+          ],
+          "falsification_tests": [
+            "Find at least one independent dataset with documented provenance and a compatible operational definition.",
+            "Test whether the relationship survives plausible confounder adjustment and alternative measurements.",
+            "Use negative controls and time-lag tests where the domain supports them.",
+            "Attempt replication in a different population, setting or data collection process.",
+            "Reject the lead if the signal disappears, reverses unpredictably or depends on one influential source."
+          ]
+        },
+        "experiment_plan": {
+          "stage_1": "Inspect candidate source documentation, licence, collection process, units, coverage and missingness.",
+          "stage_2": "Define measurable variables and a preregistered analysis plan before confirmatory testing.",
+          "stage_3": "Run domain-appropriate descriptive and inferential analyses with uncertainty estimates.",
+          "stage_4": "Run falsification, robustness and independent replication checks.",
+          "execution_status": "plan_only_no_external_dataset_download_or_execution"
+        },
+        "reviewer_assessment": {
+          "status": "lead_only_not_a_discovery",
+          "evidence_level": "scholarly_metadata_or_exploratory_indicator_signal",
+          "limitations": [
+            "No causal conclusion is supported.",
+            "Novelty has not been established by a systematic literature review.",
+            "Dataset metadata candidates have not been downloaded, licensed or validated.",
+            "Human domain review and independent replication are required before strong claims."
+          ]
+        }
+      },
+      {
+        "id": "lead-f5d82aaff6d53915",
+        "key": "https://openalex.org/T10047|https://openalex.org/T13342",
+        "topics": [
+          {
+            "id": "https://openalex.org/T13342",
+            "name": "Art History and Market Analysis",
+            "field": "Arts and Humanities",
+            "domain": "Social Sciences"
+          },
+          {
+            "id": "https://openalex.org/T10047",
+            "name": "Financial Markets and Investment Strategies",
+            "field": "Economics, Econometrics and Finance",
+            "domain": "Social Sciences"
+          }
+        ],
+        "research_question": "Under what measurable conditions, if any, are Art History and Market Analysis and Financial Markets and Investment Strategies associated in independent empirical data?",
+        "candidate_hypothesis": "At least one measurable relationship may exist between Art History and Market Analysis and Financial Markets and Investment Strategies; its direction, mechanism and generality are unknown.",
+        "null_hypothesis": "No reproducible relationship exists in independent empirical data after appropriate controls.",
+        "literature_signal": {
+          "coassigned_work_count": 3,
+          "example_work_ids": [
+            "https://openalex.org/W3123292495",
+            "https://openalex.org/W1535207148",
+            "https://openalex.org/W2130257183"
+          ],
+          "interpretation": "Topic co-assignment in indexed literature is a discovery clue, not empirical evidence."
+        },
+        "dataset_leads": [],
+        "cross_domain": false,
+        "status": "unvalidated_research_lead",
+        "priority_score": 0.6961,
+        "priority_components": {
+          "novelty_to_agent_memory": 1.0,
+          "literature_signal": 0.455,
+          "falsifiability": 0.85,
+          "dataset_lead_availability": 0.25,
+          "cross_domain_breadth": 0.55
         },
         "skeptic_review": {
           "alternative_explanations": [
@@ -5038,8 +5048,8 @@
       }
     ],
     "memory": {
-      "cycles_completed": 114,
-      "distinct_hypothesis_keys_seen": 1225,
+      "cycles_completed": 115,
+      "distinct_hypothesis_keys_seen": 1237,
       "purpose": "Avoid repeatedly presenting the same leads and retain an auditable exploration history."
     },
     "capability_boundary": "This cycle uses deterministic role functions, not a general reasoning model. It generates and evaluates research plans; it does not autonomously validate scientific discoveries or alter its own permissions or production code.",
@@ -8428,14 +8438,14 @@
   ],
   "self_improvement": {
     "proposal": {
-      "method": "spearman_rank",
-      "sha256": "ffd13cbdf33d0c205f0420407f2f6e6ef052105db0f8e792bc7033f71fbd8ee5",
-      "path": "proposals/spearman_rank.py"
+      "method": "winsorized_pearson",
+      "sha256": "b075a5cbe37e4c1a0cd0d767b4b92ebf4da48e1899c399c36d850ba104b65e44",
+      "path": "proposals/winsorized_pearson.py"
     },
     "policy": "Generated analysis-method code is stored as a sandbox proposal and syntax-checked. It is not imported or executed in production; tests and human-reviewed promotion are required."
   },
   "source_discovery": {
-    "query": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "query": "Does the association between Adult literacy rate (%) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "catalogue_size": 6,
     "candidate_sources": [
       {
@@ -8489,59 +8499,6 @@
         "notes": "Scholarly metadata search; not currently ingested as research observations."
       },
       {
-        "id": "our_world_in_data",
-        "name": "Our World in Data",
-        "domains": [
-          "biology",
-          "public_health",
-          "climate",
-          "energy",
-          "economics",
-          "demography",
-          "agriculture"
-        ],
-        "kind": "quantitative_data",
-        "keywords": [
-          "life expectancy",
-          "health",
-          "climate change",
-          "energy",
-          "agriculture",
-          "population",
-          "education"
-        ],
-        "access": "public_downloads_and_apis",
-        "endpoint": "https://ourworldindata.org/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Dataset-level licences and attribution requirements must be checked individually."
-      },
-      {
-        "id": "pubmed",
-        "name": "PubMed / NCBI E-utilities",
-        "domains": [
-          "biology",
-          "medicine",
-          "public_health",
-          "neuroscience",
-          "psychology"
-        ],
-        "kind": "literature",
-        "keywords": [
-          "clinical",
-          "disease",
-          "health",
-          "medical",
-          "brain",
-          "mental health"
-        ],
-        "access": "public_api",
-        "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
-        "auth_required": false,
-        "integration_status": "catalogued",
-        "notes": "Bibliographic and abstract discovery; literature is not itself quantitative validation."
-      },
-      {
         "id": "zenodo",
         "name": "Zenodo Open Research Data",
         "domains": [
@@ -8573,7 +8530,7 @@
   },
   "literature_context": {
     "provider": "OpenAlex",
-    "query_url": "https://api.openalex.org/works?search=%22GDP+per+capita+%28constant+2015+US%24%29%22+AND+%22Current+health+expenditure+per+capita+%28US%24%29%22&per-page=5&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Ctype%2Ccited_by_count",
+    "query_url": null,
     "results": [],
     "failure": null,
     "note": "Bibliographic leads only; these do not validate or falsify the statistical signal."
@@ -8582,17 +8539,17 @@
     "mode": "rule_based_autonomous_planning",
     "research_plan": {
       "selected_pair": [
-        "gdp_per_capita",
-        "health_spending"
+        "literacy",
+        "unemployment"
       ],
-      "priority_score": 0.9847,
+      "priority_score": 0.7364,
       "selected_labels": [
-        "GDP per capita (constant 2015 US$)",
-        "Current health expenditure per capita (US$)"
+        "Adult literacy rate (%)",
+        "Unemployment (% of labor force)"
       ],
-      "selection_score": 0.123088,
+      "selection_score": 0.122733,
       "reason": "Highest evidence-led research priority after discounting previously selected pairs.",
-      "research_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+      "research_question": "Does the association between Adult literacy rate (%) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
       "next_actions": [
         "Check source definitions, coverage, and missingness.",
         "Identify plausible confounders and alternative explanations.",
@@ -8601,8 +8558,8 @@
       ],
       "status": "candidate_question_not_a_verified_discovery"
     },
-    "cycles_completed": 138,
-    "next_question": "Does the association between GDP per capita (constant 2015 US$) and Current health expenditure per capita (US$) persist when tested with alternative measures, time lags, and plausible confounders?",
+    "cycles_completed": 139,
+    "next_question": "Does the association between Adult literacy rate (%) and Unemployment (% of labor force) persist when tested with alternative measures, time lags, and plausible confounders?",
     "capability_note": "The agent samples OpenAlex topics, formulates falsifiable leads, and screens up to three small Zenodo CSV/TSV datasets per cycle where record metadata confirms an allowlisted open licence. Automated numeric associations are exploratory screens, not validated discoveries or independent replication."
   },
   "limitations": [
